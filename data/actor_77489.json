@@ -1,16 +1,16 @@
 {
   "actor_id": 77489,
   "actor_name": "花岩香奈",
-  "fetched_at": "2026-11-27T23:16:48.034360",
+  "fetched_at": "2026-11-28T22:03:26.079596",
   "event_count": 77,
   "events": [
     {
-      "event_name": "紫月杏朱彩のお姫様になるんだもん☆ FANMEETING 2027 Happy Valentine’s Day 第2部",
-      "event_url": "https://www.eventernote.com/events/501767",
+      "event_name": "紫月杏朱彩のお姫様になるんだもん☆ FANMEETING 2027 Happy Valentine’s Day 第1部",
+      "event_url": "https://www.eventernote.com/events/501766",
       "date": "2027-02-21",
       "venue": "アニメイト池袋本店 B2F アニメイトシアター",
-      "open_time": "16:30",
-      "start_time": "17:00",
+      "open_time": "13:45",
+      "start_time": "14:15",
       "actors": [
         {
           "name": "紫月杏朱彩",
@@ -23,12 +23,12 @@
       ]
     },
     {
-      "event_name": "紫月杏朱彩のお姫様になるんだもん☆ FANMEETING 2027 Happy Valentine’s Day 第1部",
-      "event_url": "https://www.eventernote.com/events/501766",
+      "event_name": "紫月杏朱彩のお姫様になるんだもん☆ FANMEETING 2027 Happy Valentine’s Day 第2部",
+      "event_url": "https://www.eventernote.com/events/501767",
       "date": "2027-02-21",
       "venue": "アニメイト池袋本店 B2F アニメイトシアター",
-      "open_time": "13:45",
-      "start_time": "14:15",
+      "open_time": "16:30",
+      "start_time": "17:00",
       "actors": [
         {
           "name": "紫月杏朱彩",
