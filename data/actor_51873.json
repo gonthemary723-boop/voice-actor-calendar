@@ -1,7 +1,7 @@
 {
   "actor_id": 51873,
   "actor_name": "飯田ヒカル",
-  "fetched_at": "2026-12-01T05:34:36.786210",
+  "fetched_at": "2026-12-02T12:57:14.010674",
   "event_count": 124,
   "events": [
     {
@@ -403,7 +403,7 @@
       "event_url": "https://www.eventernote.com/events/497427",
       "date": "2027-01-17",
       "venue": "109シネマズ木場",
-      "open_time": "",
+      "open_time": "16:30",
       "start_time": "17:00",
       "actors": [
         {
@@ -433,7 +433,7 @@
       "event_url": "https://www.eventernote.com/events/497426",
       "date": "2027-01-17",
       "venue": "109シネマズ木場",
-      "open_time": "",
+      "open_time": "13:30",
       "start_time": "14:00",
       "actors": [
         {
@@ -463,7 +463,7 @@
       "event_url": "https://www.eventernote.com/events/502102",
       "date": "2027-01-17",
       "venue": "109シネマズ木場",
-      "open_time": "",
+      "open_time": "19:05",
       "start_time": "19:20",
       "actors": [
         {
