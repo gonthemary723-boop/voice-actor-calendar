@@ -1,8 +1,8 @@
 {
   "actor_id": 77781,
   "actor_name": "七瀬つむぎ",
-  "fetched_at": "2026-12-02T12:57:25.495146",
-  "event_count": 73,
+  "fetched_at": "2026-12-03T17:04:40.263708",
+  "event_count": 79,
   "events": [
     {
       "event_name": "ことばとば【1部】(2027年4月10日)",
@@ -214,6 +214,942 @@
         },
         {
           "name": "DIALOGUE＋",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "［Otona Project 第七十四弾］演劇ユニット【爆走おとな小学生】第二十九回全校集会 \"朗読×ACT\"theater『アイディール・セミナー/Prologue session-Replay-』⑧第8セッション",
+      "event_url": "https://www.eventernote.com/events/502450",
+      "date": "2027-01-31",
+      "venue": "シアター1010",
+      "open_time": "",
+      "start_time": "16:30",
+      "actors": [
+        {
+          "name": "モモコグミカンパニー(ex.BiSH)",
+          "id": null
+        },
+        {
+          "name": "小山百代",
+          "id": null
+        },
+        {
+          "name": "七瀬つむぎ",
+          "id": null
+        },
+        {
+          "name": "山崎エリイ(Erii)",
+          "id": null
+        },
+        {
+          "name": "秋本帆華",
+          "id": null
+        },
+        {
+          "name": "百瀬帆南",
+          "id": null
+        },
+        {
+          "name": "阿部寿世",
+          "id": null
+        },
+        {
+          "name": "堺萌香",
+          "id": null
+        },
+        {
+          "name": "夏目綾",
+          "id": null
+        },
+        {
+          "name": "相良茉優",
+          "id": null
+        },
+        {
+          "name": "三木谷奈々",
+          "id": null
+        },
+        {
+          "name": "高畑結希",
+          "id": null
+        },
+        {
+          "name": "堂島颯人",
+          "id": null
+        },
+        {
+          "name": "石原美沙紀",
+          "id": null
+        },
+        {
+          "name": "石井萌々果",
+          "id": null
+        },
+        {
+          "name": "山岸理子",
+          "id": null
+        },
+        {
+          "name": "神志那結衣",
+          "id": null
+        },
+        {
+          "name": "三田美吹",
+          "id": null
+        },
+        {
+          "name": "篠原望",
+          "id": null
+        },
+        {
+          "name": "小山内花凜",
+          "id": null
+        },
+        {
+          "name": "城崎桃華",
+          "id": null
+        },
+        {
+          "name": "古仲可奈",
+          "id": null
+        },
+        {
+          "name": "村星りじゅ",
+          "id": null
+        },
+        {
+          "name": "結城りな",
+          "id": null
+        },
+        {
+          "name": "高田舟",
+          "id": null
+        },
+        {
+          "name": "大橋篤",
+          "id": null
+        },
+        {
+          "name": "加藤光大",
+          "id": null
+        },
+        {
+          "name": "花塚廉太郎",
+          "id": null
+        },
+        {
+          "name": "橋爪亮磨",
+          "id": null
+        },
+        {
+          "name": "吉岡臣",
+          "id": null
+        },
+        {
+          "name": "鈴木南",
+          "id": null
+        },
+        {
+          "name": "泉田佑大",
+          "id": null
+        },
+        {
+          "name": "星野美夢",
+          "id": null
+        },
+        {
+          "name": "桃原華恋",
+          "id": null
+        },
+        {
+          "name": "森山真衣",
+          "id": null
+        },
+        {
+          "name": "溝渕智都",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "［Otona Project 第七十四弾］演劇ユニット【爆走おとな小学生】第二十九回全校集会 \"朗読×ACT\"theater『アイディール・セミナー/Prologue session-Replay-』⑦第7セッション",
+      "event_url": "https://www.eventernote.com/events/502449",
+      "date": "2027-01-31",
+      "venue": "シアター1010",
+      "open_time": "",
+      "start_time": "12:00",
+      "actors": [
+        {
+          "name": "モモコグミカンパニー(ex.BiSH)",
+          "id": null
+        },
+        {
+          "name": "小山百代",
+          "id": null
+        },
+        {
+          "name": "七瀬つむぎ",
+          "id": null
+        },
+        {
+          "name": "山崎エリイ(Erii)",
+          "id": null
+        },
+        {
+          "name": "秋本帆華",
+          "id": null
+        },
+        {
+          "name": "百瀬帆南",
+          "id": null
+        },
+        {
+          "name": "阿部寿世",
+          "id": null
+        },
+        {
+          "name": "堺萌香",
+          "id": null
+        },
+        {
+          "name": "夏目綾",
+          "id": null
+        },
+        {
+          "name": "相良茉優",
+          "id": null
+        },
+        {
+          "name": "三木谷奈々",
+          "id": null
+        },
+        {
+          "name": "高畑結希",
+          "id": null
+        },
+        {
+          "name": "堂島颯人",
+          "id": null
+        },
+        {
+          "name": "石原美沙紀",
+          "id": null
+        },
+        {
+          "name": "石井萌々果",
+          "id": null
+        },
+        {
+          "name": "山岸理子",
+          "id": null
+        },
+        {
+          "name": "神志那結衣",
+          "id": null
+        },
+        {
+          "name": "三田美吹",
+          "id": null
+        },
+        {
+          "name": "篠原望",
+          "id": null
+        },
+        {
+          "name": "小山内花凜",
+          "id": null
+        },
+        {
+          "name": "城崎桃華",
+          "id": null
+        },
+        {
+          "name": "古仲可奈",
+          "id": null
+        },
+        {
+          "name": "村星りじゅ",
+          "id": null
+        },
+        {
+          "name": "結城りな",
+          "id": null
+        },
+        {
+          "name": "高田舟",
+          "id": null
+        },
+        {
+          "name": "大橋篤",
+          "id": null
+        },
+        {
+          "name": "加藤光大",
+          "id": null
+        },
+        {
+          "name": "花塚廉太郎",
+          "id": null
+        },
+        {
+          "name": "橋爪亮磨",
+          "id": null
+        },
+        {
+          "name": "吉岡臣",
+          "id": null
+        },
+        {
+          "name": "鈴木南",
+          "id": null
+        },
+        {
+          "name": "泉田佑大",
+          "id": null
+        },
+        {
+          "name": "星野美夢",
+          "id": null
+        },
+        {
+          "name": "桃原華恋",
+          "id": null
+        },
+        {
+          "name": "森山真衣",
+          "id": null
+        },
+        {
+          "name": "溝渕智都",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "［Otona Project 第七十四弾］演劇ユニット【爆走おとな小学生】第二十九回全校集会 \"朗読×ACT\"theater『アイディール・セミナー/Prologue session-Replay-』③第3セッション",
+      "event_url": "https://www.eventernote.com/events/502443",
+      "date": "2027-01-29",
+      "venue": "シアター1010",
+      "open_time": "",
+      "start_time": "13:30",
+      "actors": [
+        {
+          "name": "小田柚葉",
+          "id": null
+        },
+        {
+          "name": "岡田奈々",
+          "id": null
+        },
+        {
+          "name": "七瀬つむぎ",
+          "id": null
+        },
+        {
+          "name": "Hanon(ハコニワリリィ)",
+          "id": null
+        },
+        {
+          "name": "秋本帆華",
+          "id": null
+        },
+        {
+          "name": "鳴海まい",
+          "id": null
+        },
+        {
+          "name": "吉武千颯",
+          "id": null
+        },
+        {
+          "name": "堺萌香",
+          "id": null
+        },
+        {
+          "name": "日高里緒",
+          "id": null
+        },
+        {
+          "name": "関口理咲",
+          "id": null
+        },
+        {
+          "name": "三木谷奈々",
+          "id": null
+        },
+        {
+          "name": "坂野愛羽",
+          "id": null
+        },
+        {
+          "name": "今村美月",
+          "id": null
+        },
+        {
+          "name": "森田桐矢",
+          "id": null
+        },
+        {
+          "name": "石原美沙紀",
+          "id": null
+        },
+        {
+          "name": "石井萌々果",
+          "id": null
+        },
+        {
+          "name": "山岸理子",
+          "id": null
+        },
+        {
+          "name": "神志那結衣",
+          "id": null
+        },
+        {
+          "name": "三田美吹",
+          "id": null
+        },
+        {
+          "name": "篠原望",
+          "id": null
+        },
+        {
+          "name": "小山内花凜",
+          "id": null
+        },
+        {
+          "name": "城崎桃華",
+          "id": null
+        },
+        {
+          "name": "古仲可奈",
+          "id": null
+        },
+        {
+          "name": "村星りじゅ",
+          "id": null
+        },
+        {
+          "name": "結城りな",
+          "id": null
+        },
+        {
+          "name": "高田舟",
+          "id": null
+        },
+        {
+          "name": "大橋篤",
+          "id": null
+        },
+        {
+          "name": "加藤光大",
+          "id": null
+        },
+        {
+          "name": "花塚廉太郎",
+          "id": null
+        },
+        {
+          "name": "橋爪亮磨",
+          "id": null
+        },
+        {
+          "name": "吉岡臣",
+          "id": null
+        },
+        {
+          "name": "鈴木南",
+          "id": null
+        },
+        {
+          "name": "泉田佑大",
+          "id": null
+        },
+        {
+          "name": "星野美夢",
+          "id": null
+        },
+        {
+          "name": "桃原華恋",
+          "id": null
+        },
+        {
+          "name": "森山真衣",
+          "id": null
+        },
+        {
+          "name": "溝渕智都",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "［Otona Project 第七十四弾］演劇ユニット【爆走おとな小学生】第二十九回全校集会 \"朗読×ACT\"theater『アイディール・セミナー/Prologue session-Replay-』④第4セッション",
+      "event_url": "https://www.eventernote.com/events/502445",
+      "date": "2027-01-29",
+      "venue": "シアター1010",
+      "open_time": "",
+      "start_time": "18:30",
+      "actors": [
+        {
+          "name": "小田柚葉",
+          "id": null
+        },
+        {
+          "name": "岡田奈々",
+          "id": null
+        },
+        {
+          "name": "七瀬つむぎ",
+          "id": null
+        },
+        {
+          "name": "Hanon(ハコニワリリィ)",
+          "id": null
+        },
+        {
+          "name": "秋本帆華",
+          "id": null
+        },
+        {
+          "name": "鳴海まい",
+          "id": null
+        },
+        {
+          "name": "吉武千颯",
+          "id": null
+        },
+        {
+          "name": "堺萌香",
+          "id": null
+        },
+        {
+          "name": "夏目綾",
+          "id": null
+        },
+        {
+          "name": "関口理咲",
+          "id": null
+        },
+        {
+          "name": "三木谷奈々",
+          "id": null
+        },
+        {
+          "name": "坂野愛羽",
+          "id": null
+        },
+        {
+          "name": "今村美月",
+          "id": null
+        },
+        {
+          "name": "森田桐矢",
+          "id": null
+        },
+        {
+          "name": "石原美沙紀",
+          "id": null
+        },
+        {
+          "name": "石井萌々果",
+          "id": null
+        },
+        {
+          "name": "山岸理子",
+          "id": null
+        },
+        {
+          "name": "神志那結衣",
+          "id": null
+        },
+        {
+          "name": "三田美吹",
+          "id": null
+        },
+        {
+          "name": "篠原望",
+          "id": null
+        },
+        {
+          "name": "小山内花凜",
+          "id": null
+        },
+        {
+          "name": "城崎桃華",
+          "id": null
+        },
+        {
+          "name": "古仲可奈",
+          "id": null
+        },
+        {
+          "name": "村星りじゅ",
+          "id": null
+        },
+        {
+          "name": "結城りな",
+          "id": null
+        },
+        {
+          "name": "高田舟",
+          "id": null
+        },
+        {
+          "name": "大橋篤",
+          "id": null
+        },
+        {
+          "name": "加藤光大",
+          "id": null
+        },
+        {
+          "name": "花塚廉太郎",
+          "id": null
+        },
+        {
+          "name": "橋爪亮磨",
+          "id": null
+        },
+        {
+          "name": "吉岡臣",
+          "id": null
+        },
+        {
+          "name": "鈴木南",
+          "id": null
+        },
+        {
+          "name": "泉田佑大",
+          "id": null
+        },
+        {
+          "name": "星野美夢",
+          "id": null
+        },
+        {
+          "name": "桃原華恋",
+          "id": null
+        },
+        {
+          "name": "森山真衣",
+          "id": null
+        },
+        {
+          "name": "溝渕智都",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "［Otona Project 第七十四弾］演劇ユニット【爆走おとな小学生】第二十九回全校集会 \"朗読×ACT\"theater『アイディール・セミナー/Prologue session-Replay-』②第2セッション",
+      "event_url": "https://www.eventernote.com/events/502442",
+      "date": "2027-01-28",
+      "venue": "シアター1010",
+      "open_time": "",
+      "start_time": "18:30",
+      "actors": [
+        {
+          "name": "小田柚葉",
+          "id": null
+        },
+        {
+          "name": "岡田奈々",
+          "id": null
+        },
+        {
+          "name": "七瀬つむぎ",
+          "id": null
+        },
+        {
+          "name": "山崎エリイ(Erii)",
+          "id": null
+        },
+        {
+          "name": "宮沢小春",
+          "id": null
+        },
+        {
+          "name": "百瀬帆南",
+          "id": null
+        },
+        {
+          "name": "吉武千颯",
+          "id": null
+        },
+        {
+          "name": "日向しおん",
+          "id": null
+        },
+        {
+          "name": "夏目綾",
+          "id": null
+        },
+        {
+          "name": "関口理咲",
+          "id": null
+        },
+        {
+          "name": "那華喜シイナ",
+          "id": null
+        },
+        {
+          "name": "高畑結希",
+          "id": null
+        },
+        {
+          "name": "濱健人",
+          "id": null
+        },
+        {
+          "name": "石原美沙紀",
+          "id": null
+        },
+        {
+          "name": "石井萌々果",
+          "id": null
+        },
+        {
+          "name": "山岸理子",
+          "id": null
+        },
+        {
+          "name": "神志那結衣",
+          "id": null
+        },
+        {
+          "name": "三田美吹",
+          "id": null
+        },
+        {
+          "name": "篠原望",
+          "id": null
+        },
+        {
+          "name": "小山内花凜",
+          "id": null
+        },
+        {
+          "name": "城崎桃華",
+          "id": null
+        },
+        {
+          "name": "古仲可奈",
+          "id": null
+        },
+        {
+          "name": "村星りじゅ",
+          "id": null
+        },
+        {
+          "name": "結城りな",
+          "id": null
+        },
+        {
+          "name": "高田舟",
+          "id": null
+        },
+        {
+          "name": "大橋篤",
+          "id": null
+        },
+        {
+          "name": "加藤光大",
+          "id": null
+        },
+        {
+          "name": "花塚廉太郎",
+          "id": null
+        },
+        {
+          "name": "橋爪亮磨",
+          "id": null
+        },
+        {
+          "name": "吉岡臣",
+          "id": null
+        },
+        {
+          "name": "鈴木南",
+          "id": null
+        },
+        {
+          "name": "泉田佑大",
+          "id": null
+        },
+        {
+          "name": "星野美夢",
+          "id": null
+        },
+        {
+          "name": "桃原華恋",
+          "id": null
+        },
+        {
+          "name": "森山真衣",
+          "id": null
+        },
+        {
+          "name": "溝渕智都",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "［Otona Project 第七十四弾］演劇ユニット【爆走おとな小学生】第二十九回全校集会 \"朗読×ACT\"theater『アイディール・セミナー/Prologue session-Replay-』①第1セッション",
+      "event_url": "https://www.eventernote.com/events/502441",
+      "date": "2027-01-27",
+      "venue": "シアター1010",
+      "open_time": "",
+      "start_time": "18:30",
+      "actors": [
+        {
+          "name": "モモコグミカンパニー(ex.BiSH)",
+          "id": null
+        },
+        {
+          "name": "岡田奈々",
+          "id": null
+        },
+        {
+          "name": "七瀬つむぎ",
+          "id": null
+        },
+        {
+          "name": "山崎エリイ(Erii)",
+          "id": null
+        },
+        {
+          "name": "宮沢小春",
+          "id": null
+        },
+        {
+          "name": "鳴海まい",
+          "id": null
+        },
+        {
+          "name": "阿部寿世",
+          "id": null
+        },
+        {
+          "name": "日向しおん",
+          "id": null
+        },
+        {
+          "name": "日高里緒",
+          "id": null
+        },
+        {
+          "name": "関口理咲",
+          "id": null
+        },
+        {
+          "name": "那華喜シイナ",
+          "id": null
+        },
+        {
+          "name": "坂野愛羽",
+          "id": null
+        },
+        {
+          "name": "高畑結希",
+          "id": null
+        },
+        {
+          "name": "森田桐矢",
+          "id": null
+        },
+        {
+          "name": "石原美沙紀",
+          "id": null
+        },
+        {
+          "name": "石井萌々果",
+          "id": null
+        },
+        {
+          "name": "山岸理子",
+          "id": null
+        },
+        {
+          "name": "神志那結衣",
+          "id": null
+        },
+        {
+          "name": "三田美吹",
+          "id": null
+        },
+        {
+          "name": "篠原望",
+          "id": null
+        },
+        {
+          "name": "小山内花凜",
+          "id": null
+        },
+        {
+          "name": "城崎桃華",
+          "id": null
+        },
+        {
+          "name": "古仲可奈",
+          "id": null
+        },
+        {
+          "name": "村星りじゅ",
+          "id": null
+        },
+        {
+          "name": "結城りな",
+          "id": null
+        },
+        {
+          "name": "高田舟",
+          "id": null
+        },
+        {
+          "name": "大橋篤",
+          "id": null
+        },
+        {
+          "name": "加藤光大",
+          "id": null
+        },
+        {
+          "name": "花塚廉太郎",
+          "id": null
+        },
+        {
+          "name": "橋爪亮磨",
+          "id": null
+        },
+        {
+          "name": "吉岡臣",
+          "id": null
+        },
+        {
+          "name": "鈴木南",
+          "id": null
+        },
+        {
+          "name": "泉田佑大",
+          "id": null
+        },
+        {
+          "name": "星野美夢",
+          "id": null
+        },
+        {
+          "name": "桃原華恋",
+          "id": null
+        },
+        {
+          "name": "森山真衣",
+          "id": null
+        },
+        {
+          "name": "溝渕智都",
           "id": null
         }
       ]

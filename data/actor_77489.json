@@ -1,7 +1,7 @@
 {
   "actor_id": 77489,
   "actor_name": "花岩香奈",
-  "fetched_at": "2026-12-02T12:57:36.810103",
+  "fetched_at": "2026-12-03T17:04:51.092382",
   "event_count": 77,
   "events": [
     {
@@ -461,12 +461,12 @@
       ]
     },
     {
-      "event_name": "花岩香奈さん 1st写真集発売記念イベント@書泉ブックタワー ＜第6部＞",
-      "event_url": "https://www.eventernote.com/events/484462",
+      "event_name": "花岩香奈さん 1st写真集発売記念イベント@書泉ブックタワー ＜第1部＞",
+      "event_url": "https://www.eventernote.com/events/483678",
       "date": "2026-10-10",
       "venue": "書泉ブックタワー",
       "open_time": "",
-      "start_time": "17:50",
+      "start_time": "11:30",
       "actors": [
         {
           "name": "花岩香奈",
@@ -475,12 +475,12 @@
       ]
     },
     {
-      "event_name": "花岩香奈さん 1st写真集発売記念イベント@書泉ブックタワー ＜第1部＞",
-      "event_url": "https://www.eventernote.com/events/483678",
+      "event_name": "花岩香奈さん 1st写真集発売記念イベント@書泉ブックタワー ＜第6部＞",
+      "event_url": "https://www.eventernote.com/events/484462",
       "date": "2026-10-10",
       "venue": "書泉ブックタワー",
       "open_time": "",
-      "start_time": "11:30",
+      "start_time": "17:50",
       "actors": [
         {
           "name": "花岩香奈",

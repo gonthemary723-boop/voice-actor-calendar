@@ -1,7 +1,7 @@
 {
   "actor_id": 16058,
   "actor_name": "春咲暖",
-  "fetched_at": "2026-12-02T13:00:01.474676",
+  "fetched_at": "2026-12-03T17:07:07.312940",
   "event_count": 563,
   "events": [
     {
@@ -481,84 +481,6 @@
       ]
     },
     {
-      "event_name": "舞台「爆剣-本能寺消滅記-」12月4日 18:00",
-      "event_url": "https://www.eventernote.com/events/493268",
-      "date": "2026-12-04",
-      "venue": "CBGKシブゲキ!!",
-      "open_time": "17:15",
-      "start_time": "18:00",
-      "actors": [
-        {
-          "name": "鵜飼主水",
-          "id": null
-        },
-        {
-          "name": "春咲暖",
-          "id": null
-        },
-        {
-          "name": "本西彩希帆",
-          "id": null
-        },
-        {
-          "name": "びぃと。",
-          "id": null
-        },
-        {
-          "name": "花奈澪",
-          "id": null
-        },
-        {
-          "name": "縣豪紀",
-          "id": null
-        },
-        {
-          "name": "村瀬文宣",
-          "id": null
-        },
-        {
-          "name": "宮ノ尾美友",
-          "id": null
-        },
-        {
-          "name": "佐藤智広",
-          "id": null
-        },
-        {
-          "name": "小栗諒",
-          "id": null
-        },
-        {
-          "name": "桜町たろ",
-          "id": null
-        },
-        {
-          "name": "雛形羽衣",
-          "id": null
-        },
-        {
-          "name": "細川晃弘",
-          "id": null
-        },
-        {
-          "name": "町田尚規",
-          "id": null
-        },
-        {
-          "name": "中野貴文",
-          "id": null
-        },
-        {
-          "name": "大谷翔吾",
-          "id": null
-        },
-        {
-          "name": "廣田那央",
-          "id": null
-        }
-      ]
-    },
-    {
       "event_name": "舞台「爆剣-本能寺消滅記-」12月4日 13:00",
       "event_url": "https://www.eventernote.com/events/493267",
       "date": "2026-12-04",
@@ -637,12 +559,12 @@
       ]
     },
     {
-      "event_name": "舞台「爆剣-本能寺消滅記-」12月3日 13:00",
-      "event_url": "https://www.eventernote.com/events/493264",
-      "date": "2026-12-03",
+      "event_name": "舞台「爆剣-本能寺消滅記-」12月4日 18:00",
+      "event_url": "https://www.eventernote.com/events/493268",
+      "date": "2026-12-04",
       "venue": "CBGKシブゲキ!!",
-      "open_time": "12:15",
-      "start_time": "13:00",
+      "open_time": "17:15",
+      "start_time": "18:00",
       "actors": [
         {
           "name": "鵜飼主水",
@@ -721,6 +643,84 @@
       "venue": "CBGKシブゲキ!!",
       "open_time": "17:15",
       "start_time": "18:00",
+      "actors": [
+        {
+          "name": "鵜飼主水",
+          "id": null
+        },
+        {
+          "name": "春咲暖",
+          "id": null
+        },
+        {
+          "name": "本西彩希帆",
+          "id": null
+        },
+        {
+          "name": "びぃと。",
+          "id": null
+        },
+        {
+          "name": "花奈澪",
+          "id": null
+        },
+        {
+          "name": "縣豪紀",
+          "id": null
+        },
+        {
+          "name": "村瀬文宣",
+          "id": null
+        },
+        {
+          "name": "宮ノ尾美友",
+          "id": null
+        },
+        {
+          "name": "佐藤智広",
+          "id": null
+        },
+        {
+          "name": "小栗諒",
+          "id": null
+        },
+        {
+          "name": "桜町たろ",
+          "id": null
+        },
+        {
+          "name": "雛形羽衣",
+          "id": null
+        },
+        {
+          "name": "細川晃弘",
+          "id": null
+        },
+        {
+          "name": "町田尚規",
+          "id": null
+        },
+        {
+          "name": "中野貴文",
+          "id": null
+        },
+        {
+          "name": "大谷翔吾",
+          "id": null
+        },
+        {
+          "name": "廣田那央",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "舞台「爆剣-本能寺消滅記-」12月3日 13:00",
+      "event_url": "https://www.eventernote.com/events/493264",
+      "date": "2026-12-03",
+      "venue": "CBGKシブゲキ!!",
+      "open_time": "12:15",
+      "start_time": "13:00",
       "actors": [
         {
           "name": "鵜飼主水",
@@ -12171,7 +12171,7 @@
           "id": null
         },
         {
-          "name": "好岡瞳",
+          "name": "渡来美友",
           "id": null
         },
         {
@@ -12269,7 +12269,7 @@
           "id": null
         },
         {
-          "name": "好岡瞳",
+          "name": "渡来美友",
           "id": null
         },
         {
@@ -12367,7 +12367,7 @@
           "id": null
         },
         {
-          "name": "好岡瞳",
+          "name": "渡来美友",
           "id": null
         },
         {
@@ -12465,7 +12465,7 @@
           "id": null
         },
         {
-          "name": "好岡瞳",
+          "name": "渡来美友",
           "id": null
         },
         {
@@ -12563,7 +12563,7 @@
           "id": null
         },
         {
-          "name": "好岡瞳",
+          "name": "渡来美友",
           "id": null
         },
         {
@@ -12661,7 +12661,7 @@
           "id": null
         },
         {
-          "name": "好岡瞳",
+          "name": "渡来美友",
           "id": null
         },
         {
@@ -12759,7 +12759,7 @@
           "id": null
         },
         {
-          "name": "好岡瞳",
+          "name": "渡来美友",
           "id": null
         },
         {
@@ -12857,7 +12857,7 @@
           "id": null
         },
         {
-          "name": "好岡瞳",
+          "name": "渡来美友",
           "id": null
         },
         {
@@ -12955,7 +12955,7 @@
           "id": null
         },
         {
-          "name": "好岡瞳",
+          "name": "渡来美友",
           "id": null
         },
         {
@@ -13053,7 +13053,7 @@
           "id": null
         },
         {
-          "name": "好岡瞳",
+          "name": "渡来美友",
           "id": null
         },
         {

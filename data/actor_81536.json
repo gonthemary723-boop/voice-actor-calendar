@@ -1,7 +1,7 @@
 {
   "actor_id": 81536,
   "actor_name": "天音ゆかり",
-  "fetched_at": "2026-12-02T13:00:36.004710",
+  "fetched_at": "2026-12-03T17:07:39.914139",
   "event_count": 62,
   "events": [
     {
@@ -79,12 +79,12 @@
       ]
     },
     {
-      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 昼の部",
-      "event_url": "https://www.eventernote.com/events/496993",
+      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 夜の部",
+      "event_url": "https://www.eventernote.com/events/496994",
       "date": "2027-01-24",
       "venue": "浜離宮朝日ホール 小ホール",
-      "open_time": "13:15",
-      "start_time": "14:00",
+      "open_time": "16:45",
+      "start_time": "17:30",
       "actors": [
         {
           "name": "薄井友里",
@@ -109,12 +109,12 @@
       ]
     },
     {
-      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 夜の部",
-      "event_url": "https://www.eventernote.com/events/496994",
+      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 昼の部",
+      "event_url": "https://www.eventernote.com/events/496993",
       "date": "2027-01-24",
       "venue": "浜離宮朝日ホール 小ホール",
-      "open_time": "16:45",
-      "start_time": "17:30",
+      "open_time": "13:15",
+      "start_time": "14:00",
       "actors": [
         {
           "name": "薄井友里",
@@ -357,6 +357,28 @@
       ]
     },
     {
+      "event_name": "アパマンショップ KPF2026 supported by dアニメストア(北九州ポップカルチャーフェスティバル2026)『ステラソラ』KPF2026ステージ 〜北九州の魔王さん、今年も会いに来ましたスペシャル〜 DAY2",
+      "event_url": "https://www.eventernote.com/events/494897",
+      "date": "2026-11-29",
+      "venue": "北九州メッセ(西日本総合展示場新館)",
+      "open_time": "",
+      "start_time": "14:15",
+      "actors": [
+        {
+          "name": "高田憂希",
+          "id": null
+        },
+        {
+          "name": "天音ゆかり",
+          "id": null
+        },
+        {
+          "name": "江原萌依",
+          "id": null
+        }
+      ]
+    },
+    {
       "event_name": "アパマンショップ KPF2026 supported by dアニメストア(北九州ポップカルチャーフェスティバル2026)「ブルーアーカイブ」KPF2026 トークステージ Day2",
       "event_url": "https://www.eventernote.com/events/492812",
       "date": "2026-11-29",
@@ -382,28 +404,6 @@
         },
         {
           "name": "市来光弘",
-          "id": null
-        }
-      ]
-    },
-    {
-      "event_name": "アパマンショップ KPF2026 supported by dアニメストア(北九州ポップカルチャーフェスティバル2026)『ステラソラ』KPF2026ステージ 〜北九州の魔王さん、今年も会いに来ましたスペシャル〜 DAY2",
-      "event_url": "https://www.eventernote.com/events/494897",
-      "date": "2026-11-29",
-      "venue": "北九州メッセ(西日本総合展示場新館)",
-      "open_time": "",
-      "start_time": "14:15",
-      "actors": [
-        {
-          "name": "高田憂希",
-          "id": null
-        },
-        {
-          "name": "天音ゆかり",
-          "id": null
-        },
-        {
-          "name": "江原萌依",
           "id": null
         }
       ]

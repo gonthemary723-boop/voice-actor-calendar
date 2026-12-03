@@ -1,8 +1,8 @@
 {
   "actor_id": 77017,
   "actor_name": "長月あおい",
-  "fetched_at": "2026-12-02T12:56:42.823487",
-  "event_count": 52,
+  "fetched_at": "2026-12-03T17:03:59.868744",
+  "event_count": 53,
   "events": [
     {
       "event_name": "音泉祭り2027東京",
@@ -180,6 +180,64 @@
         },
         {
           "name": "小林千晃",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "アークナイツ：エンドフィールド 1st Anniversary Festival DAY1",
+      "event_url": "https://www.eventernote.com/events/502404",
+      "date": "2027-01-10",
+      "venue": "幕張メッセ 国際展示場ホール",
+      "open_time": "10:00",
+      "start_time": "10:00",
+      "actors": [
+        {
+          "name": "百花繚乱",
+          "id": null
+        },
+        {
+          "name": "明坂聡美",
+          "id": null
+        },
+        {
+          "name": "明透",
+          "id": null
+        },
+        {
+          "name": "速水奨",
+          "id": null
+        },
+        {
+          "name": "大橋彩香",
+          "id": null
+        },
+        {
+          "name": "佐々木李子",
+          "id": null
+        },
+        {
+          "name": "津田拓也",
+          "id": null
+        },
+        {
+          "name": "長月あおい",
+          "id": null
+        },
+        {
+          "name": "木島隆一",
+          "id": null
+        },
+        {
+          "name": "石橋陽彩",
+          "id": null
+        },
+        {
+          "name": "渡辺明乃",
+          "id": null
+        },
+        {
+          "name": "ヰ世界情緒",
           "id": null
         }
       ]
