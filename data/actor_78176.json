@@ -1,9 +1,45 @@
 {
   "actor_id": 78176,
   "actor_name": "浅見香月",
-  "fetched_at": "2026-12-03T17:07:48.001893",
-  "event_count": 46,
+  "fetched_at": "2026-12-04T22:26:09.061395",
+  "event_count": 48,
   "events": [
+    {
+      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 昼の部(2027年7月18日)",
+      "event_url": "https://www.eventernote.com/events/502515",
+      "date": "2027-07-18",
+      "venue": "MIRAIEリアン コミュニティホール七間町",
+      "open_time": "12:00",
+      "start_time": "12:45",
+      "actors": [
+        {
+          "name": "浅見香月",
+          "id": null
+        },
+        {
+          "name": "乾夏寧",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2027年7月18日)",
+      "event_url": "https://www.eventernote.com/events/502514",
+      "date": "2027-07-18",
+      "venue": "MIRAIEリアン コミュニティホール七間町",
+      "open_time": "15:30",
+      "start_time": "16:15",
+      "actors": [
+        {
+          "name": "浅見香月",
+          "id": null
+        },
+        {
+          "name": "乾夏寧",
+          "id": null
+        }
+      ]
+    },
     {
       "event_name": "ことばとば【1部】(2027年4月18日)",
       "event_url": "https://www.eventernote.com/events/500086",

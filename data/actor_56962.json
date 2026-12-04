@@ -1,9 +1,45 @@
 {
   "actor_id": 56962,
   "actor_name": "薄井友里",
-  "fetched_at": "2026-12-03T17:05:40.186292",
-  "event_count": 100,
+  "fetched_at": "2026-12-04T22:24:02.855834",
+  "event_count": 102,
   "events": [
+    {
+      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2027年7月25日)",
+      "event_url": "https://www.eventernote.com/events/502519",
+      "date": "2027-07-25",
+      "venue": "MIRAIEリアン コミュニティホール七間町",
+      "open_time": "15:30",
+      "start_time": "16:15",
+      "actors": [
+        {
+          "name": "薄井友里",
+          "id": null
+        },
+        {
+          "name": "長月あおい",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 昼の部(2027年7月25日)",
+      "event_url": "https://www.eventernote.com/events/502518",
+      "date": "2027-07-25",
+      "venue": "MIRAIEリアン コミュニティホール七間町",
+      "open_time": "12:00",
+      "start_time": "12:45",
+      "actors": [
+        {
+          "name": "薄井友里",
+          "id": null
+        },
+        {
+          "name": "長月あおい",
+          "id": null
+        }
+      ]
+    },
     {
       "event_name": "ことばとば【1部】(2027年1月31日)",
       "event_url": "https://www.eventernote.com/events/496535",
