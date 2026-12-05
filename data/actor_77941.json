@@ -1,16 +1,16 @@
 {
   "actor_id": 77941,
   "actor_name": "松田彩音",
-  "fetched_at": "2026-12-04T22:24:11.129841",
+  "fetched_at": "2026-12-05T22:13:41.808308",
   "event_count": 48,
   "events": [
     {
-      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 昼の部(2027年7月11日)",
-      "event_url": "https://www.eventernote.com/events/502516",
+      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2027年7月11日)",
+      "event_url": "https://www.eventernote.com/events/502517",
       "date": "2027-07-11",
       "venue": "静岡県コンベンションアーツセンター「グランシップ」6F 交流ホール",
-      "open_time": "12:00",
-      "start_time": "12:45",
+      "open_time": "15:30",
+      "start_time": "16:15",
       "actors": [
         {
           "name": "川村玲奈",
@@ -23,12 +23,12 @@
       ]
     },
     {
-      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2027年7月11日)",
-      "event_url": "https://www.eventernote.com/events/502517",
+      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 昼の部(2027年7月11日)",
+      "event_url": "https://www.eventernote.com/events/502516",
       "date": "2027-07-11",
       "venue": "静岡県コンベンションアーツセンター「グランシップ」6F 交流ホール",
-      "open_time": "15:30",
-      "start_time": "16:15",
+      "open_time": "12:00",
+      "start_time": "12:45",
       "actors": [
         {
           "name": "川村玲奈",
@@ -239,12 +239,12 @@
       ]
     },
     {
-      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 夜の部",
-      "event_url": "https://www.eventernote.com/events/496994",
+      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 昼の部",
+      "event_url": "https://www.eventernote.com/events/496993",
       "date": "2027-01-24",
       "venue": "浜離宮朝日ホール 小ホール",
-      "open_time": "16:45",
-      "start_time": "17:30",
+      "open_time": "13:15",
+      "start_time": "14:00",
       "actors": [
         {
           "name": "薄井友里",
@@ -269,12 +269,12 @@
       ]
     },
     {
-      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 昼の部",
-      "event_url": "https://www.eventernote.com/events/496993",
+      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 夜の部",
+      "event_url": "https://www.eventernote.com/events/496994",
       "date": "2027-01-24",
       "venue": "浜離宮朝日ホール 小ホール",
-      "open_time": "13:15",
-      "start_time": "14:00",
+      "open_time": "16:45",
+      "start_time": "17:30",
       "actors": [
         {
           "name": "薄井友里",

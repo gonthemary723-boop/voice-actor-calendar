@@ -1,7 +1,7 @@
 {
   "actor_id": 77781,
   "actor_name": "七瀬つむぎ",
-  "fetched_at": "2026-12-04T22:23:01.261906",
+  "fetched_at": "2026-12-05T22:12:27.509123",
   "event_count": 79,
   "events": [
     {
@@ -527,12 +527,12 @@
       ]
     },
     {
-      "event_name": "［Otona Project 第七十四弾］演劇ユニット【爆走おとな小学生】第二十九回全校集会 \"朗読×ACT\"theater『アイディール・セミナー/Prologue session-Replay-』③第3セッション",
-      "event_url": "https://www.eventernote.com/events/502443",
+      "event_name": "［Otona Project 第七十四弾］演劇ユニット【爆走おとな小学生】第二十九回全校集会 \"朗読×ACT\"theater『アイディール・セミナー/Prologue session-Replay-』④第4セッション",
+      "event_url": "https://www.eventernote.com/events/502445",
       "date": "2027-01-29",
       "venue": "シアター1010",
       "open_time": "",
-      "start_time": "13:30",
+      "start_time": "18:30",
       "actors": [
         {
           "name": "小田柚葉",
@@ -567,7 +567,7 @@
           "id": null
         },
         {
-          "name": "日高里緒",
+          "name": "夏目綾",
           "id": null
         },
         {
@@ -685,12 +685,12 @@
       ]
     },
     {
-      "event_name": "［Otona Project 第七十四弾］演劇ユニット【爆走おとな小学生】第二十九回全校集会 \"朗読×ACT\"theater『アイディール・セミナー/Prologue session-Replay-』④第4セッション",
-      "event_url": "https://www.eventernote.com/events/502445",
+      "event_name": "［Otona Project 第七十四弾］演劇ユニット【爆走おとな小学生】第二十九回全校集会 \"朗読×ACT\"theater『アイディール・セミナー/Prologue session-Replay-』③第3セッション",
+      "event_url": "https://www.eventernote.com/events/502443",
       "date": "2027-01-29",
       "venue": "シアター1010",
       "open_time": "",
-      "start_time": "18:30",
+      "start_time": "13:30",
       "actors": [
         {
           "name": "小田柚葉",
@@ -725,7 +725,7 @@
           "id": null
         },
         {
-          "name": "夏目綾",
+          "name": "日高里緒",
           "id": null
         },
         {
