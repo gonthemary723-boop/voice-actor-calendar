@@ -1,7 +1,7 @@
 {
   "actor_id": 77650,
   "actor_name": "伊藤舞音",
-  "fetched_at": "2026-12-05T22:12:53.323565",
+  "fetched_at": "2026-12-06T22:17:28.436533",
   "event_count": 93,
   "events": [
     {
@@ -101,12 +101,12 @@
       ]
     },
     {
-      "event_name": "OKAZU BANQUET ～３食おかづ付き！1食目",
-      "event_url": "https://www.eventernote.com/events/502291",
+      "event_name": "OKAZU BANQUET ～３食おかづ付き！2食目",
+      "event_url": "https://www.eventernote.com/events/502293",
       "date": "2027-03-21",
       "venue": "歌舞伎町劇場",
       "open_time": "",
-      "start_time": "15:00",
+      "start_time": "17:30",
       "actors": [
         {
           "name": "伊藤舞音",
@@ -123,12 +123,12 @@
       ]
     },
     {
-      "event_name": "OKAZU BANQUET ～３食おかづ付き！2食目",
-      "event_url": "https://www.eventernote.com/events/502293",
+      "event_name": "OKAZU BANQUET ～３食おかづ付き！1食目",
+      "event_url": "https://www.eventernote.com/events/502291",
       "date": "2027-03-21",
       "venue": "歌舞伎町劇場",
       "open_time": "",
-      "start_time": "17:30",
+      "start_time": "15:00",
       "actors": [
         {
           "name": "伊藤舞音",
@@ -2423,10 +2423,6 @@
           "id": null
         },
         {
-          "name": "アミマネラ(シンデレラガールズ)",
-          "id": null
-        },
-        {
           "name": "大橋彩香",
           "id": null
         },
@@ -2713,16 +2709,20 @@
         {
           "name": "赤羽根健治",
           "id": null
+        },
+        {
+          "name": "赤羽根健治",
+          "id": null
         }
       ]
     },
     {
-      "event_name": "ぷちうるふ1stみーてぃん2025　昼の部",
-      "event_url": "https://www.eventernote.com/events/439960",
+      "event_name": "ぷちうるふ1stみーてぃん2025　夜の部",
+      "event_url": "https://www.eventernote.com/events/439961",
       "date": "2025-10-11",
       "venue": "HYPERMIX門前仲町",
       "open_time": "",
-      "start_time": "15:00",
+      "start_time": "19:00",
       "actors": [
         {
           "name": "伊藤舞音",
@@ -2743,12 +2743,12 @@
       ]
     },
     {
-      "event_name": "ぷちうるふ1stみーてぃん2025　夜の部",
-      "event_url": "https://www.eventernote.com/events/439961",
+      "event_name": "ぷちうるふ1stみーてぃん2025　昼の部",
+      "event_url": "https://www.eventernote.com/events/439960",
       "date": "2025-10-11",
       "venue": "HYPERMIX門前仲町",
       "open_time": "",
-      "start_time": "19:00",
+      "start_time": "15:00",
       "actors": [
         {
           "name": "伊藤舞音",

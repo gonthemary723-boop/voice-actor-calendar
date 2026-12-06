@@ -1,7 +1,7 @@
 {
   "actor_id": 16058,
   "actor_name": "春咲暖",
-  "fetched_at": "2026-12-05T22:15:04.246206",
+  "fetched_at": "2026-12-06T22:19:44.333120",
   "event_count": 563,
   "events": [
     {
@@ -3821,10 +3821,6 @@
           "id": null
         },
         {
-          "name": "アミマネラ(シンデレラガールズ)",
-          "id": null
-        },
-        {
           "name": "大橋彩香",
           "id": null
         },
@@ -4106,6 +4102,10 @@
         },
         {
           "name": "日高里菜",
+          "id": null
+        },
+        {
+          "name": "赤羽根健治",
           "id": null
         },
         {
@@ -26675,7 +26675,7 @@
           "id": null
         },
         {
-          "name": "DEAR KISS",
+          "name": "dear kiss",
           "id": null
         },
         {

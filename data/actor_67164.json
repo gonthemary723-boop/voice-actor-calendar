@@ -1,7 +1,7 @@
 {
   "actor_id": 67164,
   "actor_name": "陽高真白",
-  "fetched_at": "2026-12-05T22:15:27.226960",
+  "fetched_at": "2026-12-06T22:20:07.861009",
   "event_count": 143,
   "events": [
     {
@@ -1335,12 +1335,12 @@
       ]
     },
     {
-      "event_name": "「時光代理人-LINK CLICK- Game of Rules」THE MUSICAL 6/21 17:00",
-      "event_url": "https://www.eventernote.com/events/474074",
+      "event_name": "「時光代理人-LINK CLICK- Game of Rules」THE MUSICAL 6/21 12:30",
+      "event_url": "https://www.eventernote.com/events/474077",
       "date": "2026-06-21",
       "venue": "IMM THEATER",
       "open_time": "",
-      "start_time": "17:00",
+      "start_time": "12:30",
       "actors": [
         {
           "name": "武子直輝",
@@ -1393,12 +1393,12 @@
       ]
     },
     {
-      "event_name": "「時光代理人-LINK CLICK- Game of Rules」THE MUSICAL 6/21 12:30",
-      "event_url": "https://www.eventernote.com/events/474077",
+      "event_name": "「時光代理人-LINK CLICK- Game of Rules」THE MUSICAL 6/21 17:00",
+      "event_url": "https://www.eventernote.com/events/474074",
       "date": "2026-06-21",
       "venue": "IMM THEATER",
       "open_time": "",
-      "start_time": "12:30",
+      "start_time": "17:00",
       "actors": [
         {
           "name": "武子直輝",
@@ -3317,10 +3317,6 @@
           "id": null
         },
         {
-          "name": "アミマネラ(シンデレラガールズ)",
-          "id": null
-        },
-        {
           "name": "大橋彩香",
           "id": null
         },
@@ -3602,6 +3598,10 @@
         },
         {
           "name": "日高里菜",
+          "id": null
+        },
+        {
+          "name": "赤羽根健治",
           "id": null
         },
         {

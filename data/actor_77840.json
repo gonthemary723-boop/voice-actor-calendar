@@ -1,7 +1,7 @@
 {
   "actor_id": 77840,
   "actor_name": "川村玲奈",
-  "fetched_at": "2026-12-05T22:13:16.239194",
+  "fetched_at": "2026-12-06T22:17:52.122368",
   "event_count": 73,
   "events": [
     {
@@ -77,12 +77,12 @@
       ]
     },
     {
-      "event_name": "OKAZU BANQUET ～３食おかづ付き！1食目",
-      "event_url": "https://www.eventernote.com/events/502291",
+      "event_name": "OKAZU BANQUET ～３食おかづ付き！2食目",
+      "event_url": "https://www.eventernote.com/events/502293",
       "date": "2027-03-21",
       "venue": "歌舞伎町劇場",
       "open_time": "",
-      "start_time": "15:00",
+      "start_time": "17:30",
       "actors": [
         {
           "name": "伊藤舞音",
@@ -99,12 +99,12 @@
       ]
     },
     {
-      "event_name": "OKAZU BANQUET ～３食おかづ付き！2食目",
-      "event_url": "https://www.eventernote.com/events/502293",
+      "event_name": "OKAZU BANQUET ～３食おかづ付き！1食目",
+      "event_url": "https://www.eventernote.com/events/502291",
       "date": "2027-03-21",
       "venue": "歌舞伎町劇場",
       "open_time": "",
-      "start_time": "17:30",
+      "start_time": "15:00",
       "actors": [
         {
           "name": "伊藤舞音",
@@ -429,12 +429,12 @@
       ]
     },
     {
-      "event_name": "星空朗読会 ゲスト：川村 玲奈 様(15時40分の回)",
-      "event_url": "https://www.eventernote.com/events/499290",
+      "event_name": "星空朗読会 ゲスト：川村 玲奈 様(13時の回)",
+      "event_url": "https://www.eventernote.com/events/499289",
       "date": "2026-12-06",
       "venue": "あすたむらんど徳島",
       "open_time": "",
-      "start_time": "15:40",
+      "start_time": "13:00",
       "actors": [
         {
           "name": "川村玲奈",
@@ -443,12 +443,12 @@
       ]
     },
     {
-      "event_name": "星空朗読会 ゲスト：川村 玲奈 様(13時の回)",
-      "event_url": "https://www.eventernote.com/events/499289",
+      "event_name": "星空朗読会 ゲスト：川村 玲奈 様(15時40分の回)",
+      "event_url": "https://www.eventernote.com/events/499290",
       "date": "2026-12-06",
       "venue": "あすたむらんど徳島",
       "open_time": "",
-      "start_time": "13:00",
+      "start_time": "15:40",
       "actors": [
         {
           "name": "川村玲奈",
@@ -1451,10 +1451,6 @@
           "id": null
         },
         {
-          "name": "アミマネラ(シンデレラガールズ)",
-          "id": null
-        },
-        {
           "name": "大橋彩香",
           "id": null
         },
@@ -1736,6 +1732,10 @@
         },
         {
           "name": "日高里菜",
+          "id": null
+        },
+        {
+          "name": "赤羽根健治",
           "id": null
         },
         {
