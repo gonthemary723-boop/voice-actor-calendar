@@ -1,7 +1,7 @@
 {
   "actor_id": 67164,
   "actor_name": "陽高真白",
-  "fetched_at": "2026-12-08T04:05:15.373390",
+  "fetched_at": "2026-12-09T01:15:06.035995",
   "event_count": 143,
   "events": [
     {
@@ -774,7 +774,7 @@
       "event_name": "舞台「アサルトリリィ」上演会 ①",
       "event_url": "https://www.eventernote.com/events/476421",
       "date": "2026-07-17",
-      "venue": "シアター1010",
+      "venue": "シアター1010(足立区文化芸術劇場)",
       "open_time": "18:00",
       "start_time": "19:00",
       "actors": [
