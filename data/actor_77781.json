@@ -1,7 +1,7 @@
 {
   "actor_id": 77781,
   "actor_name": "七瀬つむぎ",
-  "fetched_at": "2026-12-09T01:12:08.553284",
+  "fetched_at": "2026-12-10T05:32:50.297591",
   "event_count": 79,
   "events": [
     {
@@ -369,6 +369,22 @@
         {
           "name": "溝渕智都",
           "id": null
+        },
+        {
+          "name": "髙橋美空",
+          "id": null
+        },
+        {
+          "name": "小森結梨",
+          "id": null
+        },
+        {
+          "name": "原田彩楓",
+          "id": null
+        },
+        {
+          "name": "長澤茉里奈",
+          "id": null
         }
       ]
     },
@@ -522,6 +538,22 @@
         },
         {
           "name": "溝渕智都",
+          "id": null
+        },
+        {
+          "name": "髙橋美空",
+          "id": null
+        },
+        {
+          "name": "小森結梨",
+          "id": null
+        },
+        {
+          "name": "原田彩楓",
+          "id": null
+        },
+        {
+          "name": "長澤茉里奈",
           "id": null
         }
       ]
@@ -681,6 +713,18 @@
         {
           "name": "溝渕智都",
           "id": null
+        },
+        {
+          "name": "門林有羽",
+          "id": null
+        },
+        {
+          "name": "益田珠希",
+          "id": null
+        },
+        {
+          "name": "田中咲帆",
+          "id": null
         }
       ]
     },
@@ -839,6 +883,18 @@
         {
           "name": "溝渕智都",
           "id": null
+        },
+        {
+          "name": "門林有羽",
+          "id": null
+        },
+        {
+          "name": "益田珠希",
+          "id": null
+        },
+        {
+          "name": "田中咲帆",
+          "id": null
         }
       ]
     },
@@ -992,6 +1048,22 @@
         },
         {
           "name": "溝渕智都",
+          "id": null
+        },
+        {
+          "name": "髙橋美空",
+          "id": null
+        },
+        {
+          "name": "益田珠希",
+          "id": null
+        },
+        {
+          "name": "原田彩楓",
+          "id": null
+        },
+        {
+          "name": "長澤茉里奈",
           "id": null
         }
       ]
@@ -1150,6 +1222,18 @@
         },
         {
           "name": "溝渕智都",
+          "id": null
+        },
+        {
+          "name": "髙橋美空",
+          "id": null
+        },
+        {
+          "name": "小森結梨",
+          "id": null
+        },
+        {
+          "name": "長澤茉里奈",
           "id": null
         }
       ]
