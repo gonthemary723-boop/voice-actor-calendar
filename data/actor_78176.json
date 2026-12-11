@@ -1,8 +1,8 @@
 {
   "actor_id": 78176,
   "actor_name": "浅見香月",
-  "fetched_at": "2026-12-10T05:36:12.894857",
-  "event_count": 48,
+  "fetched_at": "2026-12-11T07:32:43.049535",
+  "event_count": 49,
   "events": [
     {
       "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2027年7月18日)",
@@ -183,6 +183,20 @@
       "venue": "アニメイト秋葉原1号館 7F",
       "open_time": "",
       "start_time": "17:00",
+      "actors": [
+        {
+          "name": "浅見香月",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "『VOICEスタイルVOL.8』発売記念 浅見香月さんイベント HMV回",
+      "event_url": "https://www.eventernote.com/events/503504",
+      "date": "2026-12-26",
+      "venue": "HMV&BOOKS SHIBUYA 6Fイベントスペース",
+      "open_time": "",
+      "start_time": "13:00",
       "actors": [
         {
           "name": "浅見香月",

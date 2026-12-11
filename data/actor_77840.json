@@ -1,7 +1,7 @@
 {
   "actor_id": 77840,
   "actor_name": "川村玲奈",
-  "fetched_at": "2026-12-10T05:33:40.139399",
+  "fetched_at": "2026-12-11T07:30:22.210750",
   "event_count": 73,
   "events": [
     {
@@ -121,12 +121,12 @@
       ]
     },
     {
-      "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【1回目】",
-      "event_url": "https://www.eventernote.com/events/500473",
+      "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【2回目】",
+      "event_url": "https://www.eventernote.com/events/500474",
       "date": "2027-03-14",
       "venue": "アニメイト大阪日本橋 5Fイベントホール",
-      "open_time": "11:00",
-      "start_time": "12:00",
+      "open_time": "14:00",
+      "start_time": "15:00",
       "actors": [
         {
           "name": "学園アイドルマスター",
@@ -143,12 +143,12 @@
       ]
     },
     {
-      "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【2回目】",
-      "event_url": "https://www.eventernote.com/events/500474",
+      "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【1回目】",
+      "event_url": "https://www.eventernote.com/events/500473",
       "date": "2027-03-14",
       "venue": "アニメイト大阪日本橋 5Fイベントホール",
-      "open_time": "14:00",
-      "start_time": "15:00",
+      "open_time": "11:00",
+      "start_time": "12:00",
       "actors": [
         {
           "name": "学園アイドルマスター",

@@ -1,8 +1,8 @@
 {
   "actor_id": 77941,
   "actor_name": "松田彩音",
-  "fetched_at": "2026-12-10T05:34:06.086599",
-  "event_count": 48,
+  "fetched_at": "2026-12-11T07:30:45.927876",
+  "event_count": 49,
   "events": [
     {
       "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2027年7月11日)",
@@ -234,6 +234,20 @@
         },
         {
           "name": "DIALOGUE＋",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "2027第15屆台北國際動漫節 ICHIBAN JAPAN 日本館 STAGE 1/30 松田彩音 talkshow&サイン会",
+      "event_url": "https://www.eventernote.com/events/503466",
+      "date": "2027-01-30",
+      "venue": "TWTC Hall 1 台北世界貿易中心展覽一館(世貿一館)/台北世界貿易センター展示ホール1号館",
+      "open_time": "10:00",
+      "start_time": "11:00",
+      "actors": [
+        {
+          "name": "松田彩音",
           "id": null
         }
       ]
