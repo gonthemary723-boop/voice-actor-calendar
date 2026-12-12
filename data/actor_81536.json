@@ -1,8 +1,8 @@
 {
   "actor_id": 81536,
   "actor_name": "天音ゆかり",
-  "fetched_at": "2026-12-11T07:32:35.146724",
-  "event_count": 62,
+  "fetched_at": "2026-12-12T07:29:23.162110",
+  "event_count": 64,
   "events": [
     {
       "event_name": "【振替】セカショ朗読会‐00‐ ＜昼の部＞",
@@ -30,6 +30,58 @@
         },
         {
           "name": "天音ゆかり",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "天音ゆかり・小鹿なお・希水しお・七瀬つむぎのTAI GAME²!! 昼の部",
+      "event_url": "https://www.eventernote.com/events/503689",
+      "date": "2027-03-07",
+      "venue": "有明セントラルタワー 4Fホール",
+      "open_time": "12:30",
+      "start_time": "13:00",
+      "actors": [
+        {
+          "name": "天音ゆかり",
+          "id": null
+        },
+        {
+          "name": "小鹿なお",
+          "id": null
+        },
+        {
+          "name": "希水しお",
+          "id": null
+        },
+        {
+          "name": "七瀬つむぎ",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "天音ゆかり・小鹿なお・希水しお・七瀬つむぎのTAI GAME²!! 夜の部",
+      "event_url": "https://www.eventernote.com/events/503690",
+      "date": "2027-03-07",
+      "venue": "有明セントラルタワー 4Fホール",
+      "open_time": "15:30",
+      "start_time": "16:00",
+      "actors": [
+        {
+          "name": "天音ゆかり",
+          "id": null
+        },
+        {
+          "name": "小鹿なお",
+          "id": null
+        },
+        {
+          "name": "希水しお",
+          "id": null
+        },
+        {
+          "name": "七瀬つむぎ",
           "id": null
         }
       ]

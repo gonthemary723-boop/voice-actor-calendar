@@ -1,8 +1,8 @@
 {
   "actor_id": 56410,
   "actor_name": "小鹿なお",
-  "fetched_at": "2026-12-11T07:29:07.066955",
-  "event_count": 75,
+  "fetched_at": "2026-12-12T07:25:35.300630",
+  "event_count": 78,
   "events": [
     {
       "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 昼の部(2027年5月16日)",
@@ -36,6 +36,76 @@
         },
         {
           "name": "小鹿なお",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "天音ゆかり・小鹿なお・希水しお・七瀬つむぎのTAI GAME²!! 夜の部",
+      "event_url": "https://www.eventernote.com/events/503690",
+      "date": "2027-03-07",
+      "venue": "有明セントラルタワー 4Fホール",
+      "open_time": "15:30",
+      "start_time": "16:00",
+      "actors": [
+        {
+          "name": "天音ゆかり",
+          "id": null
+        },
+        {
+          "name": "小鹿なお",
+          "id": null
+        },
+        {
+          "name": "希水しお",
+          "id": null
+        },
+        {
+          "name": "七瀬つむぎ",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "天音ゆかり・小鹿なお・希水しお・七瀬つむぎのTAI GAME²!! 昼の部",
+      "event_url": "https://www.eventernote.com/events/503689",
+      "date": "2027-03-07",
+      "venue": "有明セントラルタワー 4Fホール",
+      "open_time": "12:30",
+      "start_time": "13:00",
+      "actors": [
+        {
+          "name": "天音ゆかり",
+          "id": null
+        },
+        {
+          "name": "小鹿なお",
+          "id": null
+        },
+        {
+          "name": "希水しお",
+          "id": null
+        },
+        {
+          "name": "七瀬つむぎ",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "小鹿なお・稲垣好トークショー",
+      "event_url": "https://www.eventernote.com/events/503612",
+      "date": "2027-02-21",
+      "venue": "横浜市西公会堂",
+      "open_time": "12:00",
+      "start_time": "13:00",
+      "actors": [
+        {
+          "name": "小鹿なお",
+          "id": null
+        },
+        {
+          "name": "稲垣好",
           "id": null
         }
       ]
