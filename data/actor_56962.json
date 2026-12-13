@@ -1,8 +1,8 @@
 {
   "actor_id": 56962,
   "actor_name": "薄井友里",
-  "fetched_at": "2026-12-12T07:27:16.985323",
-  "event_count": 102,
+  "fetched_at": "2026-12-13T05:52:49.684661",
+  "event_count": 104,
   "events": [
     {
       "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2027年7月25日)",
@@ -36,6 +36,34 @@
         },
         {
           "name": "長月あおい",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "『薄井友里のツイてる！フロンティア』番組イベント〈夜の部〉",
+      "event_url": "https://www.eventernote.com/events/503869",
+      "date": "2027-04-17",
+      "venue": "R'sアートコート(労音大久保会館)",
+      "open_time": "18:00",
+      "start_time": "18:30",
+      "actors": [
+        {
+          "name": "薄井友里",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "『薄井友里のツイてる！フロンティア』番組イベント〈昼の部〉",
+      "event_url": "https://www.eventernote.com/events/503868",
+      "date": "2027-04-17",
+      "venue": "R'sアートコート(労音大久保会館)",
+      "open_time": "13:30",
+      "start_time": "14:00",
+      "actors": [
+        {
+          "name": "薄井友里",
           "id": null
         }
       ]
