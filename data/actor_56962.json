@@ -1,7 +1,7 @@
 {
   "actor_id": 56962,
   "actor_name": "薄井友里",
-  "fetched_at": "2026-12-13T05:52:49.684661",
+  "fetched_at": "2026-12-14T05:29:41.961537",
   "event_count": 104,
   "events": [
     {
@@ -243,12 +243,12 @@
       ]
     },
     {
-      "event_name": "北海道ベストフレンドパーク 1部(2027年1月10日)",
-      "event_url": "https://www.eventernote.com/events/493714",
+      "event_name": "北海道ベストフレンドパーク 2部(2027年1月10日)",
+      "event_url": "https://www.eventernote.com/events/493715",
       "date": "2027-01-10",
       "venue": "札幌国際交流館 ライラックホール",
-      "open_time": "12:30",
-      "start_time": "13:00",
+      "open_time": "16:00",
+      "start_time": "16:30",
       "actors": [
         {
           "name": "花岩香奈",
@@ -261,12 +261,12 @@
       ]
     },
     {
-      "event_name": "北海道ベストフレンドパーク 2部(2027年1月10日)",
-      "event_url": "https://www.eventernote.com/events/493715",
+      "event_name": "北海道ベストフレンドパーク 1部(2027年1月10日)",
+      "event_url": "https://www.eventernote.com/events/493714",
       "date": "2027-01-10",
       "venue": "札幌国際交流館 ライラックホール",
-      "open_time": "16:00",
-      "start_time": "16:30",
+      "open_time": "12:30",
+      "start_time": "13:00",
       "actors": [
         {
           "name": "花岩香奈",
