@@ -1,7 +1,7 @@
 {
   "actor_id": 77840,
   "actor_name": "川村玲奈",
-  "fetched_at": "2026-12-14T05:29:26.193788",
+  "fetched_at": "2026-12-15T11:54:02.407073",
   "event_count": 73,
   "events": [
     {
@@ -249,12 +249,12 @@
       ]
     },
     {
-      "event_name": "朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日 ソワレ",
-      "event_url": "https://www.eventernote.com/events/499363",
+      "event_name": "朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日 マチネ",
+      "event_url": "https://www.eventernote.com/events/499362",
       "date": "2027-01-30",
       "venue": "武蔵野芸能劇場 小劇場",
-      "open_time": "16:15",
-      "start_time": "17:00",
+      "open_time": "12:15",
+      "start_time": "13:00",
       "actors": [
         {
           "name": "堀金蒼平",
@@ -291,12 +291,12 @@
       ]
     },
     {
-      "event_name": "朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日 マチネ",
-      "event_url": "https://www.eventernote.com/events/499362",
+      "event_name": "朗読劇『明治法廷異聞 ―残照の狼牙―』1月30日 ソワレ",
+      "event_url": "https://www.eventernote.com/events/499363",
       "date": "2027-01-30",
       "venue": "武蔵野芸能劇場 小劇場",
-      "open_time": "12:15",
-      "start_time": "13:00",
+      "open_time": "16:15",
+      "start_time": "17:00",
       "actors": [
         {
           "name": "堀金蒼平",
