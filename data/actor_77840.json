@@ -1,7 +1,7 @@
 {
   "actor_id": 77840,
   "actor_name": "川村玲奈",
-  "fetched_at": "2026-12-16T07:19:16.989876",
+  "fetched_at": "2026-12-16T22:32:19.529291",
   "event_count": 73,
   "events": [
     {
@@ -121,28 +121,6 @@
       ]
     },
     {
-      "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【1回目】",
-      "event_url": "https://www.eventernote.com/events/500473",
-      "date": "2027-03-14",
-      "venue": "アニメイト大阪日本橋 5Fイベントホール",
-      "open_time": "11:00",
-      "start_time": "12:00",
-      "actors": [
-        {
-          "name": "学園アイドルマスター",
-          "id": null
-        },
-        {
-          "name": "安倍彩野夏",
-          "id": null
-        },
-        {
-          "name": "川村玲奈",
-          "id": null
-        }
-      ]
-    },
-    {
       "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【2回目】",
       "event_url": "https://www.eventernote.com/events/500474",
       "date": "2027-03-14",
@@ -165,43 +143,23 @@
       ]
     },
     {
-      "event_name": "朗読劇『明治法廷異聞 ―残照の狼牙―』1月31日 ソワレ",
-      "event_url": "https://www.eventernote.com/events/499365",
-      "date": "2027-01-31",
-      "venue": "武蔵野芸能劇場 小劇場",
-      "open_time": "16:15",
-      "start_time": "17:00",
+      "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【1回目】",
+      "event_url": "https://www.eventernote.com/events/500473",
+      "date": "2027-03-14",
+      "venue": "アニメイト大阪日本橋 5Fイベントホール",
+      "open_time": "11:00",
+      "start_time": "12:00",
       "actors": [
         {
-          "name": "堀金蒼平",
+          "name": "学園アイドルマスター",
           "id": null
         },
         {
-          "name": "村井雄治",
-          "id": null
-        },
-        {
-          "name": "柳澤美月",
-          "id": null
-        },
-        {
-          "name": "山崎直宣",
+          "name": "安倍彩野夏",
           "id": null
         },
         {
           "name": "川村玲奈",
-          "id": null
-        },
-        {
-          "name": "波間まさし",
-          "id": null
-        },
-        {
-          "name": "清水大登",
-          "id": null
-        },
-        {
-          "name": "花まどか",
           "id": null
         }
       ]
@@ -223,7 +181,45 @@
           "id": null
         },
         {
-          "name": "柳澤美月",
+          "name": "山崎直宣",
+          "id": null
+        },
+        {
+          "name": "川村玲奈",
+          "id": null
+        },
+        {
+          "name": "清水大登",
+          "id": null
+        },
+        {
+          "name": "花まどか",
+          "id": null
+        },
+        {
+          "name": "清水大登",
+          "id": null
+        },
+        {
+          "name": "花まどか",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "朗読劇『明治法廷異聞 ―残照の狼牙―』1月31日 ソワレ",
+      "event_url": "https://www.eventernote.com/events/499365",
+      "date": "2027-01-31",
+      "venue": "武蔵野芸能劇場 小劇場",
+      "open_time": "16:15",
+      "start_time": "17:00",
+      "actors": [
+        {
+          "name": "堀金蒼平",
+          "id": null
+        },
+        {
+          "name": "村井雄治",
           "id": null
         },
         {
@@ -235,7 +231,11 @@
           "id": null
         },
         {
-          "name": "波間まさし",
+          "name": "清水大登",
+          "id": null
+        },
+        {
+          "name": "花まどか",
           "id": null
         },
         {
@@ -265,10 +265,6 @@
           "id": null
         },
         {
-          "name": "柳澤美月",
-          "id": null
-        },
-        {
           "name": "山崎直宣",
           "id": null
         },
@@ -277,7 +273,11 @@
           "id": null
         },
         {
-          "name": "波間まさし",
+          "name": "清水大登",
+          "id": null
+        },
+        {
+          "name": "花まどか",
           "id": null
         },
         {
@@ -307,10 +307,6 @@
           "id": null
         },
         {
-          "name": "柳澤美月",
-          "id": null
-        },
-        {
           "name": "山崎直宣",
           "id": null
         },
@@ -319,7 +315,11 @@
           "id": null
         },
         {
-          "name": "波間まさし",
+          "name": "清水大登",
+          "id": null
+        },
+        {
+          "name": "花まどか",
           "id": null
         },
         {

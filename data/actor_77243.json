@@ -1,7 +1,7 @@
 {
   "actor_id": 77243,
   "actor_name": "湊みや",
-  "fetched_at": "2026-12-16T07:19:05.146621",
+  "fetched_at": "2026-12-16T22:32:07.953984",
   "event_count": 62,
   "events": [
     {
@@ -117,8 +117,8 @@
       "event_url": "https://www.eventernote.com/events/497535",
       "date": "2026-12-20",
       "venue": "渋谷WOMB",
-      "open_time": "13:00",
-      "start_time": "13:00",
+      "open_time": "14:00",
+      "start_time": "14:30",
       "actors": [
         {
           "name": "KOIAI",
