@@ -1,8 +1,8 @@
 {
   "actor_id": 56962,
   "actor_name": "薄井友里",
-  "fetched_at": "2026-12-16T22:32:36.839102",
-  "event_count": 104,
+  "fetched_at": "2026-12-17T19:35:10.403336",
+  "event_count": 106,
   "events": [
     {
       "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2027年7月25日)",
@@ -64,6 +64,74 @@
       "actors": [
         {
           "name": "薄井友里",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "らいおんちゃん！－Ride On Chance！－ FANMEETING 2027 MARCH 第2部",
+      "event_url": "https://www.eventernote.com/events/504593",
+      "date": "2027-03-07",
+      "venue": "アニメイト池袋本店 B2F アニメイトシアター",
+      "open_time": "17:00",
+      "start_time": "17:30",
+      "actors": [
+        {
+          "name": "薄井友里",
+          "id": null
+        },
+        {
+          "name": "早坂弥優",
+          "id": null
+        },
+        {
+          "name": "伊藤舞音",
+          "id": null
+        },
+        {
+          "name": "里美咲華",
+          "id": null
+        },
+        {
+          "name": "飯田ヒカル",
+          "id": null
+        },
+        {
+          "name": "和久野愛佳",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "らいおんちゃん！－Ride On Chance！－ FANMEETING 2027 MARCH 第1部",
+      "event_url": "https://www.eventernote.com/events/504592",
+      "date": "2027-03-07",
+      "venue": "アニメイト池袋本店 B2F アニメイトシアター",
+      "open_time": "13:45",
+      "start_time": "14:15",
+      "actors": [
+        {
+          "name": "薄井友里",
+          "id": null
+        },
+        {
+          "name": "早坂弥優",
+          "id": null
+        },
+        {
+          "name": "伊藤舞音",
+          "id": null
+        },
+        {
+          "name": "里美咲華",
+          "id": null
+        },
+        {
+          "name": "飯田ヒカル",
+          "id": null
+        },
+        {
+          "name": "和久野愛佳",
           "id": null
         }
       ]

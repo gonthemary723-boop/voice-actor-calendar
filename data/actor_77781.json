@@ -1,7 +1,7 @@
 {
   "actor_id": 77781,
   "actor_name": "七瀬つむぎ",
-  "fetched_at": "2026-12-16T22:31:29.902565",
+  "fetched_at": "2026-12-17T19:34:09.486436",
   "event_count": 81,
   "events": [
     {
@@ -611,12 +611,12 @@
       ]
     },
     {
-      "event_name": "［Otona Project 第七十四弾］演劇ユニット【爆走おとな小学生】第二十九回全校集会 \"朗読×ACT\"theater『アイディール・セミナー/Prologue session-Replay-』④第4セッション",
-      "event_url": "https://www.eventernote.com/events/502445",
+      "event_name": "［Otona Project 第七十四弾］演劇ユニット【爆走おとな小学生】第二十九回全校集会 \"朗読×ACT\"theater『アイディール・セミナー/Prologue session-Replay-』③第3セッション",
+      "event_url": "https://www.eventernote.com/events/502443",
       "date": "2027-01-29",
       "venue": "シアター1010(足立区文化芸術劇場)",
       "open_time": "",
-      "start_time": "18:30",
+      "start_time": "13:30",
       "actors": [
         {
           "name": "小田柚葉",
@@ -651,7 +651,7 @@
           "id": null
         },
         {
-          "name": "夏目綾",
+          "name": "日高里緒",
           "id": null
         },
         {
@@ -781,12 +781,12 @@
       ]
     },
     {
-      "event_name": "［Otona Project 第七十四弾］演劇ユニット【爆走おとな小学生】第二十九回全校集会 \"朗読×ACT\"theater『アイディール・セミナー/Prologue session-Replay-』③第3セッション",
-      "event_url": "https://www.eventernote.com/events/502443",
+      "event_name": "［Otona Project 第七十四弾］演劇ユニット【爆走おとな小学生】第二十九回全校集会 \"朗読×ACT\"theater『アイディール・セミナー/Prologue session-Replay-』④第4セッション",
+      "event_url": "https://www.eventernote.com/events/502445",
       "date": "2027-01-29",
       "venue": "シアター1010(足立区文化芸術劇場)",
       "open_time": "",
-      "start_time": "13:30",
+      "start_time": "18:30",
       "actors": [
         {
           "name": "小田柚葉",
@@ -821,7 +821,7 @@
           "id": null
         },
         {
-          "name": "日高里緒",
+          "name": "夏目綾",
           "id": null
         },
         {
@@ -999,10 +999,6 @@
           "id": null
         },
         {
-          "name": "那華喜シイナ",
-          "id": null
-        },
-        {
           "name": "高畑結希",
           "id": null
         },
@@ -1117,6 +1113,10 @@
         {
           "name": "長澤茉里奈",
           "id": null
+        },
+        {
+          "name": "長澤茉里奈",
+          "id": null
         }
       ]
     },
@@ -1166,10 +1166,6 @@
         },
         {
           "name": "関口理咲",
-          "id": null
-        },
-        {
-          "name": "那華喜シイナ",
           "id": null
         },
         {
@@ -1282,6 +1278,10 @@
         },
         {
           "name": "小森結梨",
+          "id": null
+        },
+        {
+          "name": "長澤茉里奈",
           "id": null
         },
         {
@@ -2127,10 +2127,6 @@
           "id": null
         },
         {
-          "name": "早田健人",
-          "id": null
-        },
-        {
           "name": "鷲尾修斗",
           "id": null
         },
@@ -2144,6 +2140,10 @@
         },
         {
           "name": "小阪崇生",
+          "id": null
+        },
+        {
+          "name": "西本茉生",
           "id": null
         },
         {
@@ -2213,10 +2213,6 @@
           "id": null
         },
         {
-          "name": "早田健人",
-          "id": null
-        },
-        {
           "name": "鷲尾修斗",
           "id": null
         },
@@ -2230,6 +2226,10 @@
         },
         {
           "name": "小阪崇生",
+          "id": null
+        },
+        {
+          "name": "西本茉生",
           "id": null
         },
         {
@@ -2471,10 +2471,6 @@
           "id": null
         },
         {
-          "name": "早田健人",
-          "id": null
-        },
-        {
           "name": "濱健人",
           "id": null
         },
@@ -2488,6 +2484,10 @@
         },
         {
           "name": "小阪崇生",
+          "id": null
+        },
+        {
+          "name": "西本茉生",
           "id": null
         },
         {

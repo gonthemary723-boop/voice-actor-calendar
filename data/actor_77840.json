@@ -1,7 +1,7 @@
 {
   "actor_id": 77840,
   "actor_name": "川村玲奈",
-  "fetched_at": "2026-12-16T22:32:19.529291",
+  "fetched_at": "2026-12-17T19:34:54.618719",
   "event_count": 73,
   "events": [
     {
@@ -165,48 +165,6 @@
       ]
     },
     {
-      "event_name": "朗読劇『明治法廷異聞 ―残照の狼牙―』1月31日 マチネ",
-      "event_url": "https://www.eventernote.com/events/499364",
-      "date": "2027-01-31",
-      "venue": "武蔵野芸能劇場 小劇場",
-      "open_time": "12:15",
-      "start_time": "13:00",
-      "actors": [
-        {
-          "name": "堀金蒼平",
-          "id": null
-        },
-        {
-          "name": "村井雄治",
-          "id": null
-        },
-        {
-          "name": "山崎直宣",
-          "id": null
-        },
-        {
-          "name": "川村玲奈",
-          "id": null
-        },
-        {
-          "name": "清水大登",
-          "id": null
-        },
-        {
-          "name": "花まどか",
-          "id": null
-        },
-        {
-          "name": "清水大登",
-          "id": null
-        },
-        {
-          "name": "花まどか",
-          "id": null
-        }
-      ]
-    },
-    {
       "event_name": "朗読劇『明治法廷異聞 ―残照の狼牙―』1月31日 ソワレ",
       "event_url": "https://www.eventernote.com/events/499365",
       "date": "2027-01-31",
@@ -223,6 +181,10 @@
           "id": null
         },
         {
+          "name": "柳澤美月",
+          "id": null
+        },
+        {
           "name": "山崎直宣",
           "id": null
         },
@@ -239,7 +201,45 @@
           "id": null
         },
         {
+          "name": "花まどか",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "朗読劇『明治法廷異聞 ―残照の狼牙―』1月31日 マチネ",
+      "event_url": "https://www.eventernote.com/events/499364",
+      "date": "2027-01-31",
+      "venue": "武蔵野芸能劇場 小劇場",
+      "open_time": "12:15",
+      "start_time": "13:00",
+      "actors": [
+        {
+          "name": "堀金蒼平",
+          "id": null
+        },
+        {
+          "name": "村井雄治",
+          "id": null
+        },
+        {
+          "name": "柳澤美月",
+          "id": null
+        },
+        {
+          "name": "山崎直宣",
+          "id": null
+        },
+        {
+          "name": "川村玲奈",
+          "id": null
+        },
+        {
           "name": "清水大登",
+          "id": null
+        },
+        {
+          "name": "花まどか",
           "id": null
         },
         {
@@ -265,6 +265,10 @@
           "id": null
         },
         {
+          "name": "柳澤美月",
+          "id": null
+        },
+        {
           "name": "山崎直宣",
           "id": null
         },
@@ -278,10 +282,6 @@
         },
         {
           "name": "花まどか",
-          "id": null
-        },
-        {
-          "name": "清水大登",
           "id": null
         },
         {
@@ -307,6 +307,10 @@
           "id": null
         },
         {
+          "name": "柳澤美月",
+          "id": null
+        },
+        {
           "name": "山崎直宣",
           "id": null
         },
@@ -320,10 +324,6 @@
         },
         {
           "name": "花まどか",
-          "id": null
-        },
-        {
-          "name": "清水大登",
           "id": null
         },
         {
