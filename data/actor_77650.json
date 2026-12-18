@@ -1,7 +1,7 @@
 {
   "actor_id": 77650,
   "actor_name": "伊藤舞音",
-  "fetched_at": "2026-12-17T19:34:33.465717",
+  "fetched_at": "2026-12-18T19:34:17.122941",
   "event_count": 95,
   "events": [
     {
@@ -163,12 +163,12 @@
       ]
     },
     {
-      "event_name": "らいおんちゃん！－Ride On Chance！－ FANMEETING 2027 MARCH 第2部",
-      "event_url": "https://www.eventernote.com/events/504593",
+      "event_name": "らいおんちゃん！－Ride On Chance！－ FANMEETING 2027 MARCH 第1部",
+      "event_url": "https://www.eventernote.com/events/504592",
       "date": "2027-03-07",
       "venue": "アニメイト池袋本店 B2F アニメイトシアター",
-      "open_time": "17:00",
-      "start_time": "17:30",
+      "open_time": "13:45",
+      "start_time": "14:15",
       "actors": [
         {
           "name": "薄井友里",
@@ -197,12 +197,12 @@
       ]
     },
     {
-      "event_name": "らいおんちゃん！－Ride On Chance！－ FANMEETING 2027 MARCH 第1部",
-      "event_url": "https://www.eventernote.com/events/504592",
+      "event_name": "らいおんちゃん！－Ride On Chance！－ FANMEETING 2027 MARCH 第2部",
+      "event_url": "https://www.eventernote.com/events/504593",
       "date": "2027-03-07",
       "venue": "アニメイト池袋本店 B2F アニメイトシアター",
-      "open_time": "13:45",
-      "start_time": "14:15",
+      "open_time": "17:00",
+      "start_time": "17:30",
       "actors": [
         {
           "name": "薄井友里",
@@ -275,12 +275,12 @@
       ]
     },
     {
-      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 昼の部",
-      "event_url": "https://www.eventernote.com/events/496993",
+      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 夜の部",
+      "event_url": "https://www.eventernote.com/events/496994",
       "date": "2027-01-24",
       "venue": "浜離宮朝日ホール 小ホール",
-      "open_time": "13:15",
-      "start_time": "14:00",
+      "open_time": "16:45",
+      "start_time": "17:30",
       "actors": [
         {
           "name": "薄井友里",
@@ -305,12 +305,12 @@
       ]
     },
     {
-      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 夜の部",
-      "event_url": "https://www.eventernote.com/events/496994",
+      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 昼の部",
+      "event_url": "https://www.eventernote.com/events/496993",
       "date": "2027-01-24",
       "venue": "浜離宮朝日ホール 小ホール",
-      "open_time": "16:45",
-      "start_time": "17:30",
+      "open_time": "13:15",
+      "start_time": "14:00",
       "actors": [
         {
           "name": "薄井友里",
@@ -1265,7 +1265,7 @@
           "id": null
         },
         {
-          "name": "汐屋遥佳",
+          "name": "井料愛良",
           "id": null
         },
         {
@@ -1291,7 +1291,7 @@
           "id": null
         },
         {
-          "name": "汐屋遥佳",
+          "name": "井料愛良",
           "id": null
         },
         {
@@ -1369,7 +1369,7 @@
           "id": null
         },
         {
-          "name": "平山笑美",
+          "name": "那華喜シイナ",
           "id": null
         },
         {
@@ -1447,7 +1447,7 @@
           "id": null
         },
         {
-          "name": "平山笑美",
+          "name": "那華喜シイナ",
           "id": null
         },
         {
@@ -1525,7 +1525,7 @@
           "id": null
         },
         {
-          "name": "石原美沙紀",
+          "name": "那華喜シイナ",
           "id": null
         },
         {
@@ -2801,7 +2801,7 @@
           "id": null
         },
         {
-          "name": "汐屋遥佳",
+          "name": "井料愛良",
           "id": null
         },
         {
@@ -2827,7 +2827,7 @@
           "id": null
         },
         {
-          "name": "汐屋遥佳",
+          "name": "井料愛良",
           "id": null
         },
         {
@@ -3035,11 +3035,11 @@
           "id": null
         },
         {
-          "name": "たかはし智秋",
+          "name": "井料愛良",
           "id": null
         },
         {
-          "name": "汐屋遥佳",
+          "name": "たかはし智秋",
           "id": null
         },
         {

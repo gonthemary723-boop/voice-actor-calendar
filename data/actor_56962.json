@@ -1,8 +1,8 @@
 {
   "actor_id": 56962,
   "actor_name": "薄井友里",
-  "fetched_at": "2026-12-17T19:35:10.403336",
-  "event_count": 106,
+  "fetched_at": "2026-12-18T19:34:54.569406",
+  "event_count": 108,
   "events": [
     {
       "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2027年7月25日)",
@@ -69,6 +69,40 @@
       ]
     },
     {
+      "event_name": "らいおんちゃん！－Ride On Chance！－ FANMEETING 2027 MARCH 第1部",
+      "event_url": "https://www.eventernote.com/events/504592",
+      "date": "2027-03-07",
+      "venue": "アニメイト池袋本店 B2F アニメイトシアター",
+      "open_time": "13:45",
+      "start_time": "14:15",
+      "actors": [
+        {
+          "name": "薄井友里",
+          "id": null
+        },
+        {
+          "name": "早坂弥優",
+          "id": null
+        },
+        {
+          "name": "伊藤舞音",
+          "id": null
+        },
+        {
+          "name": "里美咲華",
+          "id": null
+        },
+        {
+          "name": "飯田ヒカル",
+          "id": null
+        },
+        {
+          "name": "和久野愛佳",
+          "id": null
+        }
+      ]
+    },
+    {
       "event_name": "らいおんちゃん！－Ride On Chance！－ FANMEETING 2027 MARCH 第2部",
       "event_url": "https://www.eventernote.com/events/504593",
       "date": "2027-03-07",
@@ -103,35 +137,37 @@
       ]
     },
     {
-      "event_name": "らいおんちゃん！－Ride On Chance！－ FANMEETING 2027 MARCH 第1部",
-      "event_url": "https://www.eventernote.com/events/504592",
-      "date": "2027-03-07",
-      "venue": "アニメイト池袋本店 B2F アニメイトシアター",
-      "open_time": "13:45",
-      "start_time": "14:15",
+      "event_name": "薄井友里と川村玲奈がYATTEKURU【第1部】",
+      "event_url": "https://www.eventernote.com/events/504703",
+      "date": "2027-02-13",
+      "venue": "あるあるCity 7Fホール",
+      "open_time": "12:00",
+      "start_time": "12:30",
       "actors": [
         {
           "name": "薄井友里",
           "id": null
         },
         {
-          "name": "早坂弥優",
+          "name": "川村玲奈",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "薄井友里と川村玲奈がYATTEKURU【第2部】",
+      "event_url": "https://www.eventernote.com/events/504704",
+      "date": "2027-02-13",
+      "venue": "あるあるCity 7Fホール",
+      "open_time": "16:00",
+      "start_time": "16:30",
+      "actors": [
+        {
+          "name": "薄井友里",
           "id": null
         },
         {
-          "name": "伊藤舞音",
-          "id": null
-        },
-        {
-          "name": "里美咲華",
-          "id": null
-        },
-        {
-          "name": "飯田ヒカル",
-          "id": null
-        },
-        {
-          "name": "和久野愛佳",
+          "name": "川村玲奈",
           "id": null
         }
       ]
@@ -197,12 +233,12 @@
       ]
     },
     {
-      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 昼の部",
-      "event_url": "https://www.eventernote.com/events/496993",
+      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 夜の部",
+      "event_url": "https://www.eventernote.com/events/496994",
       "date": "2027-01-24",
       "venue": "浜離宮朝日ホール 小ホール",
-      "open_time": "13:15",
-      "start_time": "14:00",
+      "open_time": "16:45",
+      "start_time": "17:30",
       "actors": [
         {
           "name": "薄井友里",
@@ -227,12 +263,12 @@
       ]
     },
     {
-      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 夜の部",
-      "event_url": "https://www.eventernote.com/events/496994",
+      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 昼の部",
+      "event_url": "https://www.eventernote.com/events/496993",
       "date": "2027-01-24",
       "venue": "浜離宮朝日ホール 小ホール",
-      "open_time": "16:45",
-      "start_time": "17:30",
+      "open_time": "13:15",
+      "start_time": "14:00",
       "actors": [
         {
           "name": "薄井友里",
@@ -2487,7 +2523,7 @@
           "id": null
         },
         {
-          "name": "天津飯大郎(天津向)",
+          "name": "天津飯大郎",
           "id": null
         }
       ]

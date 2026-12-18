@@ -1,8 +1,8 @@
 {
   "actor_id": 77840,
   "actor_name": "川村玲奈",
-  "fetched_at": "2026-12-17T19:34:54.618719",
-  "event_count": 73,
+  "fetched_at": "2026-12-18T19:34:38.679024",
+  "event_count": 75,
   "events": [
     {
       "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2027年7月11日)",
@@ -121,6 +121,28 @@
       ]
     },
     {
+      "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【1回目】",
+      "event_url": "https://www.eventernote.com/events/500473",
+      "date": "2027-03-14",
+      "venue": "アニメイト大阪日本橋 5Fイベントホール",
+      "open_time": "11:00",
+      "start_time": "12:00",
+      "actors": [
+        {
+          "name": "学園アイドルマスター",
+          "id": null
+        },
+        {
+          "name": "安倍彩野夏",
+          "id": null
+        },
+        {
+          "name": "川村玲奈",
+          "id": null
+        }
+      ]
+    },
+    {
       "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【2回目】",
       "event_url": "https://www.eventernote.com/events/500474",
       "date": "2027-03-14",
@@ -143,19 +165,33 @@
       ]
     },
     {
-      "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [大阪]【1回目】",
-      "event_url": "https://www.eventernote.com/events/500473",
-      "date": "2027-03-14",
-      "venue": "アニメイト大阪日本橋 5Fイベントホール",
-      "open_time": "11:00",
-      "start_time": "12:00",
+      "event_name": "薄井友里と川村玲奈がYATTEKURU【第1部】",
+      "event_url": "https://www.eventernote.com/events/504703",
+      "date": "2027-02-13",
+      "venue": "あるあるCity 7Fホール",
+      "open_time": "12:00",
+      "start_time": "12:30",
       "actors": [
         {
-          "name": "学園アイドルマスター",
+          "name": "薄井友里",
           "id": null
         },
         {
-          "name": "安倍彩野夏",
+          "name": "川村玲奈",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "薄井友里と川村玲奈がYATTEKURU【第2部】",
+      "event_url": "https://www.eventernote.com/events/504704",
+      "date": "2027-02-13",
+      "venue": "あるあるCity 7Fホール",
+      "open_time": "16:00",
+      "start_time": "16:30",
+      "actors": [
+        {
+          "name": "薄井友里",
           "id": null
         },
         {
@@ -181,10 +217,6 @@
           "id": null
         },
         {
-          "name": "柳澤美月",
-          "id": null
-        },
-        {
           "name": "山崎直宣",
           "id": null
         },
@@ -198,6 +230,10 @@
         },
         {
           "name": "花まどか",
+          "id": null
+        },
+        {
+          "name": "清水大登",
           "id": null
         },
         {
@@ -223,10 +259,6 @@
           "id": null
         },
         {
-          "name": "柳澤美月",
-          "id": null
-        },
-        {
           "name": "山崎直宣",
           "id": null
         },
@@ -240,6 +272,10 @@
         },
         {
           "name": "花まどか",
+          "id": null
+        },
+        {
+          "name": "清水大登",
           "id": null
         },
         {
@@ -265,10 +301,6 @@
           "id": null
         },
         {
-          "name": "柳澤美月",
-          "id": null
-        },
-        {
           "name": "山崎直宣",
           "id": null
         },
@@ -282,6 +314,10 @@
         },
         {
           "name": "花まどか",
+          "id": null
+        },
+        {
+          "name": "清水大登",
           "id": null
         },
         {
@@ -307,10 +343,6 @@
           "id": null
         },
         {
-          "name": "柳澤美月",
-          "id": null
-        },
-        {
           "name": "山崎直宣",
           "id": null
         },
@@ -327,18 +359,22 @@
           "id": null
         },
         {
+          "name": "清水大登",
+          "id": null
+        },
+        {
           "name": "花まどか",
           "id": null
         }
       ]
     },
     {
-      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 昼の部",
-      "event_url": "https://www.eventernote.com/events/496993",
+      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 夜の部",
+      "event_url": "https://www.eventernote.com/events/496994",
       "date": "2027-01-24",
       "venue": "浜離宮朝日ホール 小ホール",
-      "open_time": "13:15",
-      "start_time": "14:00",
+      "open_time": "16:45",
+      "start_time": "17:30",
       "actors": [
         {
           "name": "薄井友里",
@@ -363,12 +399,12 @@
       ]
     },
     {
-      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 夜の部",
-      "event_url": "https://www.eventernote.com/events/496994",
+      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 昼の部",
+      "event_url": "https://www.eventernote.com/events/496993",
       "date": "2027-01-24",
       "venue": "浜離宮朝日ホール 小ホール",
-      "open_time": "16:45",
-      "start_time": "17:30",
+      "open_time": "13:15",
+      "start_time": "14:00",
       "actors": [
         {
           "name": "薄井友里",
