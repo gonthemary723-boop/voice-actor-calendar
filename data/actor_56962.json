@@ -1,7 +1,7 @@
 {
   "actor_id": 56962,
   "actor_name": "薄井友里",
-  "fetched_at": "2026-12-18T19:34:54.569406",
+  "fetched_at": "2026-12-19T19:02:20.260105",
   "event_count": 108,
   "events": [
     {
@@ -137,12 +137,12 @@
       ]
     },
     {
-      "event_name": "薄井友里と川村玲奈がYATTEKURU【第1部】",
-      "event_url": "https://www.eventernote.com/events/504703",
+      "event_name": "薄井友里と川村玲奈がYATTEKURU【第2部】",
+      "event_url": "https://www.eventernote.com/events/504704",
       "date": "2027-02-13",
       "venue": "あるあるCity 7Fホール",
-      "open_time": "12:00",
-      "start_time": "12:30",
+      "open_time": "16:00",
+      "start_time": "16:30",
       "actors": [
         {
           "name": "薄井友里",
@@ -155,12 +155,12 @@
       ]
     },
     {
-      "event_name": "薄井友里と川村玲奈がYATTEKURU【第2部】",
-      "event_url": "https://www.eventernote.com/events/504704",
+      "event_name": "薄井友里と川村玲奈がYATTEKURU【第1部】",
+      "event_url": "https://www.eventernote.com/events/504703",
       "date": "2027-02-13",
       "venue": "あるあるCity 7Fホール",
-      "open_time": "16:00",
-      "start_time": "16:30",
+      "open_time": "12:00",
+      "start_time": "12:30",
       "actors": [
         {
           "name": "薄井友里",

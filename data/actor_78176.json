@@ -1,8 +1,8 @@
 {
   "actor_id": 78176,
   "actor_name": "浅見香月",
-  "fetched_at": "2026-12-18T19:37:01.360090",
-  "event_count": 49,
+  "fetched_at": "2026-12-19T19:04:27.550756",
+  "event_count": 51,
   "events": [
     {
       "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2027年7月18日)",
@@ -158,6 +158,98 @@
         },
         {
           "name": "浅見香月",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "ブルアカふぇす！〜ろっく・うぃず・みー♪〜 DAY1「ブルアカふぇす！すたーと！」",
+      "event_url": "https://www.eventernote.com/events/504844",
+      "date": "2027-01-23",
+      "venue": "幕張メッセ 国際展示場ホール",
+      "open_time": "",
+      "start_time": "10:00",
+      "actors": [
+        {
+          "name": "坂巻学",
+          "id": null
+        },
+        {
+          "name": "相坂優歌",
+          "id": null
+        },
+        {
+          "name": "愛原ありさ",
+          "id": null
+        },
+        {
+          "name": "浅見香月",
+          "id": null
+        },
+        {
+          "name": "石飛恵里花",
+          "id": null
+        },
+        {
+          "name": "乾夏寧",
+          "id": null
+        },
+        {
+          "name": "市来光弘",
+          "id": null
+        },
+        {
+          "name": "梅田修一朗",
+          "id": null
+        },
+        {
+          "name": "高塚智人",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "ブルアカふぇす！〜ろっく・うぃず・みー♪〜 DAY1「ブルアカらいぶ！ しっくすあにばSP！Day1」",
+      "event_url": "https://www.eventernote.com/events/504845",
+      "date": "2027-01-23",
+      "venue": "幕張メッセ 国際展示場ホール",
+      "open_time": "",
+      "start_time": "15:00",
+      "actors": [
+        {
+          "name": "坂巻学",
+          "id": null
+        },
+        {
+          "name": "相坂優歌",
+          "id": null
+        },
+        {
+          "name": "浅見香月",
+          "id": null
+        },
+        {
+          "name": "石飛恵里花",
+          "id": null
+        },
+        {
+          "name": "乾夏寧",
+          "id": null
+        },
+        {
+          "name": "鷲見友美ジェナ",
+          "id": null
+        },
+        {
+          "name": "市来光弘",
+          "id": null
+        },
+        {
+          "name": "梅田修一朗",
+          "id": null
+        },
+        {
+          "name": "高塚智人",
           "id": null
         }
       ]
