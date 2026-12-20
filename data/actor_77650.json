@@ -1,7 +1,7 @@
 {
   "actor_id": 77650,
   "actor_name": "伊藤舞音",
-  "fetched_at": "2026-12-19T19:01:43.254895",
+  "fetched_at": "2026-12-20T19:08:34.775354",
   "event_count": 95,
   "events": [
     {
@@ -1265,7 +1265,7 @@
           "id": null
         },
         {
-          "name": "井料愛良",
+          "name": "汐屋遥佳",
           "id": null
         },
         {
@@ -1291,7 +1291,7 @@
           "id": null
         },
         {
-          "name": "井料愛良",
+          "name": "汐屋遥佳",
           "id": null
         },
         {
@@ -2785,32 +2785,6 @@
       ]
     },
     {
-      "event_name": "ぷちうるふ1stみーてぃん2025　夜の部",
-      "event_url": "https://www.eventernote.com/events/439961",
-      "date": "2025-10-11",
-      "venue": "HYPERMIX門前仲町",
-      "open_time": "",
-      "start_time": "19:00",
-      "actors": [
-        {
-          "name": "伊藤舞音",
-          "id": null
-        },
-        {
-          "name": "浅見香月",
-          "id": null
-        },
-        {
-          "name": "井料愛良",
-          "id": null
-        },
-        {
-          "name": "汐屋遥佳",
-          "id": null
-        }
-      ]
-    },
-    {
       "event_name": "ぷちうるふ1stみーてぃん2025　昼の部",
       "event_url": "https://www.eventernote.com/events/439960",
       "date": "2025-10-11",
@@ -2827,7 +2801,33 @@
           "id": null
         },
         {
-          "name": "井料愛良",
+          "name": "汐屋遥佳",
+          "id": null
+        },
+        {
+          "name": "汐屋遥佳",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "ぷちうるふ1stみーてぃん2025　夜の部",
+      "event_url": "https://www.eventernote.com/events/439961",
+      "date": "2025-10-11",
+      "venue": "HYPERMIX門前仲町",
+      "open_time": "",
+      "start_time": "19:00",
+      "actors": [
+        {
+          "name": "伊藤舞音",
+          "id": null
+        },
+        {
+          "name": "浅見香月",
+          "id": null
+        },
+        {
+          "name": "汐屋遥佳",
           "id": null
         },
         {
@@ -3035,11 +3035,11 @@
           "id": null
         },
         {
-          "name": "井料愛良",
+          "name": "たかはし智秋",
           "id": null
         },
         {
-          "name": "たかはし智秋",
+          "name": "汐屋遥佳",
           "id": null
         },
         {

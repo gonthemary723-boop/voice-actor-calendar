@@ -1,7 +1,7 @@
 {
   "actor_id": 78176,
   "actor_name": "浅見香月",
-  "fetched_at": "2026-12-19T19:04:27.550756",
+  "fetched_at": "2026-12-20T19:11:30.151888",
   "event_count": 51,
   "events": [
     {
@@ -255,12 +255,12 @@
       ]
     },
     {
-      "event_name": "『VOICEスタイルVOL.8』発売記念 浅見香月さんイベント アニメイト回",
-      "event_url": "https://www.eventernote.com/events/501666",
+      "event_name": "『VOICEスタイルVOL.8』発売記念 浅見香月さんイベント HMV回",
+      "event_url": "https://www.eventernote.com/events/503504",
       "date": "2026-12-26",
-      "venue": "アニメイト秋葉原1号館 7F",
-      "open_time": "18:20",
-      "start_time": "19:00",
+      "venue": "HMV&BOOKS SHIBUYA 6Fイベントスペース",
+      "open_time": "",
+      "start_time": "13:00",
       "actors": [
         {
           "name": "浅見香月",
@@ -269,12 +269,12 @@
       ]
     },
     {
-      "event_name": "『VOICEスタイルVOL.8』発売記念 浅見香月さんイベント HMV回",
-      "event_url": "https://www.eventernote.com/events/503504",
+      "event_name": "『VOICEスタイルVOL.8』発売記念 浅見香月さんイベント アニメイト回",
+      "event_url": "https://www.eventernote.com/events/501666",
       "date": "2026-12-26",
-      "venue": "HMV&BOOKS SHIBUYA 6Fイベントスペース",
-      "open_time": "",
-      "start_time": "13:00",
+      "venue": "アニメイト秋葉原1号館 7F",
+      "open_time": "18:20",
+      "start_time": "19:00",
       "actors": [
         {
           "name": "浅見香月",
@@ -795,7 +795,7 @@
           "id": null
         },
         {
-          "name": "井料愛良",
+          "name": "汐屋遥佳",
           "id": null
         },
         {
@@ -821,7 +821,7 @@
           "id": null
         },
         {
-          "name": "井料愛良",
+          "name": "汐屋遥佳",
           "id": null
         },
         {
@@ -1197,32 +1197,6 @@
       ]
     },
     {
-      "event_name": "ぷちうるふ1stみーてぃん2025　夜の部",
-      "event_url": "https://www.eventernote.com/events/439961",
-      "date": "2025-10-11",
-      "venue": "HYPERMIX門前仲町",
-      "open_time": "",
-      "start_time": "19:00",
-      "actors": [
-        {
-          "name": "伊藤舞音",
-          "id": null
-        },
-        {
-          "name": "浅見香月",
-          "id": null
-        },
-        {
-          "name": "井料愛良",
-          "id": null
-        },
-        {
-          "name": "汐屋遥佳",
-          "id": null
-        }
-      ]
-    },
-    {
       "event_name": "ぷちうるふ1stみーてぃん2025　昼の部",
       "event_url": "https://www.eventernote.com/events/439960",
       "date": "2025-10-11",
@@ -1239,7 +1213,33 @@
           "id": null
         },
         {
-          "name": "井料愛良",
+          "name": "汐屋遥佳",
+          "id": null
+        },
+        {
+          "name": "汐屋遥佳",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "ぷちうるふ1stみーてぃん2025　夜の部",
+      "event_url": "https://www.eventernote.com/events/439961",
+      "date": "2025-10-11",
+      "venue": "HYPERMIX門前仲町",
+      "open_time": "",
+      "start_time": "19:00",
+      "actors": [
+        {
+          "name": "伊藤舞音",
+          "id": null
+        },
+        {
+          "name": "浅見香月",
+          "id": null
+        },
+        {
+          "name": "汐屋遥佳",
           "id": null
         },
         {
@@ -1265,11 +1265,11 @@
           "id": null
         },
         {
-          "name": "井料愛良",
+          "name": "たかはし智秋",
           "id": null
         },
         {
-          "name": "たかはし智秋",
+          "name": "汐屋遥佳",
           "id": null
         },
         {
