@@ -1,8 +1,8 @@
 {
   "actor_id": 78176,
   "actor_name": "浅見香月",
-  "fetched_at": "2026-12-20T19:11:30.151888",
-  "event_count": 51,
+  "fetched_at": "2026-12-21T22:29:23.176349",
+  "event_count": 53,
   "events": [
     {
       "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2027年7月18日)",
@@ -36,6 +36,154 @@
         },
         {
           "name": "乾夏寧",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "学園アイドルマスター The 3rd Period BeComing; DAY2",
+      "event_url": "https://www.eventernote.com/events/499644",
+      "date": "2027-06-13",
+      "venue": "Kアリーナ横浜",
+      "open_time": "15:30",
+      "start_time": "17:00",
+      "actors": [
+        {
+          "name": "学園アイドルマスター",
+          "id": null
+        },
+        {
+          "name": "長月あおい",
+          "id": null
+        },
+        {
+          "name": "小鹿なお",
+          "id": null
+        },
+        {
+          "name": "飯田ヒカル",
+          "id": null
+        },
+        {
+          "name": "天音ゆかり",
+          "id": null
+        },
+        {
+          "name": "七瀬つむぎ",
+          "id": null
+        },
+        {
+          "name": "花岩香奈",
+          "id": null
+        },
+        {
+          "name": "浅見香月",
+          "id": null
+        },
+        {
+          "name": "伊藤舞音",
+          "id": null
+        },
+        {
+          "name": "湊みや",
+          "id": null
+        },
+        {
+          "name": "川村玲奈",
+          "id": null
+        },
+        {
+          "name": "陽高真白",
+          "id": null
+        },
+        {
+          "name": "春咲暖",
+          "id": null
+        },
+        {
+          "name": "松田彩音",
+          "id": null
+        },
+        {
+          "name": "薄井友里",
+          "id": null
+        },
+        {
+          "name": "安倍彩野夏",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "学園アイドルマスター The 3rd Period BeComing; DAY1",
+      "event_url": "https://www.eventernote.com/events/499643",
+      "date": "2027-06-12",
+      "venue": "Kアリーナ横浜",
+      "open_time": "15:30",
+      "start_time": "17:00",
+      "actors": [
+        {
+          "name": "学園アイドルマスター",
+          "id": null
+        },
+        {
+          "name": "長月あおい",
+          "id": null
+        },
+        {
+          "name": "天音ゆかり",
+          "id": null
+        },
+        {
+          "name": "浅見香月",
+          "id": null
+        },
+        {
+          "name": "安倍彩野夏",
+          "id": null
+        },
+        {
+          "name": "飯田ヒカル",
+          "id": null
+        },
+        {
+          "name": "伊藤舞音",
+          "id": null
+        },
+        {
+          "name": "薄井友里",
+          "id": null
+        },
+        {
+          "name": "小鹿なお",
+          "id": null
+        },
+        {
+          "name": "川村玲奈",
+          "id": null
+        },
+        {
+          "name": "七瀬つむぎ",
+          "id": null
+        },
+        {
+          "name": "花岩香奈",
+          "id": null
+        },
+        {
+          "name": "春咲暖",
+          "id": null
+        },
+        {
+          "name": "松田彩音",
+          "id": null
+        },
+        {
+          "name": "湊みや",
+          "id": null
+        },
+        {
+          "name": "陽高真白",
           "id": null
         }
       ]
@@ -163,52 +311,6 @@
       ]
     },
     {
-      "event_name": "ブルアカふぇす！〜ろっく・うぃず・みー♪〜 DAY1「ブルアカふぇす！すたーと！」",
-      "event_url": "https://www.eventernote.com/events/504844",
-      "date": "2027-01-23",
-      "venue": "幕張メッセ 国際展示場ホール",
-      "open_time": "",
-      "start_time": "10:00",
-      "actors": [
-        {
-          "name": "坂巻学",
-          "id": null
-        },
-        {
-          "name": "相坂優歌",
-          "id": null
-        },
-        {
-          "name": "愛原ありさ",
-          "id": null
-        },
-        {
-          "name": "浅見香月",
-          "id": null
-        },
-        {
-          "name": "石飛恵里花",
-          "id": null
-        },
-        {
-          "name": "乾夏寧",
-          "id": null
-        },
-        {
-          "name": "市来光弘",
-          "id": null
-        },
-        {
-          "name": "梅田修一朗",
-          "id": null
-        },
-        {
-          "name": "高塚智人",
-          "id": null
-        }
-      ]
-    },
-    {
       "event_name": "ブルアカふぇす！〜ろっく・うぃず・みー♪〜 DAY1「ブルアカらいぶ！ しっくすあにばSP！Day1」",
       "event_url": "https://www.eventernote.com/events/504845",
       "date": "2027-01-23",
@@ -238,6 +340,52 @@
         },
         {
           "name": "鷲見友美ジェナ",
+          "id": null
+        },
+        {
+          "name": "市来光弘",
+          "id": null
+        },
+        {
+          "name": "梅田修一朗",
+          "id": null
+        },
+        {
+          "name": "高塚智人",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "ブルアカふぇす！〜ろっく・うぃず・みー♪〜 DAY1「ブルアカふぇす！すたーと！」",
+      "event_url": "https://www.eventernote.com/events/504844",
+      "date": "2027-01-23",
+      "venue": "幕張メッセ 国際展示場ホール",
+      "open_time": "",
+      "start_time": "10:00",
+      "actors": [
+        {
+          "name": "坂巻学",
+          "id": null
+        },
+        {
+          "name": "相坂優歌",
+          "id": null
+        },
+        {
+          "name": "愛原ありさ",
+          "id": null
+        },
+        {
+          "name": "浅見香月",
+          "id": null
+        },
+        {
+          "name": "石飛恵里花",
+          "id": null
+        },
+        {
+          "name": "乾夏寧",
           "id": null
         },
         {
@@ -795,7 +943,7 @@
           "id": null
         },
         {
-          "name": "汐屋遥佳",
+          "name": "井料愛良",
           "id": null
         },
         {
@@ -821,7 +969,7 @@
           "id": null
         },
         {
-          "name": "汐屋遥佳",
+          "name": "井料愛良",
           "id": null
         },
         {
@@ -1213,7 +1361,7 @@
           "id": null
         },
         {
-          "name": "汐屋遥佳",
+          "name": "井料愛良",
           "id": null
         },
         {
@@ -1239,7 +1387,7 @@
           "id": null
         },
         {
-          "name": "汐屋遥佳",
+          "name": "井料愛良",
           "id": null
         },
         {
@@ -1265,11 +1413,11 @@
           "id": null
         },
         {
-          "name": "たかはし智秋",
+          "name": "井料愛良",
           "id": null
         },
         {
-          "name": "汐屋遥佳",
+          "name": "たかはし智秋",
           "id": null
         },
         {

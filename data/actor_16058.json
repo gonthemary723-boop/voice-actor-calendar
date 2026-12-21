@@ -1,9 +1,157 @@
 {
   "actor_id": 16058,
   "actor_name": "春咲暖",
-  "fetched_at": "2026-12-20T19:10:47.253958",
-  "event_count": 563,
+  "fetched_at": "2026-12-21T22:28:38.938811",
+  "event_count": 565,
   "events": [
+    {
+      "event_name": "学園アイドルマスター The 3rd Period BeComing; DAY2",
+      "event_url": "https://www.eventernote.com/events/499644",
+      "date": "2027-06-13",
+      "venue": "Kアリーナ横浜",
+      "open_time": "15:30",
+      "start_time": "17:00",
+      "actors": [
+        {
+          "name": "学園アイドルマスター",
+          "id": null
+        },
+        {
+          "name": "長月あおい",
+          "id": null
+        },
+        {
+          "name": "小鹿なお",
+          "id": null
+        },
+        {
+          "name": "飯田ヒカル",
+          "id": null
+        },
+        {
+          "name": "天音ゆかり",
+          "id": null
+        },
+        {
+          "name": "七瀬つむぎ",
+          "id": null
+        },
+        {
+          "name": "花岩香奈",
+          "id": null
+        },
+        {
+          "name": "浅見香月",
+          "id": null
+        },
+        {
+          "name": "伊藤舞音",
+          "id": null
+        },
+        {
+          "name": "湊みや",
+          "id": null
+        },
+        {
+          "name": "川村玲奈",
+          "id": null
+        },
+        {
+          "name": "陽高真白",
+          "id": null
+        },
+        {
+          "name": "春咲暖",
+          "id": null
+        },
+        {
+          "name": "松田彩音",
+          "id": null
+        },
+        {
+          "name": "薄井友里",
+          "id": null
+        },
+        {
+          "name": "安倍彩野夏",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "学園アイドルマスター The 3rd Period BeComing; DAY1",
+      "event_url": "https://www.eventernote.com/events/499643",
+      "date": "2027-06-12",
+      "venue": "Kアリーナ横浜",
+      "open_time": "15:30",
+      "start_time": "17:00",
+      "actors": [
+        {
+          "name": "学園アイドルマスター",
+          "id": null
+        },
+        {
+          "name": "長月あおい",
+          "id": null
+        },
+        {
+          "name": "天音ゆかり",
+          "id": null
+        },
+        {
+          "name": "浅見香月",
+          "id": null
+        },
+        {
+          "name": "安倍彩野夏",
+          "id": null
+        },
+        {
+          "name": "飯田ヒカル",
+          "id": null
+        },
+        {
+          "name": "伊藤舞音",
+          "id": null
+        },
+        {
+          "name": "薄井友里",
+          "id": null
+        },
+        {
+          "name": "小鹿なお",
+          "id": null
+        },
+        {
+          "name": "川村玲奈",
+          "id": null
+        },
+        {
+          "name": "七瀬つむぎ",
+          "id": null
+        },
+        {
+          "name": "花岩香奈",
+          "id": null
+        },
+        {
+          "name": "春咲暖",
+          "id": null
+        },
+        {
+          "name": "松田彩音",
+          "id": null
+        },
+        {
+          "name": "湊みや",
+          "id": null
+        },
+        {
+          "name": "陽高真白",
+          "id": null
+        }
+      ]
+    },
     {
       "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [東京] 3月6日【2回目】",
       "event_url": "https://www.eventernote.com/events/500470",
@@ -2203,7 +2351,7 @@
           "id": null
         },
         {
-          "name": "蒲原玲久",
+          "name": "山本光紗",
           "id": null
         },
         {
@@ -2281,7 +2429,7 @@
           "id": null
         },
         {
-          "name": "蒲原玲久",
+          "name": "山本光紗",
           "id": null
         },
         {
