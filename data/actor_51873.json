@@ -1,7 +1,7 @@
 {
   "actor_id": 51873,
   "actor_name": "飯田ヒカル",
-  "fetched_at": "2026-12-21T22:25:41.627293",
+  "fetched_at": "2026-12-22T20:43:12.660010",
   "event_count": 128,
   "events": [
     {
@@ -249,12 +249,12 @@
       ]
     },
     {
-      "event_name": "らいおんちゃん！－Ride On Chance！－ FANMEETING 2027 MARCH 第1部",
-      "event_url": "https://www.eventernote.com/events/504592",
+      "event_name": "らいおんちゃん！－Ride On Chance！－ FANMEETING 2027 MARCH 第2部",
+      "event_url": "https://www.eventernote.com/events/504593",
       "date": "2027-03-07",
       "venue": "アニメイト池袋本店 B2F アニメイトシアター",
-      "open_time": "13:45",
-      "start_time": "14:15",
+      "open_time": "17:00",
+      "start_time": "17:30",
       "actors": [
         {
           "name": "薄井友里",
@@ -283,12 +283,12 @@
       ]
     },
     {
-      "event_name": "らいおんちゃん！－Ride On Chance！－ FANMEETING 2027 MARCH 第2部",
-      "event_url": "https://www.eventernote.com/events/504593",
+      "event_name": "らいおんちゃん！－Ride On Chance！－ FANMEETING 2027 MARCH 第1部",
+      "event_url": "https://www.eventernote.com/events/504592",
       "date": "2027-03-07",
       "venue": "アニメイト池袋本店 B2F アニメイトシアター",
-      "open_time": "17:00",
-      "start_time": "17:30",
+      "open_time": "13:45",
+      "start_time": "14:15",
       "actors": [
         {
           "name": "薄井友里",
@@ -547,12 +547,12 @@
       ]
     },
     {
-      "event_name": "飯田ヒカルのヒカROOM Route OKINAWA PHOTOBOOK 2部 PHOTOBOOKへのサイン会 大阪",
-      "event_url": "https://www.eventernote.com/events/493628",
+      "event_name": "飯田ヒカルのヒカROOM Route OKINAWA PHOTOBOOK 1部 PHOTOBOOKへのサイン会 大阪",
+      "event_url": "https://www.eventernote.com/events/493627",
       "date": "2027-01-30",
       "venue": "!_大阪府内某所",
-      "open_time": "14:30",
-      "start_time": "14:45",
+      "open_time": "11:30",
+      "start_time": "11:45",
       "actors": [
         {
           "name": "飯田ヒカル",
@@ -561,12 +561,12 @@
       ]
     },
     {
-      "event_name": "飯田ヒカルのヒカROOM Route OKINAWA PHOTOBOOK 1部 PHOTOBOOKへのサイン会 大阪",
-      "event_url": "https://www.eventernote.com/events/493627",
+      "event_name": "飯田ヒカルのヒカROOM Route OKINAWA PHOTOBOOK 2部 PHOTOBOOKへのサイン会 大阪",
+      "event_url": "https://www.eventernote.com/events/493628",
       "date": "2027-01-30",
       "venue": "!_大阪府内某所",
-      "open_time": "11:30",
-      "start_time": "11:45",
+      "open_time": "14:30",
+      "start_time": "14:45",
       "actors": [
         {
           "name": "飯田ヒカル",
@@ -803,12 +803,12 @@
       ]
     },
     {
-      "event_name": "飯田ヒカルのヒカROOM Route OKINAWA  PHOTOBOOK 3部 じゃんけん＆フォトカードお渡し会 東京",
-      "event_url": "https://www.eventernote.com/events/491187",
+      "event_name": "飯田ヒカルのヒカROOM Route OKINAWA  PHOTOBOOK 2部 サイン会 東京",
+      "event_url": "https://www.eventernote.com/events/491185",
       "date": "2026-12-27",
       "venue": "!_東京都内某所",
-      "open_time": "14:45",
-      "start_time": "15:10",
+      "open_time": "12:40",
+      "start_time": "12:55",
       "actors": [
         {
           "name": "飯田ヒカル",
@@ -817,12 +817,12 @@
       ]
     },
     {
-      "event_name": "飯田ヒカルのヒカROOM Route OKINAWA  PHOTOBOOK 2部 サイン会 東京",
-      "event_url": "https://www.eventernote.com/events/491185",
+      "event_name": "飯田ヒカルのヒカROOM Route OKINAWA  PHOTOBOOK 3部 じゃんけん＆フォトカードお渡し会 東京",
+      "event_url": "https://www.eventernote.com/events/491187",
       "date": "2026-12-27",
       "venue": "!_東京都内某所",
-      "open_time": "12:40",
-      "start_time": "12:55",
+      "open_time": "14:45",
+      "start_time": "15:10",
       "actors": [
         {
           "name": "飯田ヒカル",

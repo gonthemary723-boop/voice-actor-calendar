@@ -1,7 +1,7 @@
 {
   "actor_id": 16058,
   "actor_name": "春咲暖",
-  "fetched_at": "2026-12-21T22:28:38.938811",
+  "fetched_at": "2026-12-22T20:45:58.006663",
   "event_count": 565,
   "events": [
     {
@@ -153,12 +153,12 @@
       ]
     },
     {
-      "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [東京] 3月6日【2回目】",
-      "event_url": "https://www.eventernote.com/events/500470",
+      "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [東京] 3月6日【1回目】",
+      "event_url": "https://www.eventernote.com/events/500469",
       "date": "2027-03-06",
       "venue": "アニメイト秋葉原1号館 7F",
-      "open_time": "14:00",
-      "start_time": "15:00",
+      "open_time": "11:00",
+      "start_time": "12:00",
       "actors": [
         {
           "name": "学園アイドルマスター",
@@ -175,12 +175,12 @@
       ]
     },
     {
-      "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [東京] 3月6日【1回目】",
-      "event_url": "https://www.eventernote.com/events/500469",
+      "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [東京] 3月6日【2回目】",
+      "event_url": "https://www.eventernote.com/events/500470",
       "date": "2027-03-06",
       "venue": "アニメイト秋葉原1号館 7F",
-      "open_time": "11:00",
-      "start_time": "12:00",
+      "open_time": "14:00",
+      "start_time": "15:00",
       "actors": [
         {
           "name": "学園アイドルマスター",
@@ -2351,7 +2351,7 @@
           "id": null
         },
         {
-          "name": "山本光紗",
+          "name": "蒲原玲久",
           "id": null
         },
         {
@@ -2429,7 +2429,7 @@
           "id": null
         },
         {
-          "name": "山本光紗",
+          "name": "蒲原玲久",
           "id": null
         },
         {
@@ -15351,6 +15351,10 @@
           "id": null
         },
         {
+          "name": "大島璃乃",
+          "id": null
+        },
+        {
           "name": "春咲暖",
           "id": null
         },
@@ -15368,10 +15372,6 @@
         },
         {
           "name": "天音利梛",
-          "id": null
-        },
-        {
-          "name": "伊藤雨音",
           "id": null
         },
         {
@@ -15405,6 +15405,10 @@
           "id": null
         },
         {
+          "name": "大島璃乃",
+          "id": null
+        },
+        {
           "name": "春咲暖",
           "id": null
         },
@@ -15422,10 +15426,6 @@
         },
         {
           "name": "天音利梛",
-          "id": null
-        },
-        {
-          "name": "伊藤雨音",
           "id": null
         },
         {
@@ -15567,6 +15567,10 @@
           "id": null
         },
         {
+          "name": "大島璃乃",
+          "id": null
+        },
+        {
           "name": "春咲暖",
           "id": null
         },
@@ -15584,10 +15588,6 @@
         },
         {
           "name": "天音利梛",
-          "id": null
-        },
-        {
-          "name": "伊藤雨音",
           "id": null
         },
         {
@@ -27451,7 +27451,7 @@
           "id": null
         },
         {
-          "name": "KOROMO",
+          "name": "ころも(KOROMO)",
           "id": null
         },
         {

@@ -1,8 +1,8 @@
 {
   "actor_id": 77650,
   "actor_name": "伊藤舞音",
-  "fetched_at": "2026-12-21T22:26:23.481982",
-  "event_count": 97,
+  "fetched_at": "2026-12-22T20:43:51.488105",
+  "event_count": 98,
   "events": [
     {
       "event_name": "学園アイドルマスター The 3rd Period BeComing; DAY2",
@@ -311,40 +311,6 @@
       ]
     },
     {
-      "event_name": "らいおんちゃん！－Ride On Chance！－ FANMEETING 2027 MARCH 第1部",
-      "event_url": "https://www.eventernote.com/events/504592",
-      "date": "2027-03-07",
-      "venue": "アニメイト池袋本店 B2F アニメイトシアター",
-      "open_time": "13:45",
-      "start_time": "14:15",
-      "actors": [
-        {
-          "name": "薄井友里",
-          "id": null
-        },
-        {
-          "name": "早坂弥優",
-          "id": null
-        },
-        {
-          "name": "伊藤舞音",
-          "id": null
-        },
-        {
-          "name": "里美咲華",
-          "id": null
-        },
-        {
-          "name": "飯田ヒカル",
-          "id": null
-        },
-        {
-          "name": "和久野愛佳",
-          "id": null
-        }
-      ]
-    },
-    {
       "event_name": "らいおんちゃん！－Ride On Chance！－ FANMEETING 2027 MARCH 第2部",
       "event_url": "https://www.eventernote.com/events/504593",
       "date": "2027-03-07",
@@ -379,6 +345,62 @@
       ]
     },
     {
+      "event_name": "らいおんちゃん！－Ride On Chance！－ FANMEETING 2027 MARCH 第1部",
+      "event_url": "https://www.eventernote.com/events/504592",
+      "date": "2027-03-07",
+      "venue": "アニメイト池袋本店 B2F アニメイトシアター",
+      "open_time": "13:45",
+      "start_time": "14:15",
+      "actors": [
+        {
+          "name": "薄井友里",
+          "id": null
+        },
+        {
+          "name": "早坂弥優",
+          "id": null
+        },
+        {
+          "name": "伊藤舞音",
+          "id": null
+        },
+        {
+          "name": "里美咲華",
+          "id": null
+        },
+        {
+          "name": "飯田ヒカル",
+          "id": null
+        },
+        {
+          "name": "和久野愛佳",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [東京] 2月23日【1回目】",
+      "event_url": "https://www.eventernote.com/events/500467",
+      "date": "2027-02-23",
+      "venue": "アニメイト池袋本店 9F animate hall BLACK",
+      "open_time": "11:00",
+      "start_time": "12:00",
+      "actors": [
+        {
+          "name": "学園アイドルマスター",
+          "id": null
+        },
+        {
+          "name": "安倍彩野夏",
+          "id": null
+        },
+        {
+          "name": "伊藤舞音",
+          "id": null
+        }
+      ]
+    },
+    {
       "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [東京] 2月23日【2回目】",
       "event_url": "https://www.eventernote.com/events/500468",
       "date": "2027-02-23",
@@ -401,19 +423,15 @@
       ]
     },
     {
-      "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [東京] 2月23日【1回目】",
-      "event_url": "https://www.eventernote.com/events/500467",
-      "date": "2027-02-23",
-      "venue": "アニメイト池袋本店 9F animate hall BLACK",
-      "open_time": "11:00",
-      "start_time": "12:00",
+      "event_name": "小鹿さん！辞令です！「定例ファンミーティング ～小鹿なおの休日～」２部",
+      "event_url": "https://www.eventernote.com/events/505564",
+      "date": "2027-02-06",
+      "venue": "雷5656会館ときわホール",
+      "open_time": "17:00",
+      "start_time": "18:00",
       "actors": [
         {
-          "name": "学園アイドルマスター",
-          "id": null
-        },
-        {
-          "name": "安倍彩野夏",
+          "name": "小鹿なお",
           "id": null
         },
         {

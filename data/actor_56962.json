@@ -1,7 +1,7 @@
 {
   "actor_id": 56962,
   "actor_name": "薄井友里",
-  "fetched_at": "2026-12-21T22:27:04.587431",
+  "fetched_at": "2026-12-22T20:44:29.601351",
   "event_count": 110,
   "events": [
     {
@@ -217,12 +217,12 @@
       ]
     },
     {
-      "event_name": "らいおんちゃん！－Ride On Chance！－ FANMEETING 2027 MARCH 第1部",
-      "event_url": "https://www.eventernote.com/events/504592",
+      "event_name": "らいおんちゃん！－Ride On Chance！－ FANMEETING 2027 MARCH 第2部",
+      "event_url": "https://www.eventernote.com/events/504593",
       "date": "2027-03-07",
       "venue": "アニメイト池袋本店 B2F アニメイトシアター",
-      "open_time": "13:45",
-      "start_time": "14:15",
+      "open_time": "17:00",
+      "start_time": "17:30",
       "actors": [
         {
           "name": "薄井友里",
@@ -251,12 +251,12 @@
       ]
     },
     {
-      "event_name": "らいおんちゃん！－Ride On Chance！－ FANMEETING 2027 MARCH 第2部",
-      "event_url": "https://www.eventernote.com/events/504593",
+      "event_name": "らいおんちゃん！－Ride On Chance！－ FANMEETING 2027 MARCH 第1部",
+      "event_url": "https://www.eventernote.com/events/504592",
       "date": "2027-03-07",
       "venue": "アニメイト池袋本店 B2F アニメイトシアター",
-      "open_time": "17:00",
-      "start_time": "17:30",
+      "open_time": "13:45",
+      "start_time": "14:15",
       "actors": [
         {
           "name": "薄井友里",
