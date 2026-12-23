@@ -1,7 +1,7 @@
 {
   "actor_id": 77781,
   "actor_name": "七瀬つむぎ",
-  "fetched_at": "2026-12-22T20:43:26.538129",
+  "fetched_at": "2026-12-23T20:29:15.268766",
   "event_count": 83,
   "events": [
     {
@@ -213,12 +213,12 @@
       ]
     },
     {
-      "event_name": "天音ゆかり・小鹿なお・希水しお・七瀬つむぎのTAI GAME²!! 昼の部",
-      "event_url": "https://www.eventernote.com/events/503689",
+      "event_name": "天音ゆかり・小鹿なお・希水しお・七瀬つむぎのTAI GAME²!! 夜の部",
+      "event_url": "https://www.eventernote.com/events/503690",
       "date": "2027-03-07",
       "venue": "有明セントラルタワー 4Fホール",
-      "open_time": "12:30",
-      "start_time": "13:00",
+      "open_time": "15:30",
+      "start_time": "16:00",
       "actors": [
         {
           "name": "天音ゆかり",
@@ -239,12 +239,12 @@
       ]
     },
     {
-      "event_name": "天音ゆかり・小鹿なお・希水しお・七瀬つむぎのTAI GAME²!! 夜の部",
-      "event_url": "https://www.eventernote.com/events/503690",
+      "event_name": "天音ゆかり・小鹿なお・希水しお・七瀬つむぎのTAI GAME²!! 昼の部",
+      "event_url": "https://www.eventernote.com/events/503689",
       "date": "2027-03-07",
       "venue": "有明セントラルタワー 4Fホール",
-      "open_time": "15:30",
-      "start_time": "16:00",
+      "open_time": "12:30",
+      "start_time": "13:00",
       "actors": [
         {
           "name": "天音ゆかり",
@@ -2275,6 +2275,10 @@
           "id": null
         },
         {
+          "name": "早田健人",
+          "id": null
+        },
+        {
           "name": "鷲尾修斗",
           "id": null
         },
@@ -2288,10 +2292,6 @@
         },
         {
           "name": "小阪崇生",
-          "id": null
-        },
-        {
-          "name": "西本茉生",
           "id": null
         },
         {
@@ -2361,6 +2361,10 @@
           "id": null
         },
         {
+          "name": "早田健人",
+          "id": null
+        },
+        {
           "name": "鷲尾修斗",
           "id": null
         },
@@ -2374,10 +2378,6 @@
         },
         {
           "name": "小阪崇生",
-          "id": null
-        },
-        {
-          "name": "西本茉生",
           "id": null
         },
         {
@@ -2619,6 +2619,10 @@
           "id": null
         },
         {
+          "name": "早田健人",
+          "id": null
+        },
+        {
           "name": "濱健人",
           "id": null
         },
@@ -2632,10 +2636,6 @@
         },
         {
           "name": "小阪崇生",
-          "id": null
-        },
-        {
-          "name": "西本茉生",
           "id": null
         },
         {

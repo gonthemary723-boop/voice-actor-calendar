@@ -1,7 +1,7 @@
 {
   "actor_id": 16058,
   "actor_name": "春咲暖",
-  "fetched_at": "2026-12-22T20:45:58.006663",
+  "fetched_at": "2026-12-23T20:31:51.358492",
   "event_count": 565,
   "events": [
     {
@@ -1324,7 +1324,7 @@
       "event_name": "学園アイドルマスター  LIVE TOUR -標- 岩手公演 DAY2",
       "event_url": "https://www.eventernote.com/events/465357",
       "date": "2026-09-23",
-      "venue": "トーサイクラシックホール岩手(岩手県民会館) 大ホール",
+      "venue": "トーサイクラシックホール岩手(岩手県民会館) 大ホール(休館)",
       "open_time": "15:30",
       "start_time": "16:30",
       "actors": [
@@ -1354,7 +1354,7 @@
       "event_name": "学園アイドルマスター  LIVE TOUR -標- 岩手公演 DAY1",
       "event_url": "https://www.eventernote.com/events/465356",
       "date": "2026-09-22",
-      "venue": "トーサイクラシックホール岩手(岩手県民会館) 大ホール",
+      "venue": "トーサイクラシックホール岩手(岩手県民会館) 大ホール(休館)",
       "open_time": "17:30",
       "start_time": "18:30",
       "actors": [
@@ -4291,10 +4291,6 @@
           "id": null
         },
         {
-          "name": "夜羽咲クロネ",
-          "id": null
-        },
-        {
           "name": "大橋彩香",
           "id": null
         },
@@ -4324,6 +4320,10 @@
         },
         {
           "name": "堤雪菜",
+          "id": null
+        },
+        {
+          "name": "春咲暖",
           "id": null
         },
         {
@@ -15351,10 +15351,6 @@
           "id": null
         },
         {
-          "name": "大島璃乃",
-          "id": null
-        },
-        {
           "name": "春咲暖",
           "id": null
         },
@@ -15372,6 +15368,10 @@
         },
         {
           "name": "天音利梛",
+          "id": null
+        },
+        {
+          "name": "伊藤雨音",
           "id": null
         },
         {
@@ -15405,10 +15405,6 @@
           "id": null
         },
         {
-          "name": "大島璃乃",
-          "id": null
-        },
-        {
           "name": "春咲暖",
           "id": null
         },
@@ -15426,6 +15422,10 @@
         },
         {
           "name": "天音利梛",
+          "id": null
+        },
+        {
+          "name": "伊藤雨音",
           "id": null
         },
         {
@@ -15567,10 +15567,6 @@
           "id": null
         },
         {
-          "name": "大島璃乃",
-          "id": null
-        },
-        {
           "name": "春咲暖",
           "id": null
         },
@@ -15588,6 +15584,10 @@
         },
         {
           "name": "天音利梛",
+          "id": null
+        },
+        {
+          "name": "伊藤雨音",
           "id": null
         },
         {

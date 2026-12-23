@@ -1,7 +1,7 @@
 {
   "actor_id": 56410,
   "actor_name": "小鹿なお",
-  "fetched_at": "2026-12-22T20:42:53.870539",
+  "fetched_at": "2026-12-23T20:28:41.828724",
   "event_count": 82,
   "events": [
     {
@@ -189,12 +189,12 @@
       ]
     },
     {
-      "event_name": "天音ゆかり・小鹿なお・希水しお・七瀬つむぎのTAI GAME²!! 昼の部",
-      "event_url": "https://www.eventernote.com/events/503689",
+      "event_name": "天音ゆかり・小鹿なお・希水しお・七瀬つむぎのTAI GAME²!! 夜の部",
+      "event_url": "https://www.eventernote.com/events/503690",
       "date": "2027-03-07",
       "venue": "有明セントラルタワー 4Fホール",
-      "open_time": "12:30",
-      "start_time": "13:00",
+      "open_time": "15:30",
+      "start_time": "16:00",
       "actors": [
         {
           "name": "天音ゆかり",
@@ -215,12 +215,12 @@
       ]
     },
     {
-      "event_name": "天音ゆかり・小鹿なお・希水しお・七瀬つむぎのTAI GAME²!! 夜の部",
-      "event_url": "https://www.eventernote.com/events/503690",
+      "event_name": "天音ゆかり・小鹿なお・希水しお・七瀬つむぎのTAI GAME²!! 昼の部",
+      "event_url": "https://www.eventernote.com/events/503689",
       "date": "2027-03-07",
       "venue": "有明セントラルタワー 4Fホール",
-      "open_time": "15:30",
-      "start_time": "16:00",
+      "open_time": "12:30",
+      "start_time": "13:00",
       "actors": [
         {
           "name": "天音ゆかり",
@@ -259,24 +259,6 @@
       ]
     },
     {
-      "event_name": "小鹿さん！辞令です！「定例ファンミーティング ～小鹿なおの休日～」１部",
-      "event_url": "https://www.eventernote.com/events/505563",
-      "date": "2027-02-06",
-      "venue": "雷5656会館ときわホール",
-      "open_time": "13:00",
-      "start_time": "14:00",
-      "actors": [
-        {
-          "name": "小鹿なお",
-          "id": null
-        },
-        {
-          "name": "長月あおい",
-          "id": null
-        }
-      ]
-    },
-    {
       "event_name": "小鹿さん！辞令です！「定例ファンミーティング ～小鹿なおの休日～」２部",
       "event_url": "https://www.eventernote.com/events/505564",
       "date": "2027-02-06",
@@ -290,6 +272,24 @@
         },
         {
           "name": "伊藤舞音",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "小鹿さん！辞令です！「定例ファンミーティング ～小鹿なおの休日～」１部",
+      "event_url": "https://www.eventernote.com/events/505563",
+      "date": "2027-02-06",
+      "venue": "雷5656会館ときわホール",
+      "open_time": "13:00",
+      "start_time": "14:00",
+      "actors": [
+        {
+          "name": "小鹿なお",
+          "id": null
+        },
+        {
+          "name": "長月あおい",
           "id": null
         }
       ]

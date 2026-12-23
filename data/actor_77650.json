@@ -1,8 +1,8 @@
 {
   "actor_id": 77650,
   "actor_name": "伊藤舞音",
-  "fetched_at": "2026-12-22T20:43:51.488105",
-  "event_count": 98,
+  "fetched_at": "2026-12-23T20:29:40.838236",
+  "event_count": 99,
   "events": [
     {
       "event_name": "学園アイドルマスター The 3rd Period BeComing; DAY2",
@@ -379,6 +379,28 @@
       ]
     },
     {
+      "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [東京] 2月23日【2回目】",
+      "event_url": "https://www.eventernote.com/events/500468",
+      "date": "2027-02-23",
+      "venue": "アニメイト池袋本店 9F animate hall BLACK",
+      "open_time": "14:00",
+      "start_time": "15:00",
+      "actors": [
+        {
+          "name": "学園アイドルマスター",
+          "id": null
+        },
+        {
+          "name": "安倍彩野夏",
+          "id": null
+        },
+        {
+          "name": "伊藤舞音",
+          "id": null
+        }
+      ]
+    },
+    {
       "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [東京] 2月23日【1回目】",
       "event_url": "https://www.eventernote.com/events/500467",
       "date": "2027-02-23",
@@ -401,19 +423,15 @@
       ]
     },
     {
-      "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [東京] 2月23日【2回目】",
-      "event_url": "https://www.eventernote.com/events/500468",
-      "date": "2027-02-23",
-      "venue": "アニメイト池袋本店 9F animate hall BLACK",
-      "open_time": "14:00",
-      "start_time": "15:00",
+      "event_name": "小越春花のぷらっといべんとギリギリ!?バレンタイン♡～チョコレートが溶けるまで～ 第２部",
+      "event_url": "https://www.eventernote.com/events/505749",
+      "date": "2027-02-13",
+      "venue": "高円寺Studio K(Studio 2)",
+      "open_time": "17:30",
+      "start_time": "18:00",
       "actors": [
         {
-          "name": "学園アイドルマスター",
-          "id": null
-        },
-        {
-          "name": "安倍彩野夏",
+          "name": "小越春花",
           "id": null
         },
         {
@@ -1134,7 +1152,7 @@
       "event_name": "学園アイドルマスター  LIVE TOUR -標- 岩手公演 DAY2",
       "event_url": "https://www.eventernote.com/events/465357",
       "date": "2026-09-23",
-      "venue": "トーサイクラシックホール岩手(岩手県民会館) 大ホール",
+      "venue": "トーサイクラシックホール岩手(岩手県民会館) 大ホール(休館)",
       "open_time": "15:30",
       "start_time": "16:30",
       "actors": [
@@ -1164,7 +1182,7 @@
       "event_name": "学園アイドルマスター  LIVE TOUR -標- 岩手公演 DAY1",
       "event_url": "https://www.eventernote.com/events/465356",
       "date": "2026-09-22",
-      "venue": "トーサイクラシックホール岩手(岩手県民会館) 大ホール",
+      "venue": "トーサイクラシックホール岩手(岩手県民会館) 大ホール(休館)",
       "open_time": "17:30",
       "start_time": "18:30",
       "actors": [

@@ -1,7 +1,7 @@
 {
   "actor_id": 67164,
   "actor_name": "陽高真白",
-  "fetched_at": "2026-12-22T20:46:20.306232",
+  "fetched_at": "2026-12-23T20:32:14.167609",
   "event_count": 146,
   "events": [
     {
@@ -688,7 +688,7 @@
       "event_name": "学園アイドルマスター  LIVE TOUR -標- 岩手公演 DAY2",
       "event_url": "https://www.eventernote.com/events/465357",
       "date": "2026-09-23",
-      "venue": "トーサイクラシックホール岩手(岩手県民会館) 大ホール",
+      "venue": "トーサイクラシックホール岩手(岩手県民会館) 大ホール(休館)",
       "open_time": "15:30",
       "start_time": "16:30",
       "actors": [
@@ -718,7 +718,7 @@
       "event_name": "学園アイドルマスター  LIVE TOUR -標- 岩手公演 DAY1",
       "event_url": "https://www.eventernote.com/events/465356",
       "date": "2026-09-22",
-      "venue": "トーサイクラシックホール岩手(岩手県民会館) 大ホール",
+      "venue": "トーサイクラシックホール岩手(岩手県民会館) 大ホール(休館)",
       "open_time": "17:30",
       "start_time": "18:30",
       "actors": [
@@ -3893,15 +3893,15 @@
           "id": null
         },
         {
-          "name": "鈴代真弓",
-          "id": null
-        },
-        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
+          "id": null
+        },
+        {
+          "name": "古川舞歌",
           "id": null
         },
         {
@@ -3991,15 +3991,15 @@
           "id": null
         },
         {
-          "name": "鈴代真弓",
-          "id": null
-        },
-        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
+          "id": null
+        },
+        {
+          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4089,15 +4089,15 @@
           "id": null
         },
         {
-          "name": "鈴代真弓",
-          "id": null
-        },
-        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
+          "id": null
+        },
+        {
+          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4187,15 +4187,15 @@
           "id": null
         },
         {
-          "name": "鈴代真弓",
-          "id": null
-        },
-        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
+          "id": null
+        },
+        {
+          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4285,15 +4285,15 @@
           "id": null
         },
         {
-          "name": "鈴代真弓",
-          "id": null
-        },
-        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
+          "id": null
+        },
+        {
+          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4383,15 +4383,15 @@
           "id": null
         },
         {
-          "name": "鈴代真弓",
-          "id": null
-        },
-        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
+          "id": null
+        },
+        {
+          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4481,15 +4481,15 @@
           "id": null
         },
         {
-          "name": "鈴代真弓",
-          "id": null
-        },
-        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
+          "id": null
+        },
+        {
+          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4579,15 +4579,15 @@
           "id": null
         },
         {
-          "name": "鈴代真弓",
-          "id": null
-        },
-        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
+          "id": null
+        },
+        {
+          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4677,15 +4677,15 @@
           "id": null
         },
         {
-          "name": "鈴代真弓",
-          "id": null
-        },
-        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
+          "id": null
+        },
+        {
+          "name": "古川舞歌",
           "id": null
         },
         {
