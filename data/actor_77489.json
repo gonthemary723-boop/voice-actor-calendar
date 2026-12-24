@@ -1,7 +1,7 @@
 {
   "actor_id": 77489,
   "actor_name": "花岩香奈",
-  "fetched_at": "2026-12-23T20:29:26.607336",
+  "fetched_at": "2026-12-24T20:30:18.609273",
   "event_count": 80,
   "events": [
     {
@@ -95,15 +95,7 @@
           "id": null
         },
         {
-          "name": "天音ゆかり",
-          "id": null
-        },
-        {
-          "name": "浅見香月",
-          "id": null
-        },
-        {
-          "name": "安倍彩野夏",
+          "name": "小鹿なお",
           "id": null
         },
         {
@@ -111,19 +103,7 @@
           "id": null
         },
         {
-          "name": "伊藤舞音",
-          "id": null
-        },
-        {
-          "name": "薄井友里",
-          "id": null
-        },
-        {
-          "name": "小鹿なお",
-          "id": null
-        },
-        {
-          "name": "川村玲奈",
+          "name": "天音ゆかり",
           "id": null
         },
         {
@@ -135,6 +115,26 @@
           "id": null
         },
         {
+          "name": "浅見香月",
+          "id": null
+        },
+        {
+          "name": "伊藤舞音",
+          "id": null
+        },
+        {
+          "name": "湊みや",
+          "id": null
+        },
+        {
+          "name": "川村玲奈",
+          "id": null
+        },
+        {
+          "name": "陽高真白",
+          "id": null
+        },
+        {
           "name": "春咲暖",
           "id": null
         },
@@ -143,11 +143,11 @@
           "id": null
         },
         {
-          "name": "湊みや",
+          "name": "薄井友里",
           "id": null
         },
         {
-          "name": "陽高真白",
+          "name": "安倍彩野夏",
           "id": null
         }
       ]

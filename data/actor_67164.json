@@ -1,7 +1,7 @@
 {
   "actor_id": 67164,
   "actor_name": "陽高真白",
-  "fetched_at": "2026-12-23T20:32:14.167609",
+  "fetched_at": "2026-12-24T20:33:06.550399",
   "event_count": 146,
   "events": [
     {
@@ -95,15 +95,7 @@
           "id": null
         },
         {
-          "name": "天音ゆかり",
-          "id": null
-        },
-        {
-          "name": "浅見香月",
-          "id": null
-        },
-        {
-          "name": "安倍彩野夏",
+          "name": "小鹿なお",
           "id": null
         },
         {
@@ -111,19 +103,7 @@
           "id": null
         },
         {
-          "name": "伊藤舞音",
-          "id": null
-        },
-        {
-          "name": "薄井友里",
-          "id": null
-        },
-        {
-          "name": "小鹿なお",
-          "id": null
-        },
-        {
-          "name": "川村玲奈",
+          "name": "天音ゆかり",
           "id": null
         },
         {
@@ -135,6 +115,26 @@
           "id": null
         },
         {
+          "name": "浅見香月",
+          "id": null
+        },
+        {
+          "name": "伊藤舞音",
+          "id": null
+        },
+        {
+          "name": "湊みや",
+          "id": null
+        },
+        {
+          "name": "川村玲奈",
+          "id": null
+        },
+        {
+          "name": "陽高真白",
+          "id": null
+        },
+        {
           "name": "春咲暖",
           "id": null
         },
@@ -143,11 +143,11 @@
           "id": null
         },
         {
-          "name": "湊みや",
+          "name": "薄井友里",
           "id": null
         },
         {
-          "name": "陽高真白",
+          "name": "安倍彩野夏",
           "id": null
         }
       ]
@@ -171,7 +171,7 @@
       ]
     },
     {
-      "event_name": "制服カノジョ スペシャルイベント in バレンタイン　昼の部",
+      "event_name": "【出演者変更】制服カノジョ スペシャルイベント in バレンタイン　昼の部",
       "event_url": "https://www.eventernote.com/events/483131",
       "date": "2027-02-14",
       "venue": "ユナイテッド・シネマ アクアシティお台場",
@@ -191,10 +191,6 @@
           "id": null
         },
         {
-          "name": "山田麻莉奈",
-          "id": null
-        },
-        {
           "name": "月城日花",
           "id": null
         },
@@ -209,7 +205,7 @@
       ]
     },
     {
-      "event_name": "制服カノジョ スペシャルイベント in バレンタイン　夜の部",
+      "event_name": "【出演者変更】制服カノジョ スペシャルイベント in バレンタイン　夜の部",
       "event_url": "https://www.eventernote.com/events/492241",
       "date": "2027-02-14",
       "venue": "ユナイテッド・シネマ アクアシティお台場",
@@ -226,10 +222,6 @@
         },
         {
           "name": "橘杏咲",
-          "id": null
-        },
-        {
-          "name": "山田麻莉奈",
           "id": null
         },
         {
@@ -3893,15 +3885,15 @@
           "id": null
         },
         {
+          "name": "鈴代真弓",
+          "id": null
+        },
+        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
-          "id": null
-        },
-        {
-          "name": "古川舞歌",
           "id": null
         },
         {
@@ -3991,15 +3983,15 @@
           "id": null
         },
         {
+          "name": "鈴代真弓",
+          "id": null
+        },
+        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
-          "id": null
-        },
-        {
-          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4089,15 +4081,15 @@
           "id": null
         },
         {
+          "name": "鈴代真弓",
+          "id": null
+        },
+        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
-          "id": null
-        },
-        {
-          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4187,15 +4179,15 @@
           "id": null
         },
         {
+          "name": "鈴代真弓",
+          "id": null
+        },
+        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
-          "id": null
-        },
-        {
-          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4285,15 +4277,15 @@
           "id": null
         },
         {
+          "name": "鈴代真弓",
+          "id": null
+        },
+        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
-          "id": null
-        },
-        {
-          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4383,15 +4375,15 @@
           "id": null
         },
         {
+          "name": "鈴代真弓",
+          "id": null
+        },
+        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
-          "id": null
-        },
-        {
-          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4481,15 +4473,15 @@
           "id": null
         },
         {
+          "name": "鈴代真弓",
+          "id": null
+        },
+        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
-          "id": null
-        },
-        {
-          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4579,15 +4571,15 @@
           "id": null
         },
         {
+          "name": "鈴代真弓",
+          "id": null
+        },
+        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
-          "id": null
-        },
-        {
-          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4677,15 +4669,15 @@
           "id": null
         },
         {
+          "name": "鈴代真弓",
+          "id": null
+        },
+        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
-          "id": null
-        },
-        {
-          "name": "古川舞歌",
           "id": null
         },
         {

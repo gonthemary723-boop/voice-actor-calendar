@@ -1,7 +1,7 @@
 {
   "actor_id": 77781,
   "actor_name": "七瀬つむぎ",
-  "fetched_at": "2026-12-23T20:29:15.268766",
+  "fetched_at": "2026-12-24T20:30:06.936396",
   "event_count": 83,
   "events": [
     {
@@ -95,15 +95,7 @@
           "id": null
         },
         {
-          "name": "天音ゆかり",
-          "id": null
-        },
-        {
-          "name": "浅見香月",
-          "id": null
-        },
-        {
-          "name": "安倍彩野夏",
+          "name": "小鹿なお",
           "id": null
         },
         {
@@ -111,19 +103,7 @@
           "id": null
         },
         {
-          "name": "伊藤舞音",
-          "id": null
-        },
-        {
-          "name": "薄井友里",
-          "id": null
-        },
-        {
-          "name": "小鹿なお",
-          "id": null
-        },
-        {
-          "name": "川村玲奈",
+          "name": "天音ゆかり",
           "id": null
         },
         {
@@ -135,6 +115,26 @@
           "id": null
         },
         {
+          "name": "浅見香月",
+          "id": null
+        },
+        {
+          "name": "伊藤舞音",
+          "id": null
+        },
+        {
+          "name": "湊みや",
+          "id": null
+        },
+        {
+          "name": "川村玲奈",
+          "id": null
+        },
+        {
+          "name": "陽高真白",
+          "id": null
+        },
+        {
           "name": "春咲暖",
           "id": null
         },
@@ -143,11 +143,11 @@
           "id": null
         },
         {
-          "name": "湊みや",
+          "name": "薄井友里",
           "id": null
         },
         {
-          "name": "陽高真白",
+          "name": "安倍彩野夏",
           "id": null
         }
       ]
@@ -2275,10 +2275,6 @@
           "id": null
         },
         {
-          "name": "早田健人",
-          "id": null
-        },
-        {
           "name": "鷲尾修斗",
           "id": null
         },
@@ -2292,6 +2288,10 @@
         },
         {
           "name": "小阪崇生",
+          "id": null
+        },
+        {
+          "name": "西本茉生",
           "id": null
         },
         {
@@ -2361,10 +2361,6 @@
           "id": null
         },
         {
-          "name": "早田健人",
-          "id": null
-        },
-        {
           "name": "鷲尾修斗",
           "id": null
         },
@@ -2378,6 +2374,10 @@
         },
         {
           "name": "小阪崇生",
+          "id": null
+        },
+        {
+          "name": "西本茉生",
           "id": null
         },
         {
@@ -2619,10 +2619,6 @@
           "id": null
         },
         {
-          "name": "早田健人",
-          "id": null
-        },
-        {
           "name": "濱健人",
           "id": null
         },
@@ -2636,6 +2632,10 @@
         },
         {
           "name": "小阪崇生",
+          "id": null
+        },
+        {
+          "name": "西本茉生",
           "id": null
         },
         {

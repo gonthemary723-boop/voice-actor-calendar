@@ -1,8 +1,8 @@
 {
   "actor_id": 77243,
   "actor_name": "湊みや",
-  "fetched_at": "2026-12-23T20:29:51.963779",
-  "event_count": 64,
+  "fetched_at": "2026-12-24T20:30:46.625948",
+  "event_count": 66,
   "events": [
     {
       "event_name": "学園アイドルマスター The 3rd Period BeComing; DAY2",
@@ -95,15 +95,7 @@
           "id": null
         },
         {
-          "name": "天音ゆかり",
-          "id": null
-        },
-        {
-          "name": "浅見香月",
-          "id": null
-        },
-        {
-          "name": "安倍彩野夏",
+          "name": "小鹿なお",
           "id": null
         },
         {
@@ -111,19 +103,7 @@
           "id": null
         },
         {
-          "name": "伊藤舞音",
-          "id": null
-        },
-        {
-          "name": "薄井友里",
-          "id": null
-        },
-        {
-          "name": "小鹿なお",
-          "id": null
-        },
-        {
-          "name": "川村玲奈",
+          "name": "天音ゆかり",
           "id": null
         },
         {
@@ -135,6 +115,26 @@
           "id": null
         },
         {
+          "name": "浅見香月",
+          "id": null
+        },
+        {
+          "name": "伊藤舞音",
+          "id": null
+        },
+        {
+          "name": "湊みや",
+          "id": null
+        },
+        {
+          "name": "川村玲奈",
+          "id": null
+        },
+        {
+          "name": "陽高真白",
+          "id": null
+        },
+        {
           "name": "春咲暖",
           "id": null
         },
@@ -143,11 +143,79 @@
           "id": null
         },
         {
+          "name": "薄井友里",
+          "id": null
+        },
+        {
+          "name": "安倍彩野夏",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "ワンカラーテーマトークイベント『ひといろ〜Type Pastel Pink〜』昼の部",
+      "event_url": "https://www.eventernote.com/events/505812",
+      "date": "2027-02-14",
+      "venue": "星陵会館",
+      "open_time": "13:15",
+      "start_time": "14:00",
+      "actors": [
+        {
+          "name": "関根瞳",
+          "id": null
+        },
+        {
+          "name": "岡咲美保",
+          "id": null
+        },
+        {
           "name": "湊みや",
           "id": null
         },
         {
-          "name": "陽高真白",
+          "name": "薄井友里",
+          "id": null
+        },
+        {
+          "name": "浅見香月",
+          "id": null
+        },
+        {
+          "name": "伊藤舞音",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "ワンカラーテーマトークイベント『ひといろ〜Type Pastel Pink〜』夜の部",
+      "event_url": "https://www.eventernote.com/events/505813",
+      "date": "2027-02-14",
+      "venue": "星陵会館",
+      "open_time": "16:45",
+      "start_time": "17:30",
+      "actors": [
+        {
+          "name": "関根瞳",
+          "id": null
+        },
+        {
+          "name": "岡咲美保",
+          "id": null
+        },
+        {
+          "name": "湊みや",
+          "id": null
+        },
+        {
+          "name": "薄井友里",
+          "id": null
+        },
+        {
+          "name": "浅見香月",
+          "id": null
+        },
+        {
+          "name": "伊藤舞音",
           "id": null
         }
       ]
