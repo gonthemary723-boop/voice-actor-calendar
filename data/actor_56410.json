@@ -1,7 +1,7 @@
 {
   "actor_id": 56410,
   "actor_name": "小鹿なお",
-  "fetched_at": "2026-12-24T20:29:33.312877",
+  "fetched_at": "2026-12-25T20:26:24.422454",
   "event_count": 82,
   "events": [
     {
@@ -153,12 +153,12 @@
       ]
     },
     {
-      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 昼の部(2027年5月16日)",
-      "event_url": "https://www.eventernote.com/events/496841",
+      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2027年5月16日)",
+      "event_url": "https://www.eventernote.com/events/496842",
       "date": "2027-05-16",
       "venue": "MIRAIEリアン コミュニティホール七間町",
-      "open_time": "12:00",
-      "start_time": "12:45",
+      "open_time": "15:30",
+      "start_time": "16:15",
       "actors": [
         {
           "name": "飯田ヒカル",
@@ -171,12 +171,12 @@
       ]
     },
     {
-      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2027年5月16日)",
-      "event_url": "https://www.eventernote.com/events/496842",
+      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 昼の部(2027年5月16日)",
+      "event_url": "https://www.eventernote.com/events/496841",
       "date": "2027-05-16",
       "venue": "MIRAIEリアン コミュニティホール七間町",
-      "open_time": "15:30",
-      "start_time": "16:15",
+      "open_time": "12:00",
+      "start_time": "12:45",
       "actors": [
         {
           "name": "飯田ヒカル",

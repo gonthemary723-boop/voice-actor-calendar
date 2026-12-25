@@ -1,8 +1,8 @@
 {
   "actor_id": 56962,
   "actor_name": "薄井友里",
-  "fetched_at": "2026-12-24T20:31:14.374893",
-  "event_count": 112,
+  "fetched_at": "2026-12-25T20:28:05.766198",
+  "event_count": 114,
   "events": [
     {
       "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2027年7月25日)",
@@ -280,6 +280,66 @@
         },
         {
           "name": "和久野愛佳",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "朗読劇『コープスリバイバー』マチネ",
+      "event_url": "https://www.eventernote.com/events/505893",
+      "date": "2027-03-05",
+      "venue": "日暮里サニーホール",
+      "open_time": "12:15",
+      "start_time": "13:00",
+      "actors": [
+        {
+          "name": "斎賀みつき",
+          "id": null
+        },
+        {
+          "name": "榊原ゆい",
+          "id": null
+        },
+        {
+          "name": "成田剣",
+          "id": null
+        },
+        {
+          "name": "丸山龍星",
+          "id": null
+        },
+        {
+          "name": "薄井友里",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "朗読劇『コープスリバイバー』ソワレ",
+      "event_url": "https://www.eventernote.com/events/505894",
+      "date": "2027-03-05",
+      "venue": "日暮里サニーホール",
+      "open_time": "16:15",
+      "start_time": "17:00",
+      "actors": [
+        {
+          "name": "斎賀みつき",
+          "id": null
+        },
+        {
+          "name": "榊原ゆい",
+          "id": null
+        },
+        {
+          "name": "成田剣",
+          "id": null
+        },
+        {
+          "name": "丸山龍星",
+          "id": null
+        },
+        {
+          "name": "薄井友里",
           "id": null
         }
       ]
