@@ -1,7 +1,7 @@
 {
   "actor_id": 78176,
   "actor_name": "浅見香月",
-  "fetched_at": "2026-12-25T20:30:18.306814",
+  "fetched_at": "2026-12-26T19:22:02.070129",
   "event_count": 55,
   "events": [
     {
@@ -471,6 +471,20 @@
       ]
     },
     {
+      "event_name": "『VOICEスタイルVOL.8』発売記念 浅見香月さんイベント ゲーマーズ回",
+      "event_url": "https://www.eventernote.com/events/501683",
+      "date": "2026-12-26",
+      "venue": "アニメイト秋葉原1号館 7F",
+      "open_time": "",
+      "start_time": "17:00",
+      "actors": [
+        {
+          "name": "浅見香月",
+          "id": null
+        }
+      ]
+    },
+    {
       "event_name": "『VOICEスタイルVOL.8』発売記念 浅見香月さんイベント HMV回",
       "event_url": "https://www.eventernote.com/events/503504",
       "date": "2026-12-26",
@@ -491,20 +505,6 @@
       "venue": "アニメイト秋葉原1号館 7F",
       "open_time": "18:20",
       "start_time": "19:00",
-      "actors": [
-        {
-          "name": "浅見香月",
-          "id": null
-        }
-      ]
-    },
-    {
-      "event_name": "『VOICEスタイルVOL.8』発売記念 浅見香月さんイベント ゲーマーズ回",
-      "event_url": "https://www.eventernote.com/events/501683",
-      "date": "2026-12-26",
-      "venue": "アニメイト秋葉原1号館 7F",
-      "open_time": "",
-      "start_time": "17:00",
       "actors": [
         {
           "name": "浅見香月",

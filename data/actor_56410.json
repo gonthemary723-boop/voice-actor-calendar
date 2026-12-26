@@ -1,7 +1,7 @@
 {
   "actor_id": 56410,
   "actor_name": "小鹿なお",
-  "fetched_at": "2026-12-25T20:26:24.422454",
+  "fetched_at": "2026-12-26T19:18:24.649110",
   "event_count": 82,
   "events": [
     {
@@ -259,24 +259,6 @@
       ]
     },
     {
-      "event_name": "小鹿さん！辞令です！「定例ファンミーティング ～小鹿なおの休日～」２部",
-      "event_url": "https://www.eventernote.com/events/505564",
-      "date": "2027-02-06",
-      "venue": "雷5656会館ときわホール",
-      "open_time": "17:00",
-      "start_time": "18:00",
-      "actors": [
-        {
-          "name": "小鹿なお",
-          "id": null
-        },
-        {
-          "name": "伊藤舞音",
-          "id": null
-        }
-      ]
-    },
-    {
       "event_name": "小鹿さん！辞令です！「定例ファンミーティング ～小鹿なおの休日～」１部",
       "event_url": "https://www.eventernote.com/events/505563",
       "date": "2027-02-06",
@@ -290,6 +272,24 @@
         },
         {
           "name": "長月あおい",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "小鹿さん！辞令です！「定例ファンミーティング ～小鹿なおの休日～」２部",
+      "event_url": "https://www.eventernote.com/events/505564",
+      "date": "2027-02-06",
+      "venue": "雷5656会館ときわホール",
+      "open_time": "17:00",
+      "start_time": "18:00",
+      "actors": [
+        {
+          "name": "小鹿なお",
+          "id": null
+        },
+        {
+          "name": "伊藤舞音",
           "id": null
         }
       ]
