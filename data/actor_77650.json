@@ -1,7 +1,7 @@
 {
   "actor_id": 77650,
   "actor_name": "伊藤舞音",
-  "fetched_at": "2026-12-26T19:19:21.736889",
+  "fetched_at": "2026-12-27T19:29:28.108073",
   "event_count": 101,
   "events": [
     {
@@ -587,12 +587,12 @@
       ]
     },
     {
-      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2027年1月17日)",
-      "event_url": "https://www.eventernote.com/events/484381",
+      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 昼の部(2027年1月17日)",
+      "event_url": "https://www.eventernote.com/events/484380",
       "date": "2027-01-17",
       "venue": "MIRAIEリアン コミュニティホール七間町",
-      "open_time": "15:30",
-      "start_time": "16:15",
+      "open_time": "12:00",
+      "start_time": "12:45",
       "actors": [
         {
           "name": "天音ゆかり",
@@ -605,12 +605,12 @@
       ]
     },
     {
-      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 昼の部(2027年1月17日)",
-      "event_url": "https://www.eventernote.com/events/484380",
+      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2027年1月17日)",
+      "event_url": "https://www.eventernote.com/events/484381",
       "date": "2027-01-17",
       "venue": "MIRAIEリアン コミュニティホール七間町",
-      "open_time": "12:00",
-      "start_time": "12:45",
+      "open_time": "15:30",
+      "start_time": "16:15",
       "actors": [
         {
           "name": "天音ゆかり",
