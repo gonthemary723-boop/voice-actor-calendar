@@ -1,7 +1,7 @@
 {
   "actor_id": 77017,
   "actor_name": "長月あおい",
-  "fetched_at": "2026-12-27T19:28:07.677839",
+  "fetched_at": "2026-12-29T00:06:30.067891",
   "event_count": 60,
   "events": [
     {
@@ -189,12 +189,12 @@
       ]
     },
     {
-      "event_name": "「長月あおいのいたごち 2ndイベント 新学期も変わらず尽くします！  〜転生したらLOFT9 Shibuyaにいた件〜」〈夜の部〉",
-      "event_url": "https://www.eventernote.com/events/505462",
+      "event_name": "「長月あおいのいたごち 2ndイベント 新学期も変わらず尽くします！  〜転生したらLOFT9 Shibuyaにいた件〜」〈昼の部〉",
+      "event_url": "https://www.eventernote.com/events/505460",
       "date": "2027-04-03",
       "venue": "LOFT9 Shibuya(ロフトナイン渋谷)",
-      "open_time": "19:00",
-      "start_time": "20:00",
+      "open_time": "14:00",
+      "start_time": "15:00",
       "actors": [
         {
           "name": "長月あおい",
@@ -203,12 +203,12 @@
       ]
     },
     {
-      "event_name": "「長月あおいのいたごち 2ndイベント 新学期も変わらず尽くします！  〜転生したらLOFT9 Shibuyaにいた件〜」〈昼の部〉",
-      "event_url": "https://www.eventernote.com/events/505460",
+      "event_name": "「長月あおいのいたごち 2ndイベント 新学期も変わらず尽くします！  〜転生したらLOFT9 Shibuyaにいた件〜」〈夜の部〉",
+      "event_url": "https://www.eventernote.com/events/505462",
       "date": "2027-04-03",
       "venue": "LOFT9 Shibuya(ロフトナイン渋谷)",
-      "open_time": "14:00",
-      "start_time": "15:00",
+      "open_time": "19:00",
+      "start_time": "20:00",
       "actors": [
         {
           "name": "長月あおい",

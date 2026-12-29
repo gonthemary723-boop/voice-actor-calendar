@@ -1,7 +1,7 @@
 {
   "actor_id": 51873,
   "actor_name": "飯田ヒカル",
-  "fetched_at": "2026-12-27T19:28:42.051602",
+  "fetched_at": "2026-12-29T00:07:03.606448",
   "event_count": 130,
   "events": [
     {
@@ -591,12 +591,12 @@
       ]
     },
     {
-      "event_name": "飯田ヒカルのヒカROOM Route OKINAWA PHOTOBOOK 1部 PHOTOBOOKへのサイン会 大阪",
-      "event_url": "https://www.eventernote.com/events/493627",
+      "event_name": "飯田ヒカルのヒカROOM Route OKINAWA PHOTOBOOK 2部 PHOTOBOOKへのサイン会 大阪",
+      "event_url": "https://www.eventernote.com/events/493628",
       "date": "2027-01-30",
       "venue": "!_大阪府内某所",
-      "open_time": "11:30",
-      "start_time": "11:45",
+      "open_time": "14:30",
+      "start_time": "14:45",
       "actors": [
         {
           "name": "飯田ヒカル",
@@ -605,12 +605,12 @@
       ]
     },
     {
-      "event_name": "飯田ヒカルのヒカROOM Route OKINAWA PHOTOBOOK 2部 PHOTOBOOKへのサイン会 大阪",
-      "event_url": "https://www.eventernote.com/events/493628",
+      "event_name": "飯田ヒカルのヒカROOM Route OKINAWA PHOTOBOOK 1部 PHOTOBOOKへのサイン会 大阪",
+      "event_url": "https://www.eventernote.com/events/493627",
       "date": "2027-01-30",
       "venue": "!_大阪府内某所",
-      "open_time": "14:30",
-      "start_time": "14:45",
+      "open_time": "11:30",
+      "start_time": "11:45",
       "actors": [
         {
           "name": "飯田ヒカル",
@@ -1553,24 +1553,6 @@
       ]
     },
     {
-      "event_name": "飯田ヒカルバースデーパーティ２０２６ 昼公演",
-      "event_url": "https://www.eventernote.com/events/476569",
-      "date": "2026-08-23",
-      "venue": "北とぴあ3F つつじホール",
-      "open_time": "13:15",
-      "start_time": "14:00",
-      "actors": [
-        {
-          "name": "飯田ヒカル",
-          "id": null
-        },
-        {
-          "name": "伊藤舞音",
-          "id": null
-        }
-      ]
-    },
-    {
       "event_name": "飯田ヒカルバースデーパーティ２０２６ 夜公演",
       "event_url": "https://www.eventernote.com/events/476570",
       "date": "2026-08-23",
@@ -1584,6 +1566,24 @@
         },
         {
           "name": "長月あおい",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "飯田ヒカルバースデーパーティ２０２６ 昼公演",
+      "event_url": "https://www.eventernote.com/events/476569",
+      "date": "2026-08-23",
+      "venue": "北とぴあ3F つつじホール",
+      "open_time": "13:15",
+      "start_time": "14:00",
+      "actors": [
+        {
+          "name": "飯田ヒカル",
+          "id": null
+        },
+        {
+          "name": "伊藤舞音",
           "id": null
         }
       ]

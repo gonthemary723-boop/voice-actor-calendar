@@ -1,8 +1,8 @@
 {
   "actor_id": 81536,
   "actor_name": "天音ゆかり",
-  "fetched_at": "2026-12-27T19:32:17.016097",
-  "event_count": 66,
+  "fetched_at": "2026-12-29T00:10:45.731681",
+  "event_count": 68,
   "events": [
     {
       "event_name": "学園アイドルマスター The 3rd Period BeComing; DAY2",
@@ -235,6 +235,58 @@
       ]
     },
     {
+      "event_name": "『声グラゼミナール ～業界のいろは学びまSHOW～』第三弾 2限目（夜の部）",
+      "event_url": "https://www.eventernote.com/events/506380",
+      "date": "2027-02-13",
+      "venue": "全電通労働会館 多目的ホール",
+      "open_time": "16:30",
+      "start_time": "17:30",
+      "actors": [
+        {
+          "name": "天音ゆかり",
+          "id": null
+        },
+        {
+          "name": "小日向美香",
+          "id": null
+        },
+        {
+          "name": "千春",
+          "id": null
+        },
+        {
+          "name": "春花らん",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "『声グラゼミナール ～業界のいろは学びまSHOW～』第三弾 1限目（昼の部）",
+      "event_url": "https://www.eventernote.com/events/506376",
+      "date": "2027-02-13",
+      "venue": "全電通労働会館 多目的ホール",
+      "open_time": "13:00",
+      "start_time": "14:00",
+      "actors": [
+        {
+          "name": "天音ゆかり",
+          "id": null
+        },
+        {
+          "name": "小日向美香",
+          "id": null
+        },
+        {
+          "name": "千春",
+          "id": null
+        },
+        {
+          "name": "春花らん",
+          "id": null
+        }
+      ]
+    },
+    {
       "event_name": "縁結びのゆかり様2ndイベント『縁と誓いの理想郷』昼公演",
       "event_url": "https://www.eventernote.com/events/498622",
       "date": "2027-02-07",
@@ -279,36 +331,6 @@
       ]
     },
     {
-      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 夜の部",
-      "event_url": "https://www.eventernote.com/events/496994",
-      "date": "2027-01-24",
-      "venue": "浜離宮朝日ホール 小ホール",
-      "open_time": "16:45",
-      "start_time": "17:30",
-      "actors": [
-        {
-          "name": "薄井友里",
-          "id": null
-        },
-        {
-          "name": "川村玲奈",
-          "id": null
-        },
-        {
-          "name": "伊藤舞音",
-          "id": null
-        },
-        {
-          "name": "松田彩音",
-          "id": null
-        },
-        {
-          "name": "天音ゆかり",
-          "id": null
-        }
-      ]
-    },
-    {
       "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 昼の部",
       "event_url": "https://www.eventernote.com/events/496993",
       "date": "2027-01-24",
@@ -339,19 +361,31 @@
       ]
     },
     {
-      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 昼の部(2027年1月17日)",
-      "event_url": "https://www.eventernote.com/events/484380",
-      "date": "2027-01-17",
-      "venue": "MIRAIEリアン コミュニティホール七間町",
-      "open_time": "12:00",
-      "start_time": "12:45",
+      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 夜の部",
+      "event_url": "https://www.eventernote.com/events/496994",
+      "date": "2027-01-24",
+      "venue": "浜離宮朝日ホール 小ホール",
+      "open_time": "16:45",
+      "start_time": "17:30",
       "actors": [
         {
-          "name": "天音ゆかり",
+          "name": "薄井友里",
+          "id": null
+        },
+        {
+          "name": "川村玲奈",
           "id": null
         },
         {
           "name": "伊藤舞音",
+          "id": null
+        },
+        {
+          "name": "松田彩音",
+          "id": null
+        },
+        {
+          "name": "天音ゆかり",
           "id": null
         }
       ]
@@ -375,12 +409,30 @@
       ]
     },
     {
-      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 昼の部(2026年12月27日)",
-      "event_url": "https://www.eventernote.com/events/487197",
-      "date": "2026-12-27",
+      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 昼の部(2027年1月17日)",
+      "event_url": "https://www.eventernote.com/events/484380",
+      "date": "2027-01-17",
       "venue": "MIRAIEリアン コミュニティホール七間町",
       "open_time": "12:00",
       "start_time": "12:45",
+      "actors": [
+        {
+          "name": "天音ゆかり",
+          "id": null
+        },
+        {
+          "name": "伊藤舞音",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2026年12月27日)",
+      "event_url": "https://www.eventernote.com/events/487198",
+      "date": "2026-12-27",
+      "venue": "MIRAIEリアン コミュニティホール七間町",
+      "open_time": "15:30",
+      "start_time": "16:15",
       "actors": [
         {
           "name": "湊みや",
@@ -393,12 +445,12 @@
       ]
     },
     {
-      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2026年12月27日)",
-      "event_url": "https://www.eventernote.com/events/487198",
+      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 昼の部(2026年12月27日)",
+      "event_url": "https://www.eventernote.com/events/487197",
       "date": "2026-12-27",
       "venue": "MIRAIEリアン コミュニティホール七間町",
-      "open_time": "15:30",
-      "start_time": "16:15",
+      "open_time": "12:00",
+      "start_time": "12:45",
       "actors": [
         {
           "name": "湊みや",
@@ -504,6 +556,10 @@
         },
         {
           "name": "三森すずこ",
+          "id": null
+        },
+        {
+          "name": "アース・スターマン",
           "id": null
         }
       ]

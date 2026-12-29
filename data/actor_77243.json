@@ -1,8 +1,8 @@
 {
   "actor_id": 77243,
   "actor_name": "湊みや",
-  "fetched_at": "2026-12-27T19:29:39.881867",
-  "event_count": 66,
+  "fetched_at": "2026-12-29T00:08:00.501017",
+  "event_count": 67,
   "events": [
     {
       "event_name": "学園アイドルマスター The 3rd Period BeComing; DAY2",
@@ -153,6 +153,20 @@
       ]
     },
     {
+      "event_name": "湊みや 2027年4月始まりカレンダー 発売記念イベント",
+      "event_url": "https://www.eventernote.com/events/506340",
+      "date": "2027-02-20",
+      "venue": "!_東京都内某所",
+      "open_time": "",
+      "start_time": "",
+      "actors": [
+        {
+          "name": "湊みや",
+          "id": null
+        }
+      ]
+    },
+    {
       "event_name": "ワンカラーテーマトークイベント『ひといろ〜Type Pastel Pink〜』昼の部",
       "event_url": "https://www.eventernote.com/events/505812",
       "date": "2027-02-14",
@@ -293,12 +307,12 @@
       ]
     },
     {
-      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 昼の部(2026年12月27日)",
-      "event_url": "https://www.eventernote.com/events/487197",
+      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2026年12月27日)",
+      "event_url": "https://www.eventernote.com/events/487198",
       "date": "2026-12-27",
       "venue": "MIRAIEリアン コミュニティホール七間町",
-      "open_time": "12:00",
-      "start_time": "12:45",
+      "open_time": "15:30",
+      "start_time": "16:15",
       "actors": [
         {
           "name": "湊みや",
@@ -311,12 +325,12 @@
       ]
     },
     {
-      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2026年12月27日)",
-      "event_url": "https://www.eventernote.com/events/487198",
+      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 昼の部(2026年12月27日)",
+      "event_url": "https://www.eventernote.com/events/487197",
       "date": "2026-12-27",
       "venue": "MIRAIEリアン コミュニティホール七間町",
-      "open_time": "15:30",
-      "start_time": "16:15",
+      "open_time": "12:00",
+      "start_time": "12:45",
       "actors": [
         {
           "name": "湊みや",
@@ -495,12 +509,12 @@
       ]
     },
     {
-      "event_name": "湊みや 香港粉絲見面會 第二部",
-      "event_url": "https://www.eventernote.com/events/496992",
+      "event_name": "湊みや 香港粉絲見面會 第一部",
+      "event_url": "https://www.eventernote.com/events/496991",
       "date": "2026-11-22",
       "venue": "P'Artiste",
-      "open_time": "15:30",
-      "start_time": "16:00",
+      "open_time": "11:30",
+      "start_time": "12:00",
       "actors": [
         {
           "name": "湊みや",
@@ -509,12 +523,12 @@
       ]
     },
     {
-      "event_name": "湊みや 香港粉絲見面會 第一部",
-      "event_url": "https://www.eventernote.com/events/496991",
+      "event_name": "湊みや 香港粉絲見面會 第二部",
+      "event_url": "https://www.eventernote.com/events/496992",
       "date": "2026-11-22",
       "venue": "P'Artiste",
-      "open_time": "11:30",
-      "start_time": "12:00",
+      "open_time": "15:30",
+      "start_time": "16:00",
       "actors": [
         {
           "name": "湊みや",
@@ -673,12 +687,12 @@
       ]
     },
     {
-      "event_name": "朗読と歌とおしゃべりをきみと 〜W〜『Fioriのサプライズパーティー』第一部",
-      "event_url": "https://www.eventernote.com/events/486710",
+      "event_name": "朗読と歌とおしゃべりをきみと 〜W〜『Fioriのサプライズパーティー』第二部",
+      "event_url": "https://www.eventernote.com/events/486711",
       "date": "2026-10-31",
       "venue": "杉並区勤労福祉会館",
-      "open_time": "13:30",
-      "start_time": "14:00",
+      "open_time": "17:30",
+      "start_time": "18:00",
       "actors": [
         {
           "name": "紫月杏朱彩",
@@ -699,12 +713,12 @@
       ]
     },
     {
-      "event_name": "朗読と歌とおしゃべりをきみと 〜W〜『Fioriのサプライズパーティー』第二部",
-      "event_url": "https://www.eventernote.com/events/486711",
+      "event_name": "朗読と歌とおしゃべりをきみと 〜W〜『Fioriのサプライズパーティー』第一部",
+      "event_url": "https://www.eventernote.com/events/486710",
       "date": "2026-10-31",
       "venue": "杉並区勤労福祉会館",
-      "open_time": "17:30",
-      "start_time": "18:00",
+      "open_time": "13:30",
+      "start_time": "14:00",
       "actors": [
         {
           "name": "紫月杏朱彩",
@@ -1441,12 +1455,12 @@
       ]
     },
     {
-      "event_name": "『声グラゼミナール ～業界のいろは学びまSHOW～』春の集中講座 1限目（昼の部）",
-      "event_url": "https://www.eventernote.com/events/462513",
+      "event_name": "『声グラゼミナール ～業界のいろは学びまSHOW～』春の集中講座 2限目（夜の部）",
+      "event_url": "https://www.eventernote.com/events/462514",
       "date": "2026-03-22",
       "venue": "東京証券会館ホール",
-      "open_time": "13:00",
-      "start_time": "14:00",
+      "open_time": "16:30",
+      "start_time": "17:30",
       "actors": [
         {
           "name": "鈴木杏奈",
@@ -1471,12 +1485,12 @@
       ]
     },
     {
-      "event_name": "『声グラゼミナール ～業界のいろは学びまSHOW～』春の集中講座 2限目（夜の部）",
-      "event_url": "https://www.eventernote.com/events/462514",
+      "event_name": "『声グラゼミナール ～業界のいろは学びまSHOW～』春の集中講座 1限目（昼の部）",
+      "event_url": "https://www.eventernote.com/events/462513",
       "date": "2026-03-22",
       "venue": "東京証券会館ホール",
-      "open_time": "16:30",
-      "start_time": "17:30",
+      "open_time": "13:00",
+      "start_time": "14:00",
       "actors": [
         {
           "name": "鈴木杏奈",
@@ -2509,44 +2523,6 @@
       ]
     },
     {
-      "event_name": "HAIKYO 65th special edition 朗読劇「銀河鉄道の夜」- Night on the MILKY WAY TRAIN - 7月17日 19:00",
-      "event_url": "https://www.eventernote.com/events/424434",
-      "date": "2025-07-17",
-      "venue": "TACCS1179(俳協ホール)",
-      "open_time": "",
-      "start_time": "19:00",
-      "actors": [
-        {
-          "name": "花岩香奈",
-          "id": null
-        },
-        {
-          "name": "鈴木絵理",
-          "id": null
-        },
-        {
-          "name": "山口恵",
-          "id": null
-        },
-        {
-          "name": "今泉葉子",
-          "id": null
-        },
-        {
-          "name": "笠間淳",
-          "id": null
-        },
-        {
-          "name": "湊みや",
-          "id": null
-        },
-        {
-          "name": "日置莉乃",
-          "id": null
-        }
-      ]
-    },
-    {
       "event_name": "HAIKYO 65th special edition 朗読劇「銀河鉄道の夜」- Night on the MILKY WAY TRAIN - 7月17日 14:00",
       "event_url": "https://www.eventernote.com/events/424435",
       "date": "2025-07-17",
@@ -2572,6 +2548,44 @@
         },
         {
           "name": "金子誠",
+          "id": null
+        },
+        {
+          "name": "湊みや",
+          "id": null
+        },
+        {
+          "name": "日置莉乃",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "HAIKYO 65th special edition 朗読劇「銀河鉄道の夜」- Night on the MILKY WAY TRAIN - 7月17日 19:00",
+      "event_url": "https://www.eventernote.com/events/424434",
+      "date": "2025-07-17",
+      "venue": "TACCS1179(俳協ホール)",
+      "open_time": "",
+      "start_time": "19:00",
+      "actors": [
+        {
+          "name": "花岩香奈",
+          "id": null
+        },
+        {
+          "name": "鈴木絵理",
+          "id": null
+        },
+        {
+          "name": "山口恵",
+          "id": null
+        },
+        {
+          "name": "今泉葉子",
+          "id": null
+        },
+        {
+          "name": "笠間淳",
           "id": null
         },
         {

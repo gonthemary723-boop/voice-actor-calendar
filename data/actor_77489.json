@@ -1,8 +1,8 @@
 {
   "actor_id": 77489,
   "actor_name": "花岩香奈",
-  "fetched_at": "2026-12-27T19:29:11.028167",
-  "event_count": 82,
+  "fetched_at": "2026-12-29T00:07:31.663054",
+  "event_count": 83,
   "events": [
     {
       "event_name": "学園アイドルマスター The 3rd Period BeComing; DAY2",
@@ -234,6 +234,20 @@
           "name": "紫月杏朱彩",
           "id": null
         },
+        {
+          "name": "花岩香奈",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "花岩香奈 2027年4月始まりカレンダー 発売記念イベント",
+      "event_url": "https://www.eventernote.com/events/506339",
+      "date": "2027-02-14",
+      "venue": "!_東京都内某所",
+      "open_time": "",
+      "start_time": "",
+      "actors": [
         {
           "name": "花岩香奈",
           "id": null
@@ -947,12 +961,12 @@
       ]
     },
     {
-      "event_name": "「声優グランプリ」×「109シネマズ」presents シネマダミス『超時空捜査隊マルキュー』ユニーク・ドールズ編",
-      "event_url": "https://www.eventernote.com/events/469274",
+      "event_name": "「声優グランプリ」×「109シネマズ」presents シネマダミス『超時空捜査隊マルキュー』メイク・フレンズ編",
+      "event_url": "https://www.eventernote.com/events/469273",
       "date": "2026-06-21",
       "venue": "109シネマズ木場",
       "open_time": "",
-      "start_time": "17:00",
+      "start_time": "14:00",
       "actors": [
         {
           "name": "茜屋日海夏",
@@ -977,12 +991,12 @@
       ]
     },
     {
-      "event_name": "「声優グランプリ」×「109シネマズ」presents シネマダミス『超時空捜査隊マルキュー』メイク・フレンズ編",
-      "event_url": "https://www.eventernote.com/events/469273",
+      "event_name": "「声優グランプリ」×「109シネマズ」presents シネマダミス『超時空捜査隊マルキュー』ユニーク・ドールズ編",
+      "event_url": "https://www.eventernote.com/events/469274",
       "date": "2026-06-21",
       "venue": "109シネマズ木場",
       "open_time": "",
-      "start_time": "14:00",
+      "start_time": "17:00",
       "actors": [
         {
           "name": "茜屋日海夏",
@@ -2027,20 +2041,6 @@
       ]
     },
     {
-      "event_name": "花岩香奈のはないわーるど！ 1ヶ月遅れのバースデーイベント！ 第1部",
-      "event_url": "https://www.eventernote.com/events/440104",
-      "date": "2025-10-11",
-      "venue": "TOKYO FM HALL",
-      "open_time": "12:00",
-      "start_time": "13:00",
-      "actors": [
-        {
-          "name": "花岩香奈",
-          "id": null
-        }
-      ]
-    },
-    {
       "event_name": "花岩香奈のはないわーるど！ 1ヶ月遅れのバースデーイベント！ 第2部",
       "event_url": "https://www.eventernote.com/events/442918",
       "date": "2025-10-11",
@@ -2054,6 +2054,20 @@
         },
         {
           "name": "川村玲奈",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "花岩香奈のはないわーるど！ 1ヶ月遅れのバースデーイベント！ 第1部",
+      "event_url": "https://www.eventernote.com/events/440104",
+      "date": "2025-10-11",
+      "venue": "TOKYO FM HALL",
+      "open_time": "12:00",
+      "start_time": "13:00",
+      "actors": [
+        {
+          "name": "花岩香奈",
           "id": null
         }
       ]
@@ -2375,44 +2389,6 @@
       ]
     },
     {
-      "event_name": "HAIKYO 65th special edition 朗読劇「銀河鉄道の夜」- Night on the MILKY WAY TRAIN - 7月17日 19:00",
-      "event_url": "https://www.eventernote.com/events/424434",
-      "date": "2025-07-17",
-      "venue": "TACCS1179(俳協ホール)",
-      "open_time": "",
-      "start_time": "19:00",
-      "actors": [
-        {
-          "name": "花岩香奈",
-          "id": null
-        },
-        {
-          "name": "鈴木絵理",
-          "id": null
-        },
-        {
-          "name": "山口恵",
-          "id": null
-        },
-        {
-          "name": "今泉葉子",
-          "id": null
-        },
-        {
-          "name": "笠間淳",
-          "id": null
-        },
-        {
-          "name": "湊みや",
-          "id": null
-        },
-        {
-          "name": "日置莉乃",
-          "id": null
-        }
-      ]
-    },
-    {
       "event_name": "HAIKYO 65th special edition 朗読劇「銀河鉄道の夜」- Night on the MILKY WAY TRAIN - 7月17日 14:00",
       "event_url": "https://www.eventernote.com/events/424435",
       "date": "2025-07-17",
@@ -2438,6 +2414,44 @@
         },
         {
           "name": "金子誠",
+          "id": null
+        },
+        {
+          "name": "湊みや",
+          "id": null
+        },
+        {
+          "name": "日置莉乃",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "HAIKYO 65th special edition 朗読劇「銀河鉄道の夜」- Night on the MILKY WAY TRAIN - 7月17日 19:00",
+      "event_url": "https://www.eventernote.com/events/424434",
+      "date": "2025-07-17",
+      "venue": "TACCS1179(俳協ホール)",
+      "open_time": "",
+      "start_time": "19:00",
+      "actors": [
+        {
+          "name": "花岩香奈",
+          "id": null
+        },
+        {
+          "name": "鈴木絵理",
+          "id": null
+        },
+        {
+          "name": "山口恵",
+          "id": null
+        },
+        {
+          "name": "今泉葉子",
+          "id": null
+        },
+        {
+          "name": "笠間淳",
           "id": null
         },
         {

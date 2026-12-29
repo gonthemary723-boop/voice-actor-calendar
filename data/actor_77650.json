@@ -1,7 +1,7 @@
 {
   "actor_id": 77650,
   "actor_name": "伊藤舞音",
-  "fetched_at": "2026-12-27T19:29:28.108073",
+  "fetched_at": "2026-12-29T00:07:48.761579",
   "event_count": 101,
   "events": [
     {
@@ -379,12 +379,12 @@
       ]
     },
     {
-      "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [東京] 2月23日【2回目】",
-      "event_url": "https://www.eventernote.com/events/500468",
+      "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [東京] 2月23日【1回目】",
+      "event_url": "https://www.eventernote.com/events/500467",
       "date": "2027-02-23",
       "venue": "アニメイト池袋本店 9F animate hall BLACK",
-      "open_time": "14:00",
-      "start_time": "15:00",
+      "open_time": "11:00",
+      "start_time": "12:00",
       "actors": [
         {
           "name": "学園アイドルマスター",
@@ -401,12 +401,12 @@
       ]
     },
     {
-      "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [東京] 2月23日【1回目】",
-      "event_url": "https://www.eventernote.com/events/500467",
+      "event_name": "学園アイドルマスター『氷渡香名江 1st Single』リリース記念イベント [東京] 2月23日【2回目】",
+      "event_url": "https://www.eventernote.com/events/500468",
       "date": "2027-02-23",
       "venue": "アニメイト池袋本店 9F animate hall BLACK",
-      "open_time": "11:00",
-      "start_time": "12:00",
+      "open_time": "14:00",
+      "start_time": "15:00",
       "actors": [
         {
           "name": "学園アイドルマスター",
@@ -527,36 +527,6 @@
       ]
     },
     {
-      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 夜の部",
-      "event_url": "https://www.eventernote.com/events/496994",
-      "date": "2027-01-24",
-      "venue": "浜離宮朝日ホール 小ホール",
-      "open_time": "16:45",
-      "start_time": "17:30",
-      "actors": [
-        {
-          "name": "薄井友里",
-          "id": null
-        },
-        {
-          "name": "川村玲奈",
-          "id": null
-        },
-        {
-          "name": "伊藤舞音",
-          "id": null
-        },
-        {
-          "name": "松田彩音",
-          "id": null
-        },
-        {
-          "name": "天音ゆかり",
-          "id": null
-        }
-      ]
-    },
-    {
       "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 昼の部",
       "event_url": "https://www.eventernote.com/events/496993",
       "date": "2027-01-24",
@@ -587,12 +557,42 @@
       ]
     },
     {
-      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 昼の部(2027年1月17日)",
-      "event_url": "https://www.eventernote.com/events/484380",
+      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク6〜はちゅもうで〜 夜の部",
+      "event_url": "https://www.eventernote.com/events/496994",
+      "date": "2027-01-24",
+      "venue": "浜離宮朝日ホール 小ホール",
+      "open_time": "16:45",
+      "start_time": "17:30",
+      "actors": [
+        {
+          "name": "薄井友里",
+          "id": null
+        },
+        {
+          "name": "川村玲奈",
+          "id": null
+        },
+        {
+          "name": "伊藤舞音",
+          "id": null
+        },
+        {
+          "name": "松田彩音",
+          "id": null
+        },
+        {
+          "name": "天音ゆかり",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2027年1月17日)",
+      "event_url": "https://www.eventernote.com/events/484381",
       "date": "2027-01-17",
       "venue": "MIRAIEリアン コミュニティホール七間町",
-      "open_time": "12:00",
-      "start_time": "12:45",
+      "open_time": "15:30",
+      "start_time": "16:15",
       "actors": [
         {
           "name": "天音ゆかり",
@@ -605,12 +605,12 @@
       ]
     },
     {
-      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 夜の部(2027年1月17日)",
-      "event_url": "https://www.eventernote.com/events/484381",
+      "event_name": "SECOND LINE Presents みんなに会いに行くよ! in 静岡 昼の部(2027年1月17日)",
+      "event_url": "https://www.eventernote.com/events/484380",
       "date": "2027-01-17",
       "venue": "MIRAIEリアン コミュニティホール七間町",
-      "open_time": "15:30",
-      "start_time": "16:15",
+      "open_time": "12:00",
+      "start_time": "12:45",
       "actors": [
         {
           "name": "天音ゆかり",
