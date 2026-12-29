@@ -1,8 +1,8 @@
 {
   "actor_id": 81536,
   "actor_name": "天音ゆかり",
-  "fetched_at": "2026-12-29T00:10:45.731681",
-  "event_count": 68,
+  "fetched_at": "2026-12-29T21:49:13.094097",
+  "event_count": 70,
   "events": [
     {
       "event_name": "学園アイドルマスター The 3rd Period BeComing; DAY2",
@@ -235,12 +235,56 @@
       ]
     },
     {
-      "event_name": "『声グラゼミナール ～業界のいろは学びまSHOW～』第三弾 2限目（夜の部）",
-      "event_url": "https://www.eventernote.com/events/506380",
+      "event_name": "アリオ八尾でもオフレコでお願いします！ 夜の部(2027年2月28日)",
+      "event_url": "https://www.eventernote.com/events/506583",
+      "date": "2027-02-28",
+      "venue": "アリオ八尾 1F光町スクエア",
+      "open_time": "17:00",
+      "start_time": "17:30",
+      "actors": [
+        {
+          "name": "天音ゆかり",
+          "id": null
+        },
+        {
+          "name": "峯田茉優",
+          "id": null
+        },
+        {
+          "name": "小早川秀樹",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "アリオ八尾でもオフレコでお願いします！ 昼の部(2027年2月28日)",
+      "event_url": "https://www.eventernote.com/events/506582",
+      "date": "2027-02-28",
+      "venue": "アリオ八尾 1F光町スクエア",
+      "open_time": "13:30",
+      "start_time": "14:00",
+      "actors": [
+        {
+          "name": "天音ゆかり",
+          "id": null
+        },
+        {
+          "name": "峯田茉優",
+          "id": null
+        },
+        {
+          "name": "小早川秀樹",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "『声グラゼミナール ～業界のいろは学びまSHOW～』第三弾 1限目（昼の部）",
+      "event_url": "https://www.eventernote.com/events/506376",
       "date": "2027-02-13",
       "venue": "全電通労働会館 多目的ホール",
-      "open_time": "16:30",
-      "start_time": "17:30",
+      "open_time": "13:00",
+      "start_time": "14:00",
       "actors": [
         {
           "name": "天音ゆかり",
@@ -261,12 +305,12 @@
       ]
     },
     {
-      "event_name": "『声グラゼミナール ～業界のいろは学びまSHOW～』第三弾 1限目（昼の部）",
-      "event_url": "https://www.eventernote.com/events/506376",
+      "event_name": "『声グラゼミナール ～業界のいろは学びまSHOW～』第三弾 2限目（夜の部）",
+      "event_url": "https://www.eventernote.com/events/506380",
       "date": "2027-02-13",
       "venue": "全電通労働会館 多目的ホール",
-      "open_time": "13:00",
-      "start_time": "14:00",
+      "open_time": "16:30",
+      "start_time": "17:30",
       "actors": [
         {
           "name": "天音ゆかり",
@@ -661,6 +705,28 @@
       ]
     },
     {
+      "event_name": "アパマンショップ KPF2026 supported by dアニメストア(北九州ポップカルチャーフェスティバル2026)『ステラソラ』KPF2026ステージ 〜北九州の魔王さん、今年も会いに来ましたスペシャル〜 DAY1",
+      "event_url": "https://www.eventernote.com/events/494895",
+      "date": "2026-11-28",
+      "venue": "北九州メッセ(西日本総合展示場新館)",
+      "open_time": "",
+      "start_time": "16:40",
+      "actors": [
+        {
+          "name": "高田憂希",
+          "id": null
+        },
+        {
+          "name": "天音ゆかり",
+          "id": null
+        },
+        {
+          "name": "江原萌依",
+          "id": null
+        }
+      ]
+    },
+    {
       "event_name": "アパマンショップ KPF2026 supported by dアニメストア(北九州ポップカルチャーフェスティバル2026)「ブルーアーカイブ」KPF2026 トークステージ Day1",
       "event_url": "https://www.eventernote.com/events/494907",
       "date": "2026-11-28",
@@ -686,28 +752,6 @@
         },
         {
           "name": "市来光弘",
-          "id": null
-        }
-      ]
-    },
-    {
-      "event_name": "アパマンショップ KPF2026 supported by dアニメストア(北九州ポップカルチャーフェスティバル2026)『ステラソラ』KPF2026ステージ 〜北九州の魔王さん、今年も会いに来ましたスペシャル〜 DAY1",
-      "event_url": "https://www.eventernote.com/events/494895",
-      "date": "2026-11-28",
-      "venue": "北九州メッセ(西日本総合展示場新館)",
-      "open_time": "",
-      "start_time": "16:40",
-      "actors": [
-        {
-          "name": "高田憂希",
-          "id": null
-        },
-        {
-          "name": "天音ゆかり",
-          "id": null
-        },
-        {
-          "name": "江原萌依",
           "id": null
         }
       ]

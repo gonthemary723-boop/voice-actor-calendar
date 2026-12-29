@@ -1,8 +1,8 @@
 {
   "actor_id": 77489,
   "actor_name": "花岩香奈",
-  "fetched_at": "2026-12-29T00:07:31.663054",
-  "event_count": 83,
+  "fetched_at": "2026-12-29T21:46:22.950081",
+  "event_count": 85,
   "events": [
     {
       "event_name": "学園アイドルマスター The 3rd Period BeComing; DAY2",
@@ -148,6 +148,42 @@
         },
         {
           "name": "安倍彩野夏",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "みゃーいわ 沖縄バスツアー 2日目",
+      "event_url": "https://www.eventernote.com/events/506561",
+      "date": "2027-04-11",
+      "venue": "!_沖縄県内某所",
+      "open_time": "",
+      "start_time": "08:30",
+      "actors": [
+        {
+          "name": "湊みや",
+          "id": null
+        },
+        {
+          "name": "花岩香奈",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "みゃーいわ 沖縄バスツアー 1日目",
+      "event_url": "https://www.eventernote.com/events/506560",
+      "date": "2027-04-10",
+      "venue": "!_沖縄県内某所",
+      "open_time": "12:00",
+      "start_time": "12:00",
+      "actors": [
+        {
+          "name": "湊みや",
+          "id": null
+        },
+        {
+          "name": "花岩香奈",
           "id": null
         }
       ]
@@ -961,12 +997,12 @@
       ]
     },
     {
-      "event_name": "「声優グランプリ」×「109シネマズ」presents シネマダミス『超時空捜査隊マルキュー』メイク・フレンズ編",
-      "event_url": "https://www.eventernote.com/events/469273",
+      "event_name": "「声優グランプリ」×「109シネマズ」presents シネマダミス『超時空捜査隊マルキュー』ユニーク・ドールズ編",
+      "event_url": "https://www.eventernote.com/events/469274",
       "date": "2026-06-21",
       "venue": "109シネマズ木場",
       "open_time": "",
-      "start_time": "14:00",
+      "start_time": "17:00",
       "actors": [
         {
           "name": "茜屋日海夏",
@@ -991,12 +1027,12 @@
       ]
     },
     {
-      "event_name": "「声優グランプリ」×「109シネマズ」presents シネマダミス『超時空捜査隊マルキュー』ユニーク・ドールズ編",
-      "event_url": "https://www.eventernote.com/events/469274",
+      "event_name": "「声優グランプリ」×「109シネマズ」presents シネマダミス『超時空捜査隊マルキュー』メイク・フレンズ編",
+      "event_url": "https://www.eventernote.com/events/469273",
       "date": "2026-06-21",
       "venue": "109シネマズ木場",
       "open_time": "",
-      "start_time": "17:00",
+      "start_time": "14:00",
       "actors": [
         {
           "name": "茜屋日海夏",

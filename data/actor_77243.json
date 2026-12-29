@@ -1,8 +1,8 @@
 {
   "actor_id": 77243,
   "actor_name": "湊みや",
-  "fetched_at": "2026-12-29T00:08:00.501017",
-  "event_count": 67,
+  "fetched_at": "2026-12-29T21:46:49.217226",
+  "event_count": 69,
   "events": [
     {
       "event_name": "学園アイドルマスター The 3rd Period BeComing; DAY2",
@@ -148,6 +148,42 @@
         },
         {
           "name": "安倍彩野夏",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "みゃーいわ 沖縄バスツアー 2日目",
+      "event_url": "https://www.eventernote.com/events/506561",
+      "date": "2027-04-11",
+      "venue": "!_沖縄県内某所",
+      "open_time": "",
+      "start_time": "08:30",
+      "actors": [
+        {
+          "name": "湊みや",
+          "id": null
+        },
+        {
+          "name": "花岩香奈",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "みゃーいわ 沖縄バスツアー 1日目",
+      "event_url": "https://www.eventernote.com/events/506560",
+      "date": "2027-04-10",
+      "venue": "!_沖縄県内某所",
+      "open_time": "12:00",
+      "start_time": "12:00",
+      "actors": [
+        {
+          "name": "湊みや",
+          "id": null
+        },
+        {
+          "name": "花岩香奈",
           "id": null
         }
       ]
