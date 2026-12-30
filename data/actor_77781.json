@@ -1,7 +1,7 @@
 {
   "actor_id": 77781,
   "actor_name": "七瀬つむぎ",
-  "fetched_at": "2026-12-29T21:46:09.749061",
+  "fetched_at": "2026-12-30T23:36:26.626391",
   "event_count": 83,
   "events": [
     {
@@ -2215,92 +2215,6 @@
       ]
     },
     {
-      "event_name": "［Otona Project 第七十一弾］演劇ユニット【爆走おとな小学生】11周年記念授業  朗読劇『コトバノコトバ』9月6日⑨17:00",
-      "event_url": "https://www.eventernote.com/events/485898",
-      "date": "2026-09-06",
-      "venue": "CBGKシブゲキ!!",
-      "open_time": "",
-      "start_time": "17:00",
-      "actors": [
-        {
-          "name": "秋本帆華",
-          "id": null
-        },
-        {
-          "name": "結城りな",
-          "id": null
-        },
-        {
-          "name": "豊田萌絵",
-          "id": null
-        },
-        {
-          "name": "小日向美香",
-          "id": null
-        },
-        {
-          "name": "小鳥遊あみ",
-          "id": null
-        },
-        {
-          "name": "七瀬つむぎ",
-          "id": null
-        },
-        {
-          "name": "門林有羽",
-          "id": null
-        },
-        {
-          "name": "雪月心愛",
-          "id": null
-        },
-        {
-          "name": "柏綾菜",
-          "id": null
-        },
-        {
-          "name": "大澤萌々",
-          "id": null
-        },
-        {
-          "name": "青山菜花",
-          "id": null
-        },
-        {
-          "name": "夏目妃菜",
-          "id": null
-        },
-        {
-          "name": "平田裕香",
-          "id": null
-        },
-        {
-          "name": "鷲尾修斗",
-          "id": null
-        },
-        {
-          "name": "石原美沙紀",
-          "id": null
-        },
-        {
-          "name": "花塚廉太郎",
-          "id": null
-        },
-        {
-          "name": "小阪崇生",
-          "id": null
-        },
-        {
-          "name": "西本茉生",
-          "id": null
-        },
-        {
-          "name": "西本茉生",
-          "id": null
-        }
-      ]
-    },
-    {
       "event_name": "［Otona Project 第七十一弾］演劇ユニット【爆走おとな小学生】11周年記念授業  朗読劇『コトバノコトバ』9月6日⑧13:00",
       "event_url": "https://www.eventernote.com/events/485897",
       "date": "2026-09-06",
@@ -2361,6 +2275,10 @@
           "id": null
         },
         {
+          "name": "早田健人",
+          "id": null
+        },
+        {
           "name": "鷲尾修斗",
           "id": null
         },
@@ -2378,6 +2296,88 @@
         },
         {
           "name": "西本茉生",
+          "id": null
+        }
+      ]
+    },
+    {
+      "event_name": "［Otona Project 第七十一弾］演劇ユニット【爆走おとな小学生】11周年記念授業  朗読劇『コトバノコトバ』9月6日⑨17:00",
+      "event_url": "https://www.eventernote.com/events/485898",
+      "date": "2026-09-06",
+      "venue": "CBGKシブゲキ!!",
+      "open_time": "",
+      "start_time": "17:00",
+      "actors": [
+        {
+          "name": "秋本帆華",
+          "id": null
+        },
+        {
+          "name": "結城りな",
+          "id": null
+        },
+        {
+          "name": "豊田萌絵",
+          "id": null
+        },
+        {
+          "name": "小日向美香",
+          "id": null
+        },
+        {
+          "name": "小鳥遊あみ",
+          "id": null
+        },
+        {
+          "name": "七瀬つむぎ",
+          "id": null
+        },
+        {
+          "name": "門林有羽",
+          "id": null
+        },
+        {
+          "name": "雪月心愛",
+          "id": null
+        },
+        {
+          "name": "柏綾菜",
+          "id": null
+        },
+        {
+          "name": "大澤萌々",
+          "id": null
+        },
+        {
+          "name": "青山菜花",
+          "id": null
+        },
+        {
+          "name": "夏目妃菜",
+          "id": null
+        },
+        {
+          "name": "平田裕香",
+          "id": null
+        },
+        {
+          "name": "早田健人",
+          "id": null
+        },
+        {
+          "name": "鷲尾修斗",
+          "id": null
+        },
+        {
+          "name": "石原美沙紀",
+          "id": null
+        },
+        {
+          "name": "花塚廉太郎",
+          "id": null
+        },
+        {
+          "name": "小阪崇生",
           "id": null
         },
         {
@@ -2619,6 +2619,10 @@
           "id": null
         },
         {
+          "name": "早田健人",
+          "id": null
+        },
+        {
           "name": "濱健人",
           "id": null
         },
@@ -2632,10 +2636,6 @@
         },
         {
           "name": "小阪崇生",
-          "id": null
-        },
-        {
-          "name": "西本茉生",
           "id": null
         },
         {
@@ -3665,12 +3665,12 @@
       ]
     },
     {
-      "event_name": "［Otona Project 第六十七弾］演劇ユニット【爆走おとな小学生】第二十六回全校集会 \"朗読×ACT\"theater『アイディール・セミナー/Replay session』①第1セッション",
-      "event_url": "https://www.eventernote.com/events/462621",
+      "event_name": "［Otona Project 第六十七弾］演劇ユニット【爆走おとな小学生】第二十六回全校集会 \"朗読×ACT\"theater『アイディール・セミナー/Replay session』②第2セッション",
+      "event_url": "https://www.eventernote.com/events/462622",
       "date": "2026-04-01",
       "venue": "CBGKシブゲキ!!",
       "open_time": "",
-      "start_time": "14:00",
+      "start_time": "19:00",
       "actors": [
         {
           "name": "小林愛香",
@@ -3783,12 +3783,12 @@
       ]
     },
     {
-      "event_name": "［Otona Project 第六十七弾］演劇ユニット【爆走おとな小学生】第二十六回全校集会 \"朗読×ACT\"theater『アイディール・セミナー/Replay session』②第2セッション",
-      "event_url": "https://www.eventernote.com/events/462622",
+      "event_name": "［Otona Project 第六十七弾］演劇ユニット【爆走おとな小学生】第二十六回全校集会 \"朗読×ACT\"theater『アイディール・セミナー/Replay session』①第1セッション",
+      "event_url": "https://www.eventernote.com/events/462621",
       "date": "2026-04-01",
       "venue": "CBGKシブゲキ!!",
       "open_time": "",
-      "start_time": "19:00",
+      "start_time": "14:00",
       "actors": [
         {
           "name": "小林愛香",
