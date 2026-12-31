@@ -1,7 +1,7 @@
 {
   "actor_id": 67164,
   "actor_name": "陽高真白",
-  "fetched_at": "2026-12-30T23:39:34.881331",
+  "fetched_at": "2026-12-31T21:17:48.951481",
   "event_count": 146,
   "events": [
     {
@@ -3885,15 +3885,15 @@
           "id": null
         },
         {
+          "name": "鈴代真弓",
+          "id": null
+        },
+        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
-          "id": null
-        },
-        {
-          "name": "古川舞歌",
           "id": null
         },
         {
@@ -3983,15 +3983,15 @@
           "id": null
         },
         {
+          "name": "鈴代真弓",
+          "id": null
+        },
+        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
-          "id": null
-        },
-        {
-          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4081,15 +4081,15 @@
           "id": null
         },
         {
+          "name": "鈴代真弓",
+          "id": null
+        },
+        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
-          "id": null
-        },
-        {
-          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4179,15 +4179,15 @@
           "id": null
         },
         {
+          "name": "鈴代真弓",
+          "id": null
+        },
+        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
-          "id": null
-        },
-        {
-          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4277,15 +4277,15 @@
           "id": null
         },
         {
+          "name": "鈴代真弓",
+          "id": null
+        },
+        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
-          "id": null
-        },
-        {
-          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4375,15 +4375,15 @@
           "id": null
         },
         {
+          "name": "鈴代真弓",
+          "id": null
+        },
+        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
-          "id": null
-        },
-        {
-          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4473,15 +4473,15 @@
           "id": null
         },
         {
+          "name": "鈴代真弓",
+          "id": null
+        },
+        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
-          "id": null
-        },
-        {
-          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4571,15 +4571,15 @@
           "id": null
         },
         {
+          "name": "鈴代真弓",
+          "id": null
+        },
+        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
-          "id": null
-        },
-        {
-          "name": "古川舞歌",
           "id": null
         },
         {
@@ -4669,15 +4669,15 @@
           "id": null
         },
         {
+          "name": "鈴代真弓",
+          "id": null
+        },
+        {
           "name": "助川綾美",
           "id": null
         },
         {
           "name": "SERENA",
-          "id": null
-        },
-        {
-          "name": "古川舞歌",
           "id": null
         },
         {
@@ -7563,12 +7563,12 @@
       ]
     },
     {
-      "event_name": "舞台「アサルトリリィ・イルマ女子美術高校」-The Bond with the White Rose- 12/7 18:00",
-      "event_url": "https://www.eventernote.com/events/391326",
+      "event_name": "舞台「アサルトリリィ・イルマ女子美術高校」-The Bond with the White Rose- 12/7 13:00",
+      "event_url": "https://www.eventernote.com/events/391328",
       "date": "2024-12-07",
       "venue": "こくみん共済 coop ホール／スペース・ゼロ",
-      "open_time": "17:15",
-      "start_time": "18:00",
+      "open_time": "12:15",
+      "start_time": "13:00",
       "actors": [
         {
           "name": "北澤早紀",
@@ -7693,12 +7693,12 @@
       ]
     },
     {
-      "event_name": "舞台「アサルトリリィ・イルマ女子美術高校」-The Bond with the White Rose- 12/7 13:00",
-      "event_url": "https://www.eventernote.com/events/391328",
+      "event_name": "舞台「アサルトリリィ・イルマ女子美術高校」-The Bond with the White Rose- 12/7 18:00",
+      "event_url": "https://www.eventernote.com/events/391326",
       "date": "2024-12-07",
       "venue": "こくみん共済 coop ホール／スペース・ゼロ",
-      "open_time": "12:15",
-      "start_time": "13:00",
+      "open_time": "17:15",
+      "start_time": "18:00",
       "actors": [
         {
           "name": "北澤早紀",
