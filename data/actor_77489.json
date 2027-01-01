@@ -1,7 +1,7 @@
 {
   "actor_id": 77489,
   "actor_name": "花岩香奈",
-  "fetched_at": "2026-12-31T21:15:05.049004",
+  "fetched_at": "2027-01-01T21:38:04.028517",
   "event_count": 85,
   "events": [
     {
@@ -425,12 +425,12 @@
       ]
     },
     {
-      "event_name": "Kana Hanaiwa Fan Meeting in Macao 2026",
-      "event_url": "https://www.eventernote.com/events/500891",
+      "event_name": "花岩香奈·澳門粉絲見面會 夜場",
+      "event_url": "https://www.eventernote.com/events/502908",
       "date": "2026-12-26",
       "venue": "NEW ORIENT LANDMARK HOTEL",
-      "open_time": "12:50",
-      "start_time": "13:30",
+      "open_time": "18:00",
+      "start_time": "18:30",
       "actors": [
         {
           "name": "花岩香奈",
@@ -439,12 +439,12 @@
       ]
     },
     {
-      "event_name": "花岩香奈·澳門粉絲見面會 夜場",
-      "event_url": "https://www.eventernote.com/events/502908",
+      "event_name": "Kana Hanaiwa Fan Meeting in Macao 2026",
+      "event_url": "https://www.eventernote.com/events/500891",
       "date": "2026-12-26",
       "venue": "NEW ORIENT LANDMARK HOTEL",
-      "open_time": "18:00",
-      "start_time": "18:30",
+      "open_time": "12:50",
+      "start_time": "13:30",
       "actors": [
         {
           "name": "花岩香奈",
@@ -1237,12 +1237,12 @@
       ]
     },
     {
-      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク3〜おはにゃみ〜 昼の部",
-      "event_url": "https://www.eventernote.com/events/457277",
+      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク3〜おはにゃみ〜 夜の部",
+      "event_url": "https://www.eventernote.com/events/457278",
       "date": "2026-04-18",
       "venue": "浜離宮朝日ホール 小ホール",
-      "open_time": "13:15",
-      "start_time": "14:00",
+      "open_time": "16:45",
+      "start_time": "17:30",
       "actors": [
         {
           "name": "薄井友里",
@@ -1267,12 +1267,12 @@
       ]
     },
     {
-      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク3〜おはにゃみ〜 夜の部",
-      "event_url": "https://www.eventernote.com/events/457278",
+      "event_name": "薄井友里・川村玲奈のすーぱーかわちぃ☆ゆりれいしょん レク3〜おはにゃみ〜 昼の部",
+      "event_url": "https://www.eventernote.com/events/457277",
       "date": "2026-04-18",
       "venue": "浜離宮朝日ホール 小ホール",
-      "open_time": "16:45",
-      "start_time": "17:30",
+      "open_time": "13:15",
+      "start_time": "14:00",
       "actors": [
         {
           "name": "薄井友里",
